@@ -21,7 +21,8 @@
           "role_ko": "나",
           "en": "Hey, I saw you asked Marco to rerun the eval until it passes. Can I explain why that worries me?",
           "ko": "저기, Marco한테 평가를 통과할 때까지 다시 돌리라고 하셨다고 들었어요. 왜 걱정되는지 설명드려도 될까요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Can I explain why your eval plan worries me?"
         },
         {
           "n": 2,
@@ -37,7 +38,8 @@
           "role_ko": "나",
           "en": "I'd push back on that. If we rerun until it passes, the number stops measuring the model and starts measuring luck.",
           "ko": "그건 좀 반대예요. 통과할 때까지 돌리면 그 숫자는 모델이 아니라 운을 재는 게 돼요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I disagree because more tries only measure luck, not the model."
         },
         {
           "n": 4,
@@ -53,7 +55,8 @@
           "role_ko": "나",
           "en": "Let me walk you through the reasoning. Five fixed-seed runs will tell us if half a point is real or noise.",
           "ko": "왜 그런지 차근차근 설명드릴게요. 시드를 고정해서 다섯 번 돌리면 0.5점이 진짜 차이인지 노이즈인지 알 수 있어요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Many runs with the same seed show if 0.5 is real."
         }
       ]
     },
@@ -78,7 +81,8 @@
           "role_ko": "나",
           "en": "Not for everyone. The average is fine, but the slowest one percent of requests got slower, mostly the long prompts.",
           "ko": "모두는 아니에요. 평균은 괜찮은데 가장 느린 1% 요청이 더 느려졌고, 대부분 긴 프롬프트예요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "The average is fine, but the slowest one percent got slower."
         },
         {
           "n": 3,
@@ -94,7 +98,8 @@
           "role_ko": "나",
           "en": "Think of a checkout line: most shoppers move fast, but our batch customers get stuck behind the long prompts, so they notice.",
           "ko": "계산대 줄을 떠올려 보세요. 대부분은 빨리 지나가는데, 배치 고객은 긴 프롬프트 뒤에 막혀서 체감해요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Batch users wait behind long prompts, so they feel the delay."
         },
         {
           "n": 5,
@@ -119,7 +124,8 @@
           "role_ko": "나",
           "en": "Marcus, I know you're worried the one-page design doc will slow the team down. What's the main risk you see?",
           "ko": "Marcus, 한 장짜리 설계 문서가 팀을 느리게 할까 봐 걱정하시는 거 알아요. 가장 큰 위험이 뭐라고 보세요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "What risk worries you most about the short design doc?"
         },
         {
           "n": 2,
@@ -135,7 +141,8 @@
           "role_ko": "나",
           "en": "That's a fair concern — here's how we handle it. It's one page, written in an hour, reviewed async.",
           "ko": "맞는 우려예요. 저희는 이렇게 처리해요. 한 장짜리고, 한 시간 안에 쓰고, 비동기로 리뷰해요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "It takes one page and one hour to write."
         },
         {
           "n": 4,
@@ -151,7 +158,8 @@
           "role_ko": "나",
           "en": "We cap review at 48 hours; silence means approval. If it needs more, the idea isn't ready.",
           "ko": "리뷰는 48시간으로 제한하고, 답이 없으면 승인으로 봐요. 그보다 길어지면 아이디어가 아직 덜 된 거예요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Reviews end after 48 hours, and silence means approval."
         }
       ]
     },
@@ -168,7 +176,8 @@
           "role_ko": "나",
           "en": "Elena, you flagged the score drop on the dashboard. Let me show you what changed between these two runs.",
           "ko": "Elena, 대시보드에서 점수 하락을 짚으셨죠. 이 두 실행 사이에 뭐가 바뀌었는지 보여드릴게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let me show what changed between these runs."
         },
         {
           "n": 2,
@@ -184,7 +193,8 @@
           "role_ko": "나",
           "en": "Not broken. We added harder cases to the test set, so the same model now gets graded on a tougher exam.",
           "ko": "망가진 거 아니에요. 테스트 세트에 어려운 케이스를 넣어서, 같은 모델이 더 어려운 시험을 보는 거예요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "We added harder cases, so the same model gets a harder exam."
         },
         {
           "n": 4,
@@ -200,7 +210,8 @@
           "role_ko": "나",
           "en": "I'll plot the old test set separately. That line is flat; the new one shows where we're weak.",
           "ko": "예전 테스트 세트는 따로 그려드릴게요. 그 선은 평평하고, 새 선은 우리가 어디에 약한지 보여줘요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I'll plot the old and new test sets separately."
         }
       ]
     }
