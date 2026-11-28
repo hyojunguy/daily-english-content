@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "day": 110,
+  "date": "2026-11-29",
+  "week": 16,
+  "block": "tech-comm",
+  "theme": "2블록 통합 — 기술 판단을 말로 지키기",
+  "topic": "PM과 엔지니어 사이를 통역하는 하루",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d110-s1",
+      "title_ko": "랩 앞 복도 벤치에서 '통과할 때까지 다시 돌려' 요청 반박하기",
+      "context_ko": "평가가 0.5점 차이로 실패하자 PM이 통과할 때까지 재실행하라고 했다. {name}은 복도 벤치에서 PM에게 왜 그게 문제인지 설명해야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Hey, I saw you asked Marco to rerun the eval until it passes. Can I explain why that worries me?",
+          "ko": "저기, Marco한테 평가를 통과할 때까지 다시 돌리라고 하셨다고 들었어요. 왜 걱정되는지 설명드려도 될까요?",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "It failed by half a point. Last time it passed on the second run. Why can't we just run it again and ship?",
+          "ko": "0.5점 차이로 떨어졌잖아요. 지난번엔 두 번째에 통과했고요. 그냥 한 번 더 돌리고 출시하면 안 돼요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'd push back on that. If we rerun until it passes, the number stops measuring the model and starts measuring luck.",
+          "ko": "그건 좀 반대예요. 통과할 때까지 돌리면 그 숫자는 모델이 아니라 운을 재는 게 돼요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "But the failure could be noise. Sam said the eval has some randomness. So where's the harm in one more run?",
+          "ko": "근데 실패가 노이즈일 수도 있잖아요. Sam이 평가에 무작위성이 있다고 했어요. 한 번 더 돌린다고 뭐가 문제죠?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let me walk you through the reasoning. Five fixed-seed runs will tell us if half a point is real or noise.",
+          "ko": "왜 그런지 차근차근 설명드릴게요. 시드를 고정해서 다섯 번 돌리면 0.5점이 진짜 차이인지 노이즈인지 알 수 있어요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d110-s2",
+      "title_ko": "화상회의에서 'p99 지연 악화'를 PM에게 통역하기",
+      "context_ko": "추론 엔지니어가 p99 지연 시간이 나빠졌다고 보고했고, PM은 오늘 고객에게 상황을 알려야 한다. {name}은 화상회의에서 그 말이 무슨 뜻인지 풀어준다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "The inference engineer wrote that p99 latency is regressing. Does that mean the whole product is slower for everyone? I need to tell the customer today.",
+          "ko": "추론 담당자가 p99 지연이 나빠졌다고 썼던데, 제품 전체가 모두에게 느려졌다는 뜻인가요? 오늘 고객한테 말해줘야 해요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Not for everyone. The average is fine, but the slowest one percent of requests got slower, mostly the long prompts.",
+          "ko": "모두는 아니에요. 평균은 괜찮은데 가장 느린 1% 요청이 더 느려졌고, 대부분 긴 프롬프트예요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "So most users won't notice anything? Then why is the engineer calling it a regression? That word sounds scary in my status update.",
+          "ko": "그럼 대부분 사용자는 못 느끼는 거예요? 그런데 왜 회귀라고 부르죠? 제 상황 보고에 그 단어는 너무 무서워 보여요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Think of a checkout line: most shoppers move fast, but our batch customers get stuck behind the long prompts, so they notice.",
+          "ko": "계산대 줄을 떠올려 보세요. 대부분은 빨리 지나가는데, 배치 고객은 긴 프롬프트 뒤에 막혀서 체감해요.",
+          "is_target": true
+        },
+        {
+          "n": 5,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "Okay, that I can explain. Can I say a small group is seeing slower responses and a fix is in progress?",
+          "ko": "알겠어요, 그건 제가 설명할 수 있겠네요. 일부 사용자가 느린 응답을 겪고 있고 수정 중이라고 말해도 될까요?",
+          "is_target": false
+        }
+      ]
+    },
+    {
+      "id": "d110-s3",
+      "title_ko": "유리벽 회의실에서 '설계 문서는 속도만 늦춘다'는 PM 우려에 답하기",
+      "context_ko": "새 라우터 작업을 앞두고 PM이 코딩 전에 설계 문서를 쓰면 일정이 밀린다고 걱정한다. {name}은 1:1 자리에서 문서 방식이 왜 빠른지 설득한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Marcus, I know you're worried the one-page design doc will slow the team down. What's the main risk you see?",
+          "ko": "Marcus, 한 장짜리 설계 문서가 팀을 느리게 할까 봐 걱정하시는 거 알아요. 가장 큰 위험이 뭐라고 보세요?",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "Two days of writing before any code feels like a delay to me. Customers are waiting, and I can't show a doc in a demo.",
+          "ko": "코드 한 줄 없이 이틀을 문서에 쓰는 건 지연으로 느껴져요. 고객이 기다리는데 데모에서 문서를 보여줄 순 없잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's a fair concern — here's how we handle it. It's one page, written in an hour, reviewed async.",
+          "ko": "맞는 우려예요. 저희는 이렇게 처리해요. 한 장짜리고, 한 시간 안에 쓰고, 비동기로 리뷰해요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "Fine, but last quarter the doc process turned into a week of comments. How do you stop that from happening again?",
+          "ko": "좋아요, 근데 지난 분기엔 문서 리뷰가 일주일짜리 댓글 싸움이 됐어요. 그걸 어떻게 막죠?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We cap review at 48 hours; silence means approval. If it needs more, the idea isn't ready.",
+          "ko": "리뷰는 48시간으로 제한하고, 답이 없으면 승인으로 봐요. 그보다 길어지면 아이디어가 아직 덜 된 거예요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d110-s4",
+      "title_ko": "모니터 앞에서 '평가 점수가 떨어졌다'는 PM에게 설명하기",
+      "context_ko": "평가 세트를 40% 늘렸더니 대시보드 점수가 내려갔고, PM은 모델이 망가졌다고 의심한다. {name}은 모니터 앞에서 두 실행의 차이를 보여준다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Elena, you flagged the score drop on the dashboard. Let me show you what changed between these two runs.",
+          "ko": "Elena, 대시보드에서 점수 하락을 짚으셨죠. 이 두 실행 사이에 뭐가 바뀌었는지 보여드릴게요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "We expanded the evaluation set by forty percent and the score dropped. Did someone break the model?",
+          "ko": "평가 세트를 40% 늘렸는데 점수가 떨어졌어요. 누가 모델을 망가뜨린 거 아니에요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Not broken. We added harder cases to the test set, so the same model now gets graded on a tougher exam.",
+          "ko": "망가진 거 아니에요. 테스트 세트에 어려운 케이스를 넣어서, 같은 모델이 더 어려운 시험을 보는 거예요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "So the model didn't get worse? I need a slide that shows progress, and right now the line goes down.",
+          "ko": "그럼 모델이 나빠진 건 아니라는 거죠? 저는 진전을 보여주는 슬라이드가 필요한데 지금은 선이 내려가요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll plot the old test set separately. That line is flat; the new one shows where we're weak.",
+          "ko": "예전 테스트 세트는 따로 그려드릴게요. 그 선은 평평하고, 새 선은 우리가 어디에 약한지 보여줘요.",
+          "is_target": true
+        }
+      ]
+    }
+  ]
+}

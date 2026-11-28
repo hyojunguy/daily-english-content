@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-11-27T21:03:54+00:00",
+  "updated": "2026-11-28T21:04:15+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 109,
-  "total_days": 93,
-  "total_turns": 2005,
-  "total_target_turns": 1090,
+  "latest_day": 110,
+  "total_days": 94,
+  "total_turns": 2025,
+  "total_target_turns": 1101,
   "days": [
     {
       "day": 1,
@@ -1494,6 +1494,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-11-28.json"
+    },
+    {
+      "day": 110,
+      "date": "2026-11-29",
+      "week": 16,
+      "block": "tech-comm",
+      "theme": "2블록 통합 — 기술 판단을 말로 지키기",
+      "topic": "PM과 엔지니어 사이를 통역하는 하루",
+      "difficulty": 3,
+      "situations": 4,
+      "turns": 20,
+      "target_turns": 11,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-11-29.json"
     }
   ]
 }
