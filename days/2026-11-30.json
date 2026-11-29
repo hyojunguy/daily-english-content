@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "day": 111,
+  "date": "2026-11-30",
+  "week": 16,
+  "block": "tech-comm",
+  "theme": "2블록 통합 — 기술 판단을 말로 지키기",
+  "topic": "내 기술 결정이 틀렸다고 밝혀진 하루",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d111-s1",
+      "title_ko": "화이트보드 앞 스탠드업에서 내 fp16 결정이 틀렸다고 인정하기",
+      "context_ko": "어젯밤 학습이 발산한 원인이 {name}이 고른 fp16 설정으로 밝혀졌다. 아침 스탠드업에서 {name}이 먼저 인정하고, 혼합 정밀도 구성을 통째로 버리자는 동료를 설득해야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Quick update before we start: my fp16 decision was wrong, and it caused last night's divergence.",
+          "ko": "시작 전에 먼저 말씀드릴게요. 제가 fp16으로 정한 게 잘못이었고, 그게 어젯밤 발산의 원인이었어요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "팀 동료",
+          "en": "Wait, you picked fp16 for the memory savings, right? Are you saying we should throw out the whole mixed-precision setup?",
+          "ko": "잠깐, 메모리 아끼려고 fp16 고른 거잖아요? 혼합 정밀도 구성을 전부 버리자는 말이에요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'd push back on that. The setup is fine; only the loss scaling was wrong, so bf16 should hold.",
+          "ko": "그건 아닌 것 같아요. 구성 자체는 괜찮고 손실 스케일링만 문제였으니, bf16으로 가면 버틸 거예요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "팀 동료",
+          "en": "Okay, but how do we know bf16 won't hit a different failure? We already burned a full night on this.",
+          "ko": "그런데 bf16이 다른 데서 터지지 않는다는 건 어떻게 알아요? 이미 밤새 날렸잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Fair question. I'll run a 500-step smoke test on a small shard and post the loss curve by noon.",
+          "ko": "맞는 지적이에요. 작은 샤드로 500스텝 스모크 테스트 돌려서 정오까지 loss 곡선 올릴게요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d111-s2",
+      "title_ko": "화상회의 사후 분석에서 '스테이징 생략' 탓 하는 매니저에게 답하기",
+      "context_ko": "배포 장애 사후 분석 회의에서 매니저가 {name}이 스테이징을 건너뛴 것을 근본 원인으로 지적한다. {name}은 실제 빈틈은 다른 곳에 있다고 설명하고 대안을 제시해야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "엔지니어링 매니저",
+          "en": "Looking at the postmortem, the root cause is that you skipped the staging run. Shouldn't we just make staging mandatory for everything?",
+          "ko": "사후 분석을 보면 근본 원인은 스테이징을 건너뛴 거네요. 그냥 모든 배포에 스테이징을 필수로 하면 되지 않을까요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let me walk you through the reasoning. I skipped staging because it was slow; the real gap was no canary check.",
+          "ko": "제 판단 과정을 설명드릴게요. 스테이징이 느려서 건너뛰었는데, 진짜 빈틈은 카나리 점검이 없었던 거예요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "엔지니어링 매니저",
+          "en": "A canary check adds maybe a day to every release. Is that really worth it for a model update that only touches serving config?",
+          "ko": "카나리 점검은 릴리스마다 하루쯤 더 걸리잖아요. 서빙 설정만 건드리는 모델 업데이트에도 그럴 가치가 있나요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's a fair concern — here's how we handle it: the canary runs automatically on five percent of traffic.",
+          "ko": "충분히 할 만한 걱정이에요. 카나리가 트래픽 5%에 자동으로 돌아가니까 수동으로 지연되는 일은 없게 할게요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d111-s3",
+      "title_ko": "점심 테이블에서 후배에게 내 캐시 설계가 왜 틀렸는지 설명하기",
+      "context_ko": "{name}이 설계 리뷰에서 밀어붙인 검색 캐시가 오래된 답변의 진짜 원인이었다. 점심을 먹다가 후배가 그때 왜 안전하다고 생각했는지 묻는다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Remember the retrieval cache I pushed for? It turned out to be the actual source of the stale answers.",
+          "ko": "내가 밀어붙였던 검색 캐시 기억나? 알고 보니 오래된 답변이 나온 진짜 원인이 그거였어.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "후배 엔지니어",
+          "en": "Seriously? You defended it in the design review. Why did you think the cache was safe at the time?",
+          "ko": "정말요? 설계 리뷰에서 그렇게 지켜내셨잖아요. 그때는 왜 캐시가 안전하다고 생각하셨어요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I assumed documents rarely changed, and I never measured it. Next time I'll check update frequency first.",
+          "ko": "문서가 거의 안 바뀐다고 가정했고 측정도 안 했어. 다음엔 갱신 빈도부터 확인할 거야.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "후배 엔지니어",
+          "en": "Then should I drop the cache from my ticket too, or keep it with a short TTL?",
+          "ko": "그럼 제 티켓에서도 캐시를 빼야 할까요, 아니면 TTL 짧게 해서 유지할까요?",
+          "is_target": false
+        }
+      ]
+    },
+    {
+      "id": "d111-s4",
+      "title_ko": "동료 책상 모서리에 앉아 '평가 전부 다시 돌리자'는 제안 반박하기",
+      "context_ko": "{name}이 평가 작업에 설정한 배치 크기 때문에 결과가 계속 어긋났다는 걸 알게 됐다. 평가 담당 동료는 지난주 결과를 전부 버리자고 하고, {name}은 범위를 좁혀 설득해야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Do you have a minute? The batch size I set for the eval job is why the results kept disagreeing.",
+          "ko": "잠깐 시간 돼요? 제가 평가 잡에 설정한 배치 크기 때문에 결과가 계속 안 맞았던 거였어요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "평가 담당 동료",
+          "en": "Ugh, so all of last week's numbers are suspect? I say we throw out every run and start the evals over.",
+          "ko": "아, 그럼 지난주 숫자가 전부 못 믿을 거라는 거네요? 그냥 전부 버리고 평가를 처음부터 다시 하죠.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'd push back on that. Only the runs with padding enabled are affected, and I can rerun those in two hours.",
+          "ko": "그건 반대예요. 패딩을 켠 런만 영향을 받았고, 그건 제가 두 시간이면 다시 돌릴 수 있어요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "평가 담당 동료",
+          "en": "How can you be sure padding is the only issue? Last time you also said it was a small problem.",
+          "ko": "패딩만 문제라고 어떻게 확신해요? 지난번에도 작은 문제라고 하셨잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let me walk you through the reasoning. I diffed outputs per sample, and only padded batches differ by more than noise.",
+          "ko": "판단 근거를 설명할게요. 샘플별로 출력을 비교했더니 패딩된 배치만 노이즈 이상으로 달랐어요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d111-s5",
+      "title_ko": "서버 랙 앞에서 평균 트래픽 기준 용량 산정이 틀렸다고 인정하고 대안 내기",
+      "context_ko": "어제 트래픽 급증으로 서빙이 느려졌고, 설계 문서에서 평균 기준으로 용량을 잡자던 {name}의 판단이 틀렸음이 드러났다. 인프라 리드가 서빙 랙 앞에서 대책과 비용 문제를 따진다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "인프라 리드",
+          "en": "Our autoscaler sized for average traffic, and your design doc said that was enough. Yesterday's spike proves it wasn't. What now?",
+          "ko": "오토스케일러가 평균 트래픽 기준이었고 설계 문서도 그걸로 충분하다고 했죠. 어제 급증으로 아니란 게 드러났어요. 이제 어쩔 거예요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "You're right, I sized for averages and ignored bursts. I'm proposing a warm pool of four replicas for the p95 burst.",
+          "ko": "맞아요, 제가 평균 기준으로 잡고 급증은 무시했어요. p95 급증에 대비해 복제본 4개짜리 웜 풀을 제안할게요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "인프라 리드",
+          "en": "Four idle GPUs cost real money, and finance already pushed back on idle capacity once. Why not just buy more headroom?",
+          "ko": "GPU 네 개가 놀고 있으면 돈이 꽤 들고, 재무팀도 유휴 용량엔 이미 한 번 반대했어요. 그냥 여유분을 더 사면 안 돼요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's a fair concern — here's how we handle it: the warm pool shrinks overnight, and we cap it at four.",
+          "ko": "충분히 할 만한 걱정이에요. 웜 풀은 밤사이 줄어들게 하고 상한을 네 개로 묶어 둘게요.",
+          "is_target": true
+        }
+      ]
+    }
+  ]
+}
