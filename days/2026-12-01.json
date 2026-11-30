@@ -29,7 +29,8 @@
           "role_ko": "나",
           "en": "I'd push back on that. Duplicates leak into our eval set, so scores would rise without the model improving.",
           "ko": "그건 반대예요. 중복이 평가셋으로 새어 들어가서, 모델은 그대로인데 점수만 오를 거예요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I disagree, because duplicates make the eval scores rise."
         },
         {
           "n": 3,
@@ -45,7 +46,8 @@
           "role_ko": "나",
           "en": "That works as a compromise. Let's decontaminate against the eval set and cap duplicates per cluster, then compare.",
           "ko": "절충안으로는 괜찮네요. 평가셋 기준으로 오염을 제거하고 클러스터당 중복 상한을 둔 다음 비교해 봐요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's remove eval overlap and limit duplicates, then compare."
         }
       ]
     },
@@ -62,7 +64,8 @@
           "role_ko": "나",
           "en": "Before we start, I want to redo my explanation from last week about the eval set size. It came out confusing.",
           "ko": "시작 전에, 지난주 평가셋 크기 설명을 다시 하고 싶어요. 제가 헷갈리게 말씀드렸거든요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I want to explain the eval set size again."
         },
         {
           "n": 2,
@@ -78,7 +81,8 @@
           "role_ko": "나",
           "en": "Let me walk you through the reasoning. First, changing only the random seed moves our score by about one point.",
           "ko": "근거를 차근차근 설명드릴게요. 먼저 랜덤 시드만 바꿔도 점수가 1점 정도 움직여요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Changing the seed alone moves our score by a point."
         },
         {
           "n": 4,
@@ -94,7 +98,8 @@
           "role_ko": "나",
           "en": "Two thousand keeps the error bar small enough to see two-point gaps. A bigger set just burns compute.",
           "ko": "2,000개면 오차 범위가 충분히 작아서 2점 차이는 구분돼요. 더 키우면 연산만 낭비돼요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "This size is enough to see small score gaps."
         }
       ]
     },
@@ -119,7 +124,8 @@
           "role_ko": "나",
           "en": "That's a fair concern — here's how we handle it. We upgrade monthly on a branch and diff every metric before merging.",
           "ko": "좋은 우려예요. 저희는 이렇게 대처해요. 매달 브랜치에서 업그레이드하고, 병합 전에 모든 지표를 비교해요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "We upgrade monthly on a branch and compare every metric."
         },
         {
           "n": 3,
@@ -135,7 +141,8 @@
           "role_ko": "나",
           "en": "No, we investigate first. If the shift is a bug fix, we re-baseline and note the change in the changelog.",
           "ko": "아니요, 먼저 원인을 조사해요. 버그 수정 때문이면 기준선을 새로 잡고 변경 이력에 남겨요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "No, we check the cause before we update the baseline."
         }
       ]
     },
@@ -152,7 +159,8 @@
           "role_ko": "나",
           "en": "Can you play interviewer? Yesterday I froze when I had to explain why we distilled a smaller model.",
           "ko": "면접관 역할 좀 해줄래요? 어제 우리가 왜 더 작은 모델로 증류했는지 설명하다가 말문이 막혔거든요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Can you test me on why we made a smaller model?"
         },
         {
           "n": 2,
@@ -168,7 +176,8 @@
           "role_ko": "나",
           "en": "I'd push back on that. We measured quality first, and the small model kept ninety-seven percent of accuracy.",
           "ko": "그건 동의하기 어렵습니다. 품질을 먼저 측정했고, 작은 모델이 정확도의 97%를 유지했습니다.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I disagree, because we measured quality and the small model stayed accurate."
         },
         {
           "n": 4,
@@ -184,7 +193,8 @@
           "role_ko": "나",
           "en": "Good point. I'd show per-slice results, especially long inputs, and say honestly where the small model still loses.",
           "ko": "맞는 말이에요. 슬라이스별 결과, 특히 긴 입력을 보여주고 작은 모델이 아직 지는 부분을 솔직히 말할게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Good point, I'd show results by slice and where it loses."
         }
       ]
     },
@@ -209,7 +219,8 @@
           "role_ko": "나",
           "en": "I'd push back on that. All hundred samples are short prompts, so long inputs might break the quantization ranges.",
           "ko": "그건 반대예요. 샘플 100개가 전부 짧은 프롬프트라서, 긴 입력에서는 양자화 범위가 깨질 수 있어요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I disagree, because short prompts may not test long inputs."
         },
         {
           "n": 3,
@@ -225,7 +236,8 @@
           "role_ko": "나",
           "en": "Rare isn't zero, and one bad answer reaches a customer. Recalibrating with mixed lengths takes two hours, not days.",
           "ko": "드물다고 0은 아니고, 잘못된 답 하나가 고객에게 가요. 길이를 섞어 재보정하는 건 며칠이 아니라 두 시간이에요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Rare is not never, so one bad answer reaches customers."
         }
       ]
     }
