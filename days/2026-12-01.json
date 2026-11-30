@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "day": 112,
+  "date": "2026-12-01",
+  "week": 16,
+  "block": "tech-comm",
+  "theme": "2블록 통합 — 기술 판단을 말로 지키기",
+  "topic": "2블록 총복습 — 가장 어려웠던 설명 재구성",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d112-s1",
+      "title_ko": "탕비실에서 '중복 제거 필터 끄자'는 데이터 엔지니어에게 반박하기",
+      "context_ko": "탕비실에서 커피를 내리는 중, 데이터 엔지니어 Priya가 데이터가 모자라니 근접 중복 필터를 끄자고 한다. {name}은 중복이 평가셋으로 새어 들어가 점수가 부풀 것을 걱정한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "데이터 엔지니어",
+          "en": "The near-duplicate filter throws away eight percent of our corpus. We're short on data, so let's just switch it off for this run.",
+          "ko": "근접 중복 필터가 코퍼스의 8%를 날려요. 안 그래도 데이터가 부족한데, 이번 학습은 그냥 끄죠.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'd push back on that. Duplicates leak into our eval set, so scores would rise without the model improving.",
+          "ko": "그건 반대예요. 중복이 평가셋으로 새어 들어가서, 모델은 그대로인데 점수만 오를 거예요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "데이터 엔지니어",
+          "en": "But eight percent is real data. Can't we filter only against the eval set and keep the rest of the duplicates?",
+          "ko": "그래도 8%면 진짜 데이터인데요. 평가셋 기준으로만 거르고 나머지 중복은 두면 안 돼요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That works as a compromise. Let's decontaminate against the eval set and cap duplicates per cluster, then compare.",
+          "ko": "절충안으로는 괜찮네요. 평가셋 기준으로 오염을 제거하고 클러스터당 중복 상한을 둔 다음 비교해 봐요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d112-s2",
+      "title_ko": "화상회의에서 지난주 이해 못 한 평가셋 크기 설명을 처음부터 다시 풀기",
+      "context_ko": "지난주 '평가셋 2,000개면 충분하다'는 설명이 매니저에게 제대로 전달되지 않았다. 오늘 화상회의에서 {name}이 같은 내용을 처음부터 다시 구성해 설명한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before we start, I want to redo my explanation from last week about the eval set size. It came out confusing.",
+          "ko": "시작 전에, 지난주 평가셋 크기 설명을 다시 하고 싶어요. 제가 헷갈리게 말씀드렸거든요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "Please do. I didn't follow why two thousand examples is enough, and I need to tell leadership whether the gain is real.",
+          "ko": "그래 주세요. 왜 2,000개로 충분한지 이해가 안 됐고, 이 개선이 진짜인지 윗선에 알려야 하거든요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let me walk you through the reasoning. First, changing only the random seed moves our score by about one point.",
+          "ko": "근거를 차근차근 설명드릴게요. 먼저 랜덤 시드만 바꿔도 점수가 1점 정도 움직여요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "So a half-point improvement could just be noise. Then why did we pick two thousand examples instead of something bigger?",
+          "ko": "그럼 0.5점 개선은 그냥 노이즈일 수 있겠네요. 그런데 왜 더 큰 게 아니라 2,000개로 했죠?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Two thousand keeps the error bar small enough to see two-point gaps. A bigger set just burns compute.",
+          "ko": "2,000개면 오차 범위가 충분히 작아서 2점 차이는 구분돼요. 더 키우면 연산만 낭비돼요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d112-s3",
+      "title_ko": "모니터 앞에서 평가 도구 버전 고정이 업그레이드를 막는다는 신입의 우려에 답하기",
+      "context_ko": "모니터 여러 대가 붙은 자리에서 신입 Sam이 평가 하니스의 라이브러리 버전을 전부 고정해 둔 이유를 묻는다. 업그레이드가 영영 막힐까 걱정하는 상황이다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "신입 엔지니어",
+          "en": "I noticed we pin every library version in the eval harness. Won't that block us from upgrading and leave us stuck on old versions?",
+          "ko": "평가 하니스에서 라이브러리 버전을 전부 고정해 두셨더라고요. 그러면 업그레이드가 막혀서 옛 버전에 갇히지 않나요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's a fair concern — here's how we handle it. We upgrade monthly on a branch and diff every metric before merging.",
+          "ko": "좋은 우려예요. 저희는 이렇게 대처해요. 매달 브랜치에서 업그레이드하고, 병합 전에 모든 지표를 비교해요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "신입 엔지니어",
+          "en": "And if a metric shifts after an upgrade? Do we just accept the new number as the baseline?",
+          "ko": "업그레이드 후에 지표가 바뀌면요? 그냥 새 숫자를 기준선으로 받아들이나요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "No, we investigate first. If the shift is a bug fix, we re-baseline and note the change in the changelog.",
+          "ko": "아니요, 먼저 원인을 조사해요. 버그 수정 때문이면 기준선을 새로 잡고 변경 이력에 남겨요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d112-s4",
+      "title_ko": "점심 테이블에서 면접 연습: '그냥 싼 쪽 고른 거 아니에요?'에 답하기",
+      "context_ko": "이직 면접을 앞둔 {name}이 전 동료 Marco와 점심을 먹으며 모의 면접을 한다. 어제 소형 모델로 증류한 이유를 설명하다 얼어붙은 질문을 다시 시도한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Can you play interviewer? Yesterday I froze when I had to explain why we distilled a smaller model.",
+          "ko": "면접관 역할 좀 해줄래요? 어제 우리가 왜 더 작은 모델로 증류했는지 설명하다가 말문이 막혔거든요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "전 동료",
+          "en": "Sure. So why distill at all? It sounds like you picked the cheaper option and hoped quality would hold up.",
+          "ko": "좋아요. 그래서 왜 굳이 증류했죠? 그냥 싼 쪽 고르고 품질이 버티길 바란 것처럼 들리는데요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'd push back on that. We measured quality first, and the small model kept ninety-seven percent of accuracy.",
+          "ko": "그건 동의하기 어렵습니다. 품질을 먼저 측정했고, 작은 모델이 정확도의 97%를 유지했습니다.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "전 동료",
+          "en": "Better. But which ninety-seven percent? Averages hide failures, and an interviewer will ask about the hardest cases next.",
+          "ko": "나아졌네요. 근데 어느 97%죠? 평균은 실패를 가리니까, 면접관은 다음에 제일 어려운 케이스를 물을 거예요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good point. I'd show per-slice results, especially long inputs, and say honestly where the small model still loses.",
+          "ko": "맞는 말이에요. 슬라이스별 결과, 특히 긴 입력을 보여주고 작은 모델이 아직 지는 부분을 솔직히 말할게요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d112-s5",
+      "title_ko": "랩 앞에서 'int8 보정 샘플 100개면 충분하다'는 하드웨어 엔지니어에게 반박하기",
+      "context_ko": "엣지 장비가 쌓인 랩 앞에서 하드웨어 엔지니어 Dana가 오늘 int8 빌드를 출시하자고 한다. {name}은 보정 샘플이 전부 짧은 입력이라는 점을 알고 있다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "하드웨어 엔지니어",
+          "en": "The int8 build passed on my hundred calibration samples. Can we ship it to the edge devices today?",
+          "ko": "제 보정 샘플 100개로 int8 빌드가 통과했어요. 오늘 엣지 장비에 내보내도 되죠?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'd push back on that. All hundred samples are short prompts, so long inputs might break the quantization ranges.",
+          "ko": "그건 반대예요. 샘플 100개가 전부 짧은 프롬프트라서, 긴 입력에서는 양자화 범위가 깨질 수 있어요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "하드웨어 엔지니어",
+          "en": "Long inputs are rare in production. Is a full recalibration really worth delaying the release over a corner case?",
+          "ko": "프로덕션에서 긴 입력은 드물어요. 극단적인 케이스 때문에 전체 재보정하며 출시를 미룰 가치가 있나요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Rare isn't zero, and one bad answer reaches a customer. Recalibrating with mixed lengths takes two hours, not days.",
+          "ko": "드물다고 0은 아니고, 잘못된 답 하나가 고객에게 가요. 길이를 섞어 재보정하는 건 며칠이 아니라 두 시간이에요.",
+          "is_target": true
+        }
+      ]
+    }
+  ]
+}
