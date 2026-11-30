@@ -21,7 +21,8 @@
           "role_ko": "나",
           "en": "The cluster team rejected our request for sixty-four GPUs, so I redrew the plan on the board.",
           "ko": "클러스터 팀에서 GPU 64장 요청을 거절해서, 계획을 보드에 다시 그려 봤어요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "The cluster team rejected our GPU request, so I changed the plan."
         },
         {
           "n": 2,
@@ -37,7 +38,8 @@
           "role_ko": "나",
           "en": "Let me walk you through the reasoning: we run four small proxy models first and fit the scaling curve.",
           "ko": "근거를 설명드릴게요. 작은 대리 모델 네 개를 먼저 돌려서 스케일링 곡선을 맞춰 볼 겁니다.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "We test small proxy models first, then fit the scaling curve."
         },
         {
           "n": 4,
@@ -53,7 +55,8 @@
           "role_ko": "나",
           "en": "Then we request eight GPUs for one confirmation run, which is a much easier ask than sixty-four.",
           "ko": "그럼 확인용 한 번만 GPU 8장을 요청하죠. 64장보다는 훨씬 받아들이기 쉬운 요청이에요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Then we request fewer GPUs for one confirmation run."
         }
       ]
     },
@@ -78,7 +81,8 @@
           "role_ko": "나",
           "en": "Then let's keep only every fifth checkpoint and move older ones to the cold tier tonight.",
           "ko": "그럼 체크포인트는 다섯 개마다 하나만 남기고, 오래된 건 오늘 밤 콜드 티어로 옮기죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's keep fewer checkpoints and move old ones to cold tier tonight."
         },
         {
           "n": 3,
@@ -94,7 +98,8 @@
           "role_ko": "나",
           "en": "Fair point, so we'll always keep the best-eval checkpoint plus a weekly snapshot, and I'll write the retention rule down.",
           "ko": "맞는 말이에요. 평가 최고 체크포인트와 주간 스냅샷은 항상 남기고, 보관 규칙은 제가 문서로 적어 둘게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Good point, so we'll keep the top checkpoint and a weekly one."
         }
       ]
     },
@@ -111,7 +116,8 @@
           "role_ko": "나",
           "en": "I saw finance declined the credits for our LLM judge. How should we evaluate the new checkpoint?",
           "ko": "재무에서 LLM 판정 크레딧을 거절했다고 들었어요. 새 체크포인트는 어떻게 평가할까요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Without judge credits, how should we evaluate the new checkpoint?"
         },
         {
           "n": 2,
@@ -127,7 +133,8 @@
           "role_ko": "나",
           "en": "I'd push back on that. Fifty samples gives us a huge error bar, and we'd miss regressions.",
           "ko": "그건 반대예요. 50개면 오차 범위가 너무 커서 성능 하락을 놓칠 수 있어요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Small samples have huge error, so we'd miss regressions."
         },
         {
           "n": 4,
@@ -143,7 +150,8 @@
           "role_ko": "나",
           "en": "Run an open-weight judge on our own GPUs overnight, then hand-check a small slice to calibrate it.",
           "ko": "우리 GPU에서 오픈 웨이트 판정 모델을 밤새 돌리고, 일부만 직접 확인해서 보정하죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Run an open judge on our GPUs, then check some samples."
         }
       ]
     },
@@ -168,7 +176,8 @@
           "role_ko": "나",
           "en": "Spreadsheets will break once we hit fifty runs a week. Why not self-host an open-source tracker inside our network?",
           "ko": "주 50회 실험쯤 되면 스프레드시트는 무너져요. 사내망 안에 오픈소스 트래커를 직접 띄우면 어때요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Spreadsheets will fail soon, so why not host our own tool?"
         },
         {
           "n": 3,
@@ -184,7 +193,8 @@
           "role_ko": "나",
           "en": "That's a fair concern — here's how we handle it: containerized, auto-updated monthly, and I'm the on-call owner.",
           "ko": "맞는 걱정이에요. 컨테이너로 띄우고 매달 자동 업데이트하고, 담당자는 제가 할게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "It updates itself monthly, and I'll be the owner."
         }
       ]
     },
@@ -209,7 +219,8 @@
           "role_ko": "나",
           "en": "Then let's cap each GPU's power and see how much throughput we actually lose first.",
           "ko": "그럼 GPU별 전력을 제한해 보고, 처리량이 실제로 얼마나 줄어드는지부터 봐요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "First, let's cap each GPU's power and measure the speed loss."
         },
         {
           "n": 3,
@@ -225,7 +236,8 @@
           "role_ko": "나",
           "en": "Often a modest cap costs only a few percent speed, but I'll benchmark it tonight and share the numbers.",
           "ko": "적당한 제한이면 속도 손실이 몇 퍼센트에 그치는 경우가 많아요. 오늘 밤 측정해서 숫자를 공유할게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "A small cap often costs little speed, and I'll test it tonight."
         }
       ]
     }
