@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "day": 114,
+  "date": "2026-12-03",
+  "week": 17,
+  "block": "meeting-lead",
+  "theme": "회의를 여는 법",
+  "topic": "아젠다를 공유하고 시간 배분 정하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d114-s1",
+      "title_ko": "화상회의 시작: 아젠다를 공유하고 시간을 쪼개기",
+      "context_ko": "30분짜리 주간 싱크를 화상으로 연 {name}이 화면에 아젠다를 띄운다. 데이터 리드는 오염 검사에 시간이 더 필요하다고 주장한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I shared the agenda in chat. The goal today is to decide which eval set we freeze before next week's run.",
+          "ko": "아젠다는 채팅에 공유해 뒀어요. 오늘 목표는 다음 주 학습 전에 어떤 평가셋을 동결할지 정하는 겁니다.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "데이터 리드",
+          "en": "Got it. But I only have until half past, and the contamination check alone could eat twenty minutes. Can we start there?",
+          "ko": "알겠어요. 근데 저는 30분까지만 가능한데, 오염 검사만 해도 20분은 걸릴 수 있어요. 거기부터 시작할까요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We have 30 minutes, so let's give contamination ten, the freeze decision fifteen, and keep five for next steps.",
+          "ko": "30분이니까 오염 검사 10분, 동결 결정 15분, 다음 단계 5분으로 가시죠.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "데이터 리드",
+          "en": "Ten might be tight. I'd like to show the overlap numbers for all three candidate sets before anyone votes.",
+          "ko": "10분은 빠듯할 수도 있어요. 투표 전에 후보 세 개 전부의 중복률 수치를 보여드리고 싶거든요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Fair point. Show the numbers in ten minutes, then we vote. I'll watch the clock and ping you at minute eight.",
+          "ko": "맞는 말씀이에요. 10분 안에 수치를 보여주시고 그다음 투표해요. 제가 시간 보다가 8분에 알려드릴게요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d114-s2",
+      "title_ko": "복도에서 회의 직전 안건 추가 요청 미루기",
+      "context_ko": "회의실로 가는 복도에서 인프라 담당 동료가 GPU 쿼터 안건을 오늘 아젠다에 끼워 넣어 달라고 한다. 이미 시간이 꽉 찬 상태다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "Hey, can you squeeze a quick item about the GPU quota into today's agenda? It's only five minutes, I promise.",
+          "ko": "저기, 오늘 아젠다에 GPU 쿼터 건 하나만 끼워 줄 수 있어요? 딱 5분이면 돼요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's park that for now. If we have time at the end, I'll add it as a follow-up.",
+          "ko": "그건 일단 보류해 두죠. 끝에 시간이 남으면 후속 안건으로 넣을게요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "Last time 'at the end' meant never. The quota resets Friday, so we really can't wait for another meeting.",
+          "ko": "지난번에도 '끝에'는 결국 안 하는 거였잖아요. 쿼터가 금요일에 초기화돼서 다음 회의까진 못 기다려요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Understood. Send me two lines on what you need decided, and I'll put it on the agenda with a five-minute limit.",
+          "ko": "알겠어요. 뭘 결정해야 하는지 두 줄만 보내 주시면 5분 제한으로 아젠다에 넣을게요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d114-s3",
+      "title_ko": "화이트보드 앞에서 시간 배분을 두고 협상하기",
+      "context_ko": "{name}이 화이트보드에 항목별 시간을 적어 놨는데, 연구원이 자기 ablation 결과에 5분은 너무 짧다고 항의한다. 전체는 30분으로 고정이다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "연구원",
+          "en": "You gave my ablation results only five minutes? The reviewers' concerns on that will take at least fifteen to walk through.",
+          "ko": "제 ablation 결과에 5분만 줬어요? 리뷰어 우려 사항 설명하려면 최소 15분은 필요한데요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's fair, but the board only adds up to thirty minutes. Which item would you shrink to make room for ablations?",
+          "ko": "맞는 말씀인데, 보드 전체가 30분이라서요. ablation 자리를 만들려면 어느 항목을 줄이는 게 좋을까요?",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "연구원",
+          "en": "The tokenizer update is just an FYI. Move it to the doc and give me those ten minutes.",
+          "ko": "토크나이저 업데이트는 그냥 공유용이잖아요. 문서로 돌리고 그 10분을 저한테 주세요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Okay, I'll mark the tokenizer async and give ablations twelve minutes. I'll also write owner names so nobody drifts.",
+          "ko": "좋아요, 토크나이저는 비동기 공유로 돌리고 ablation에 12분 드릴게요. 딴 길로 새지 않게 담당자 이름도 적어 둘게요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d114-s4",
+      "title_ko": "점심 테이블에서 내일 리뷰의 진행 순서 맞추기",
+      "context_ko": "점심을 먹으며 {name}과 공동 리드가 내일 40분짜리 설계 리뷰의 순서를 정한다. 한쪽은 상태 공유부터, 다른 쪽은 결정부터 하자고 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "For tomorrow's review, I'd put the decision first while everyone's fresh. Status updates can go in the doc beforehand.",
+          "ko": "내일 리뷰는 다들 집중력 좋을 때 결정부터 하면 좋겠어요. 상태 공유는 미리 문서에 적어 두고요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "공동 리드",
+          "en": "Starting cold with the hardest topic usually derails people. A five-minute status warm-up helps them settle in.",
+          "ko": "준비 없이 제일 어려운 주제로 시작하면 오히려 흐트러지더라고요. 5분 정도 상태 공유로 워밍업하는 게 나아요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Maybe two minutes of status, then straight to the decision. Anything longer goes in the doc.",
+          "ko": "상태 공유는 2분만 하고 바로 결정으로 넘어가면 어때요? 더 길어지는 건 문서로 돌리고요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "공동 리드",
+          "en": "Deal. How do we split the forty minutes after that?",
+          "ko": "좋아요. 그럼 40분은 그 뒤로 어떻게 나눌까요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'd say twenty for the decision, ten for risks, and eight as buffer, since these always run over.",
+          "ko": "결정에 20분, 리스크에 10분, 예비로 8분이요. 이런 회의는 항상 길어지니까요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d114-s5",
+      "title_ko": "회의 도중 시간이 새는 것을 끊고 본론으로 돌아오기",
+      "context_ko": "유리벽 회의실에서 12분째 첫 안건이 끝나지 않자 매니저가 체크포인트 정책 논의는 언제 하느냐고 묻는다. {name}이 진행을 되돌려야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "We're twelve minutes in and still on item one. I came for the checkpoint policy, so can we get there?",
+          "ko": "벌써 12분 지났는데 아직 첫 안건이네요. 저는 체크포인트 정책 때문에 왔는데, 거기로 넘어갈 수 있을까요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Sorry, I let that run. The goal today is to decide the checkpoint policy, so I'm cutting the loss-spike debate here.",
+          "ko": "죄송해요, 제가 너무 끌었네요. 오늘 목표는 체크포인트 정책을 정하는 거라서 loss 스파이크 논의는 여기서 끊을게요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "Fine, but the loss-spike issue isn't resolved. Somebody needs to own it before we leave this room.",
+          "ko": "좋아요, 근데 loss 스파이크 문제는 아직 해결 안 됐잖아요. 이 방 나가기 전에 담당자는 정해야 해요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Agreed. Sam takes it as an action item, due Friday, and we have eighteen minutes left for the policy.",
+          "ko": "동의해요. Sam이 금요일 기한으로 액션 아이템을 맡고, 정책 논의에는 18분 남겼습니다.",
+          "is_target": true
+        }
+      ]
+    }
+  ]
+}

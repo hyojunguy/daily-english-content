@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-01T21:04:12+00:00",
+  "updated": "2026-12-02T21:04:16+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 113,
-  "total_days": 97,
-  "total_turns": 2091,
-  "total_target_turns": 1137,
+  "latest_day": 114,
+  "total_days": 98,
+  "total_turns": 2113,
+  "total_target_turns": 1149,
   "days": [
     {
       "day": 1,
@@ -1558,6 +1558,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-02.json"
+    },
+    {
+      "day": 114,
+      "date": "2026-12-03",
+      "week": 17,
+      "block": "meeting-lead",
+      "theme": "회의를 여는 법",
+      "topic": "아젠다를 공유하고 시간 배분 정하기",
+      "difficulty": 3,
+      "situations": 5,
+      "turns": 22,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-03.json"
     }
   ]
 }
