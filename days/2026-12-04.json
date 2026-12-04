@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 115,
+  "date": "2026-12-04",
+  "week": 17,
+  "block": "meeting-lead",
+  "theme": "회의를 여는 법",
+  "topic": "참석자 각자의 역할을 짚어주기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d115-s1",
+      "title_ko": "화상회의 시작: 기록 담당과 시간 담당 정하기",
+      "context_ko": "구형 평가 스위트를 폐기할지 정하는 원격 회의 첫 1분입니다. 안건 외 얘기부터 꺼내려는 참석자가 있어, 역할을 먼저 나눠 주고 회의를 궤도에 올려야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Okay, let's start. The goal today is to decide whether we retire the old eval suite. Priya, could you take notes?",
+          "ko": "자, 시작하죠. 오늘 목표는 예전 평가 스위트를 폐기할지 정하는 겁니다. 프리야, 기록 좀 맡아 줄래요?",
+          "is_target": true,
+          "en_easy": "Today we decide if we retire the old eval suite."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 리서처",
+          "en": "Sure, but I wanted to say something about benchmark contamination first. I actually have a few slides on it ready.",
+          "ko": "네, 그런데 먼저 벤치마크 오염 얘기를 좀 하고 싶어서요. 사실 관련 슬라이드도 몇 장 준비했어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's park that for now, and I'll put it on the list. Marco, can you keep an eye on the clock?",
+          "ko": "그건 일단 보류하죠. 목록에 적어 둘게요. 마르코, 시간 좀 챙겨 줄 수 있어요?",
+          "is_target": true,
+          "en_easy": "Can you watch the time for us?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "추론 엔지니어",
+          "en": "Yes, I can do that. How long do we have, and when should I warn you?",
+          "ko": "네, 할게요. 시간이 얼마나 되고, 언제 알려드리면 될까요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We have 30 minutes, so give me a warning at the 20-minute mark. We need time to vote.",
+          "ko": "30분이니까 20분 지났을 때 알려 주세요. 투표할 시간은 남겨야 하니까요.",
+          "is_target": true,
+          "en_easy": "Please tell me at 20 minutes, so we can vote."
+        }
+      ]
+    },
+    {
+      "id": "d115-s2",
+      "title_ko": "책상 모서리에서 발표를 꺼리는 동료에게 발표자 역할 맡기기",
+      "context_ko": "내일 평가 리뷰에서 데이터 품질 파트를 맡아 달라는 부탁에 동료가 부담스러워합니다. 왜 이 사람이어야 하는지, 어디까지 맡고 어디서부터 내가 받쳐 줄지 분명히 해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "데이터 담당 동료",
+          "en": "Why am I presenting tomorrow? You ran the eval, so you should walk everyone through the numbers, not me.",
+          "ko": "내일 발표를 왜 제가 해요? 평가는 당신이 돌렸으니까 숫자 설명도 당신이 하는 게 맞죠.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "You built the data pipeline, so you're the only one who can answer the tough questions. I'll run the meeting itself.",
+          "ko": "데이터 파이프라인을 만든 분이니까 까다로운 질문에 답할 수 있는 건 당신뿐이에요. 회의 진행은 제가 할게요.",
+          "is_target": true,
+          "en_easy": "You built the pipeline, so only you can answer the hard questions."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "데이터 담당 동료",
+          "en": "Fine, but what if someone asks about the sampling and I blank? Ten people will be watching me.",
+          "ko": "알겠는데, 누가 샘플링에 대해 물었는데 머리가 하얘지면요? 열 명이 쳐다볼 텐데.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll jump in on anything outside your slides. Your job is five minutes on data quality, then you can sit back.",
+          "ko": "슬라이드 밖 질문은 제가 받을게요. 맡을 건 데이터 품질 5분이고, 끝나면 편하게 앉아 계세요.",
+          "is_target": true,
+          "en_easy": "I'll answer any question outside your slides."
+        }
+      ]
+    },
+    {
+      "id": "d115-s3",
+      "title_ko": "화이트보드 앞에서 누가 결정권자인지 먼저 정리하기",
+      "context_ko": "체크포인트 포맷을 정하는 설계 회의 직전, 인프라 리드가 자신이 승인자인지 자문 역할인지 묻습니다. 참석자마다 역할을 못 박지 않으면 나중에 결정이 뒤집힐 수 있습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "인프라 리드",
+          "en": "Before we start, am I here to approve this or just to give input? I don't want to block anyone later.",
+          "ko": "시작 전에 하나만요. 저는 승인하러 온 건가요, 의견만 주러 온 건가요? 나중에 발목 잡고 싶진 않아서요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good question. You're the decider on the serving side, and Lin's the decider on training. I'm just facilitating.",
+          "ko": "좋은 질문이에요. 서빙 쪽 결정은 당신이, 학습 쪽 결정은 린이 해요. 저는 진행만 맡을게요.",
+          "is_target": true,
+          "en_easy": "You decide serving, and the other person decides training."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "인프라 리드",
+          "en": "Okay. And what about the two interns in the back? They seem to be writing down everything.",
+          "ko": "알겠어요. 그럼 뒤에 앉은 인턴 둘은요? 전부 받아 적고 있던데.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "They're observers today, so no decisions from them. The goal today is to decide the checkpoint format, nothing else.",
+          "ko": "오늘은 참관자라서 결정에는 관여하지 않아요. 오늘 목표는 체크포인트 포맷을 정하는 것, 그것뿐입니다.",
+          "is_target": true,
+          "en_easy": "They only watch today, so they don't make decisions."
+        }
+      ]
+    },
+    {
+      "id": "d115-s4",
+      "title_ko": "점심 테이블에서 공동 진행자와 내일 회의 분담하기",
+      "context_ko": "내일 리뷰를 함께 이끌 동료가 타임키퍼만 하겠다며 발언을 피합니다. 한 섹션을 맡게 하되 부담을 줄여 주는 방식으로 역할을 나눠야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "For tomorrow, can you run the first half and I'll take the second? Then we each own one decision.",
+          "ko": "내일은 전반부를 당신이 진행하고 후반부는 제가 맡을까요? 그러면 각자 결정 하나씩 책임지는 거예요.",
+          "is_target": true,
+          "en_easy": "Can you run the first half, and I run the second?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "공동 진행자",
+          "en": "I'd rather just be the timekeeper. Running a section feels like a lot, and last time I rambled way too long.",
+          "ko": "저는 그냥 시간 담당만 하면 안 될까요? 섹션 진행은 부담이고, 지난번엔 제가 너무 길게 떠들었잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "You can keep time too, but pick one agenda item to own. Ten minutes on the rollout plan is plenty.",
+          "ko": "시간 담당도 같이 해도 되는데, 안건 하나는 직접 맡아 주세요. 롤아웃 계획 10분이면 충분해요.",
+          "is_target": true,
+          "en_easy": "Please choose one agenda item to lead."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "공동 진행자",
+          "en": "Okay, rollout plan. But if the PM keeps pushing for dates, can you step in? I get flustered.",
+          "ko": "좋아요, 롤아웃 계획으로 할게요. 대신 PM이 계속 날짜를 밀어붙이면 끼어들어 줄래요? 제가 당황하는 편이라서.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Yes. If a topic goes off track, I'll say \"Let's park that for now\" and move us on.",
+          "ko": "그럼요. 얘기가 샛길로 빠지면 제가 \"그건 일단 보류하죠\" 하고 넘길게요.",
+          "is_target": true,
+          "en_easy": "Yes, I'll stop us if we talk about other things."
+        }
+      ]
+    },
+    {
+      "id": "d115-s5",
+      "title_ko": "랙 앞에서 점검 작업 전 역할 나누기",
+      "context_ko": "클러스터 마이그레이션 점검 창이 곧 열립니다. 서버실 앞에 모인 세 사람이 명령 입력, 대시보드 감시, 외부 공지를 각각 누가 맡을지 정해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "온콜 엔지니어",
+          "en": "I'm ready to run the migration script. Wait, should Anna and I both type commands, or only one of us?",
+          "ko": "마이그레이션 스크립트 돌릴 준비 됐어요. 잠깐, 애나랑 제가 둘 다 명령을 쳐요, 아니면 한 명만요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Only you. One person drives, Anna watches the dashboards, and I handle all the messages to the team.",
+          "ko": "당신만요. 한 명이 운전하고, 애나는 대시보드를 보고, 팀 공지는 제가 전부 맡을게요.",
+          "is_target": true,
+          "en_easy": "Only you drive, and I send all the team messages."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "온콜 엔지니어",
+          "en": "What if I see something strange on the console? Do I stop right away or ask you first?",
+          "ko": "콘솔에서 이상한 걸 보면요? 바로 멈춰요, 아니면 먼저 물어봐요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We have 30 minutes, so pausing is cheap. If anything looks wrong, say stop out loud and we all freeze.",
+          "ko": "시간이 30분이라 잠깐 멈춰도 부담 없어요. 이상하면 큰 소리로 \"스톱\" 하세요. 다 같이 멈출게요.",
+          "is_target": true,
+          "en_easy": "Pausing is cheap, so say stop if anything looks wrong."
+        }
+      ]
+    }
+  ]
+}
