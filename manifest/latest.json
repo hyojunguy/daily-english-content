@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T21:03:54+00:00",
+  "updated": "2026-12-04T21:07:32+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 115,
-  "total_days": 99,
-  "total_turns": 2135,
-  "total_target_turns": 1161,
+  "latest_day": 116,
+  "total_days": 100,
+  "total_turns": 2157,
+  "total_target_turns": 1173,
   "days": [
     {
       "day": 1,
@@ -1590,6 +1590,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-04.json"
+    },
+    {
+      "day": 116,
+      "date": "2026-12-05",
+      "week": 17,
+      "block": "meeting-lead",
+      "theme": "회의를 여는 법",
+      "topic": "지난 회의 액션 아이템 점검으로 시작하기",
+      "difficulty": 3,
+      "situations": 5,
+      "turns": 22,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-05.json"
     }
   ]
 }

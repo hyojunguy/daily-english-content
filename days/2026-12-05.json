@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 116,
+  "date": "2026-12-05",
+  "week": 17,
+  "block": "meeting-lead",
+  "theme": "회의를 여는 법",
+  "topic": "지난 회의 액션 아이템 점검으로 시작하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d116-s1",
+      "title_ko": "화상회의 첫머리: 지난주 액션 아이템부터 훑기",
+      "context_ko": "주간 싱크 시작 직후, 한 명이 아직 접속 전이다. {name}은 지난주 액션 아이템 점검부터 하자고 정하고, 일정이 밀린 팀원의 새 기한을 받아야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "프로젝트 매니저",
+          "en": "Hey, we're all here except Raj. Should we wait, or just start? I know you wanted to run through last week's items first.",
+          "ko": "라지 빼고는 다 들어왔어요. 기다릴까요, 그냥 시작할까요? 지난주 액션 아이템부터 보고 싶어 하셨잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's start. We have 30 minutes, so I'll go through last week's action items first, then move to the eval results.",
+          "ko": "시작하죠. 30분밖에 없으니까 지난주 액션 아이템부터 보고, 그다음에 평가 결과로 넘어갈게요.",
+          "is_target": true,
+          "en_easy": "We have 30 minutes, so let's review last week's tasks first."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "프로젝트 매니저",
+          "en": "Fine, but heads up, my tokenizer cleanup item isn't done. I got pulled into an on-call incident on Tuesday and never got back to it.",
+          "ko": "네, 근데 미리 말씀드리면 제 토크나이저 정리 건은 아직이에요. 화요일에 온콜 장애에 불려가서 그 뒤로 못 돌아왔어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Thanks for flagging it early. Can you give me a new date so I can update the tracker?",
+          "ko": "미리 말해줘서 고마워요. 새 날짜 하나만 주실래요? 트래커에 바로 반영할게요.",
+          "is_target": true,
+          "en_easy": "Can you give me the new date?"
+        }
+      ]
+    },
+    {
+      "id": "d116-s2",
+      "title_ko": "화이트보드 스탠드업: 딴 이야기는 일단 보류",
+      "context_ko": "화이트보드 앞 스탠드업에서 {name}이 지난 목요일에 정한 액션 아이템 세 개를 먼저 확인하려 한다. 동료가 손실 급등 이야기로 새려 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Quick check before we start: last Thursday we agreed on three action items. Did the dataset dedup finish?",
+          "ko": "시작 전에 잠깐 확인할게요. 지난 목요일에 액션 아이템 세 개 정했잖아요. 데이터셋 중복 제거는 끝났나요?",
+          "is_target": true,
+          "en_easy": "Did you remove the repeated rows in the dataset?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Mostly. The job finished, but I haven't checked the output yet. Also, can we talk about why the loss spiked on the new data mix?",
+          "ko": "거의요. 작업은 끝났는데 결과는 아직 못 봤어요. 그리고 새 데이터 혼합에서 손실이 왜 튀었는지도 얘기해도 될까요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good question, but let's park that for now. I want to close out these three items first.",
+          "ko": "좋은 질문인데 그건 일단 보류하죠. 이 세 건부터 먼저 정리하고 싶어요.",
+          "is_target": true,
+          "en_easy": "Good question, but let's talk about it later."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Okay, fair. I'll add the loss spike to the parking lot on the board so we don't forget it.",
+          "ko": "알겠어요, 맞는 말이네요. 잊지 않게 손실 급등은 보드 구석 보류 칸에 적어둘게요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Great, thanks. Can you check the dedup output by end of day and post the row counts in the channel?",
+          "ko": "좋아요, 고마워요. 오늘 안에 중복 제거 결과 확인하고 행 수를 채널에 올려줄 수 있어요?",
+          "is_target": true,
+          "en_easy": "Please check the results today and post the row numbers."
+        }
+      ]
+    },
+    {
+      "id": "d116-s3",
+      "title_ko": "유리벽 회의실 1:1: 밀린 벤치마크와 막힌 이유",
+      "context_ko": "매니저가 지난번에 약속한 지연 시간 벤치마크 진행 상황을 묻는다. 금요일 보고가 걸려 있고, {name}은 접근 권한 때문에 막혔던 사실을 설명해야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "You said last time you'd have the latency benchmark done by now. Where does that stand? I need to tell leadership something Friday.",
+          "ko": "지난번에 지금쯤이면 지연 시간 벤치마크가 끝난다고 하셨잖아요. 어디까지 됐어요? 금요일에 윗선에 말해야 해서요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "It's about 80 percent done. I was blocked for two days waiting on cluster access, which finally came through this morning.",
+          "ko": "80퍼센트쯤 됐어요. 클러스터 접근 권한을 기다리느라 이틀 막혀 있었는데 오늘 아침에 겨우 풀렸어요.",
+          "is_target": true,
+          "en_easy": "It's 80 percent done because cluster access came late."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "Okay, but blocked isn't something I can hear on Friday. Next time tell me on day one, and I can escalate.",
+          "ko": "그렇군요. 근데 금요일에 막혀서 못 했다는 말은 곤란해요. 다음엔 첫날 말해주면 제가 올릴 수 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's fair. I'll flag blockers in our channel the same day, and I'll send you the benchmark results by Thursday noon.",
+          "ko": "맞는 말씀이에요. 막히면 당일에 채널에 올리고, 벤치마크 결과는 목요일 정오까지 보낼게요.",
+          "is_target": true,
+          "en_easy": "I'll send you the benchmark results on Thursday."
+        }
+      ]
+    },
+    {
+      "id": "d116-s4",
+      "title_ko": "서버 랙 앞: 점검 전 지난 액션 아이템 확인",
+      "context_ko": "서버 랙 앞에서 작업 시작 직전, {name}이 지난주 항목을 점검하다가 드라이브 교체 때 체크포인트 백업이 빠진 걸 발견한다. 학습 작업이 곧 시작된다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before we touch anything, let's review last week's action items. Did anyone swap the failing NVMe drive in rack four?",
+          "ko": "뭐든 손대기 전에 지난주 액션 아이템부터 확인하죠. 4번 랙의 불량 NVMe 드라이브는 누가 교체했나요?",
+          "is_target": true,
+          "en_easy": "Who changed the broken drive last week?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "I did. But I skipped the checkpoint backup, since nobody told me it was part of the task. It's still on the old drive.",
+          "ko": "제가 했어요. 근데 체크포인트 백업은 건너뛰었어요. 작업에 포함이라고 아무도 안 알려줘서요. 아직 옛 드라이브에 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Okay, that's a gap in how we wrote the item. Let's add a backup step to the checklist right now.",
+          "ko": "알겠어요, 그건 항목을 쓴 방식에 구멍이 있었네요. 체크리스트에 백업 단계를 지금 바로 추가하죠.",
+          "is_target": true,
+          "en_easy": "Okay, let's add the missing step now."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "Sure. We have 30 minutes before the training job kicks off, though. Is that enough to copy 2 terabytes?",
+          "ko": "좋아요. 근데 학습 작업 시작까지 30분밖에 없어요. 2테라바이트를 복사하기에 충분할까요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Probably not, so let's copy only the latest three checkpoints first, and finish the rest after the job starts.",
+          "ko": "아마 안 될 거예요. 최신 체크포인트 세 개만 먼저 복사하고 나머지는 작업 시작 후에 끝내죠.",
+          "is_target": true,
+          "en_easy": "Probably not, so let's copy the newest files first."
+        }
+      ]
+    },
+    {
+      "id": "d116-s5",
+      "title_ko": "모니터 앞: 두 달 묵은 액션 아이템 정리",
+      "context_ko": "새로 합류한 팀원이 모니터에 띄운 트래커에 열린 항목이 40개나 쌓여 있다. {name}은 닫을 것, 유지할 것, 넘길 것을 오늘 정하자고 이끈다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "새로 합류한 팀원",
+          "en": "This tracker has 40 open action items going back two months. Honestly, I don't know which ones still matter.",
+          "ko": "이 트래커에 두 달 전부터 열린 항목이 40개예요. 솔직히 뭐가 아직 유효한지 모르겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "The goal today is to decide which items to close, keep, or reassign, so the list is useful.",
+          "ko": "오늘 목표는 어떤 항목을 닫고, 유지하고, 다른 사람에게 넘길지 정해서 목록을 쓸모 있게 만드는 거예요.",
+          "is_target": true,
+          "en_easy": "Today we choose what to close or keep."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "새로 합류한 팀원",
+          "en": "Got it. This one, 'evaluate new reranker', is six weeks old and the owner left the team. Should we just delete it?",
+          "ko": "알겠어요. 이거 '새 리랭커 평가'는 6주나 됐고 담당자는 팀을 떠났어요. 그냥 지울까요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Don't delete it yet. Reassign it to me and set a due date, because the reranker decision is still open.",
+          "ko": "아직 지우지 마세요. 저한테 재배정하고 기한을 잡아주세요. 리랭커 결정이 아직 안 끝났거든요.",
+          "is_target": true,
+          "en_easy": "Don't delete it yet, because the decision is still open."
+        }
+      ]
+    }
+  ]
+}
