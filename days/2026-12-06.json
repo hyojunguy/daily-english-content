@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 117,
+  "date": "2026-12-06",
+  "week": 17,
+  "block": "meeting-lead",
+  "theme": "회의를 여는 법",
+  "topic": "논의가 새면 다시 아젠다로 끌어오기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d117-s1",
+      "title_ko": "모니터 앞 설계 리뷰, 옵티마이저 세부사항으로 샌 논의 되돌리기",
+      "context_ko": "스케줄러 이전 여부를 정하려고 모니터 세 대 앞에 모였는데, 동료가 워밍업 분산 문제를 파고들며 시간을 쓰고 있습니다. {name}이 결정 안건으로 되돌려야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "The goal today is to decide whether we move the eval harness to the new scheduler.",
+          "ko": "오늘 목표는 평가 하네스를 새 스케줄러로 옮길지 정하는 겁니다.",
+          "is_target": true,
+          "en_easy": "Today we decide if we move the eval harness."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 리서처",
+          "en": "Right, but look at this loss curve. Why does warmup change the variance at step 800? I think the learning rate schedule is wrong, and we should check all of it.",
+          "ko": "네, 근데 이 loss 곡선 좀 보세요. 왜 step 800에서 워밍업 때문에 분산이 바뀌죠? 학습률 스케줄이 잘못된 것 같은데, 전부 확인해봐야 해요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's a good question, but we have 30 minutes, so let's stay on the scheduler decision.",
+          "ko": "좋은 질문인데, 우리 30분밖에 없으니까 스케줄러 결정에 집중하죠.",
+          "is_target": true,
+          "en_easy": "We only have 30 minutes, so let's focus on the decision."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 리서처",
+          "en": "Fine, but if the curves are off, the migration won't mean anything. Can we at least write it down somewhere?",
+          "ko": "알겠어요, 근데 곡선이 이상하면 이전도 의미가 없잖아요. 적어두기라도 할 수 있을까요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll log it in the follow-ups doc. Now, which jobs are the riskiest to migrate first?",
+          "ko": "후속 과제 문서에 적어둘게요. 자, 이전할 때 가장 위험한 잡이 어떤 건가요?",
+          "is_target": true,
+          "en_easy": "Which jobs are the riskiest to move first?"
+        }
+      ]
+    },
+    {
+      "id": "d117-s2",
+      "title_ko": "유리벽 회의실, 외주 라벨링 불만으로 샌 논의 보류하기",
+      "context_ko": "평가셋 리뷰 중에 팀 리드가 라벨링 업체 지연 불만을 터뜨려 회의가 옆길로 샜습니다. {name}이 불만은 따로 다루자고 정리해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "Honestly, the annotation vendor has been late all quarter. We should talk about switching vendors, because this is the third delay.",
+          "ko": "솔직히 라벨링 업체가 이번 분기 내내 늦었어요. 이게 세 번째 지연이니까 업체 교체 얘기를 해야 합니다.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I hear you, it's a real problem. Let's park that for now and finish the eval review.",
+          "ko": "무슨 말씀인지 알아요, 진짜 문제죠. 그건 일단 보류하고 평가 리뷰부터 끝내죠.",
+          "is_target": true,
+          "en_easy": "It's a real problem, but let's finish the review first."
+        },
+        {
+          "n": 3,
+          "speaker": "C",
+          "role_ko": "데이터 엔지니어",
+          "en": "But if the labels arrive late again, the review is pointless. Can you promise it will get its own slot?",
+          "ko": "근데 라벨이 또 늦으면 이 리뷰도 의미 없잖아요. 따로 시간을 잡아주실 수 있어요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Yes, I'll book a separate thirty-minute slot for vendors this Thursday. Can everyone send me their complaints before then?",
+          "ko": "네, 이번 주 목요일에 업체 건으로 30분 따로 잡을게요. 그 전에 다들 불만 사항 보내주실래요?",
+          "is_target": true,
+          "en_easy": "Yes, I'll book a vendor meeting on Thursday."
+        }
+      ]
+    },
+    {
+      "id": "d117-s3",
+      "title_ko": "화상회의, 디렉터가 채용 이야기를 꺼낼 때 시간 제한 두고 끌어오기",
+      "context_ko": "금요일 배포 체크포인트를 정하는 화상회의에서 디렉터가 갑자기 채용 현황을 묻기 시작했습니다. {name}이 직급 높은 사람의 주제를 존중하면서도 안건으로 복귀시켜야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We have 30 minutes, so I'd like to spend the first ten on the checkpoint choice.",
+          "ko": "시간이 30분이니까, 처음 10분은 체크포인트 선택에 쓰고 싶습니다.",
+          "is_target": true,
+          "en_easy": "I want to spend 10 minutes on the checkpoint choice."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "디렉터",
+          "en": "Sure. Actually, while everyone's here, I wanted to ask about hiring. We're behind on the two open researcher roles, and I'm worried.",
+          "ko": "그래요. 근데 다들 모인 김에 채용 얘기 좀 묻고 싶네요. 연구원 두 자리가 밀리고 있어서 걱정입니다.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That matters, and I want to give it real time. Can we do it as a separate meeting after this?",
+          "ko": "중요한 얘기라 제대로 시간을 쓰고 싶어요. 이건 끝나고 따로 회의로 잡으면 어떨까요?",
+          "is_target": true,
+          "en_easy": "Can we discuss it in a separate meeting after this?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "디렉터",
+          "en": "Hmm, okay. But I'll lose the hiring managers if we wait. Give me two minutes now.",
+          "ko": "음, 알겠어요. 근데 기다리면 채용 담당자들을 놓쳐요. 지금 2분만 줘요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Two minutes, then we come back. I'll watch the clock and pull us back to the checkpoint.",
+          "ko": "2분만 하고 돌아오죠. 제가 시간 보고 있다가 체크포인트 얘기로 다시 모을게요.",
+          "is_target": true,
+          "en_easy": "Let's take 2 minutes, then return to the checkpoint."
+        }
+      ]
+    },
+    {
+      "id": "d117-s4",
+      "title_ko": "서버룸 앞 장애 회고, 책임 공방을 타임라인으로 되돌리기",
+      "context_ko": "새벽 장애 회고 중 인프라 리드가 데이터팀 탓을 하기 시작해 분위기가 가라앉았습니다. {name}이 사실 중심의 타임라인으로 논의를 복귀시켜야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "인프라 리드",
+          "en": "Honestly, if the data team had told us about the new batch size, none of this would have happened.",
+          "ko": "솔직히 데이터팀이 새 배치 크기를 알려줬으면 이 일은 안 일어났어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Blame won't help us. Let's go back to the timeline: what actually happened between two and three a.m.?",
+          "ko": "탓해봐야 소용없어요. 타임라인으로 돌아가죠. 새벽 2시에서 3시 사이에 실제로 무슨 일이 있었죠?",
+          "is_target": true,
+          "en_easy": "What actually happened between 2 and 3 in the morning?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "인프라 리드",
+          "en": "Fine. The alert fired at 2:10, but nobody was paged, because the rotation had changed that week.",
+          "ko": "좋아요. 알림은 2시 10분에 울렸는데, 그 주에 당직 로테이션이 바뀌어서 아무도 호출을 못 받았어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Okay, that's a gap. I'll add paging rotation to the action items and we'll walk through the next step.",
+          "ko": "그건 구멍이네요. 당직 호출 체계를 액션 아이템에 넣고, 다음 단계를 같이 짚어보죠.",
+          "is_target": true,
+          "en_easy": "That's a gap, so I'll add it to the action items."
+        }
+      ]
+    },
+    {
+      "id": "d117-s5",
+      "title_ko": "책상 옆 발표 리허설, 후배의 논문 이야기를 베이스라인 선정으로 되돌리기",
+      "context_ko": "목요일 발표에 쓸 베이스라인을 정해야 하는데, 후배가 새로 읽은 논문 설명에 빠져 시간이 흐릅니다. {name}이 부드럽게 끊고 결정을 먼저 하자고 해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "후배 리서처",
+          "en": "I read three more papers on this, and one of them uses a totally different loss. Should I explain how it works?",
+          "ko": "이거 관련해서 논문을 세 편 더 읽었는데, 하나는 loss가 완전히 달라요. 어떻게 작동하는지 설명할까요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Interesting. Put the loss idea on a sticky note, and let's pick which baseline goes on slide three.",
+          "ko": "흥미롭네요. 그 loss 아이디어는 포스트잇에 적어두고, 3번 슬라이드에 넣을 베이스라인부터 고르죠.",
+          "is_target": true,
+          "en_easy": "Let's pick the baseline for slide 3 first."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "후배 리서처",
+          "en": "Okay, but I'm worried the baseline looks weak without that comparison. Is that okay with the reviewers?",
+          "ko": "알겠는데, 그 비교가 없으면 베이스라인이 약해 보일까 걱정돼요. 리뷰어들한테 괜찮을까요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Fair worry. Let's pick the baseline first, then if we have time left, we'll come back to your paper.",
+          "ko": "걱정되는 건 당연해요. 베이스라인부터 정하고, 시간이 남으면 그 논문 얘기로 돌아오죠.",
+          "is_target": true,
+          "en_easy": "Let's pick the baseline first, and discuss your paper later."
+        }
+      ]
+    }
+  ]
+}

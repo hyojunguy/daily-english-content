@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T21:07:32+00:00",
+  "updated": "2026-12-05T21:03:50+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 116,
-  "total_days": 100,
-  "total_turns": 2157,
-  "total_target_turns": 1173,
+  "latest_day": 117,
+  "total_days": 101,
+  "total_turns": 2179,
+  "total_target_turns": 1185,
   "days": [
     {
       "day": 1,
@@ -1606,6 +1606,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-05.json"
+    },
+    {
+      "day": 117,
+      "date": "2026-12-06",
+      "week": 17,
+      "block": "meeting-lead",
+      "theme": "회의를 여는 법",
+      "topic": "논의가 새면 다시 아젠다로 끌어오기",
+      "difficulty": 3,
+      "situations": 5,
+      "turns": 22,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-06.json"
     }
   ]
 }
