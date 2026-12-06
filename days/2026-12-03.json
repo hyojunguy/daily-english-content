@@ -21,7 +21,8 @@
           "role_ko": "나",
           "en": "I shared the agenda in chat. The goal today is to decide which eval set we freeze before next week's run.",
           "ko": "아젠다는 채팅에 공유해 뒀어요. 오늘 목표는 다음 주 학습 전에 어떤 평가셋을 동결할지 정하는 겁니다.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Today we choose the eval set to freeze before next week."
         },
         {
           "n": 2,
@@ -37,7 +38,8 @@
           "role_ko": "나",
           "en": "We have 30 minutes, so let's give contamination ten, the freeze decision fifteen, and keep five for next steps.",
           "ko": "30분이니까 오염 검사 10분, 동결 결정 15분, 다음 단계 5분으로 가시죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's use 10 minutes for the check and 15 for the decision."
         },
         {
           "n": 4,
@@ -53,7 +55,8 @@
           "role_ko": "나",
           "en": "Fair point. Show the numbers in ten minutes, then we vote. I'll watch the clock and ping you at minute eight.",
           "ko": "맞는 말씀이에요. 10분 안에 수치를 보여주시고 그다음 투표해요. 제가 시간 보다가 8분에 알려드릴게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Show the numbers in 10 minutes, then we vote."
         }
       ]
     },
@@ -78,7 +81,8 @@
           "role_ko": "나",
           "en": "Let's park that for now. If we have time at the end, I'll add it as a follow-up.",
           "ko": "그건 일단 보류해 두죠. 끝에 시간이 남으면 후속 안건으로 넣을게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "We can talk about it later if we have time."
         },
         {
           "n": 3,
@@ -94,7 +98,8 @@
           "role_ko": "나",
           "en": "Understood. Send me two lines on what you need decided, and I'll put it on the agenda with a five-minute limit.",
           "ko": "알겠어요. 뭘 결정해야 하는지 두 줄만 보내 주시면 5분 제한으로 아젠다에 넣을게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Send me 2 lines, and I'll add it to the agenda."
         }
       ]
     },
@@ -119,7 +124,8 @@
           "role_ko": "나",
           "en": "That's fair, but the board only adds up to thirty minutes. Which item would you shrink to make room for ablations?",
           "ko": "맞는 말씀인데, 보드 전체가 30분이라서요. ablation 자리를 만들려면 어느 항목을 줄이는 게 좋을까요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Which item can we make shorter to add this topic?"
         },
         {
           "n": 3,
@@ -135,7 +141,8 @@
           "role_ko": "나",
           "en": "Okay, I'll mark the tokenizer async and give ablations twelve minutes. I'll also write owner names so nobody drifts.",
           "ko": "좋아요, 토크나이저는 비동기 공유로 돌리고 ablation에 12분 드릴게요. 딴 길로 새지 않게 담당자 이름도 적어 둘게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I'll give the test 12 minutes and write the owner names."
         }
       ]
     },
@@ -152,7 +159,8 @@
           "role_ko": "나",
           "en": "For tomorrow's review, I'd put the decision first while everyone's fresh. Status updates can go in the doc beforehand.",
           "ko": "내일 리뷰는 다들 집중력 좋을 때 결정부터 하면 좋겠어요. 상태 공유는 미리 문서에 적어 두고요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's put the decision first because everyone is fresh."
         },
         {
           "n": 2,
@@ -168,7 +176,8 @@
           "role_ko": "나",
           "en": "Maybe two minutes of status, then straight to the decision. Anything longer goes in the doc.",
           "ko": "상태 공유는 2분만 하고 바로 결정으로 넘어가면 어때요? 더 길어지는 건 문서로 돌리고요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's use 2 minutes for status, then decide."
         },
         {
           "n": 4,
@@ -184,7 +193,8 @@
           "role_ko": "나",
           "en": "I'd say twenty for the decision, ten for risks, and eight as buffer, since these always run over.",
           "ko": "결정에 20분, 리스크에 10분, 예비로 8분이요. 이런 회의는 항상 길어지니까요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's use 20 minutes for the decision and 10 for risks."
         }
       ]
     },
@@ -209,7 +219,8 @@
           "role_ko": "나",
           "en": "Sorry, I let that run. The goal today is to decide the checkpoint policy, so I'm cutting the loss-spike debate here.",
           "ko": "죄송해요, 제가 너무 끌었네요. 오늘 목표는 체크포인트 정책을 정하는 거라서 loss 스파이크 논의는 여기서 끊을게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Sorry, we must stop this and decide the checkpoint policy."
         },
         {
           "n": 3,
@@ -225,7 +236,8 @@
           "role_ko": "나",
           "en": "Agreed. Sam takes it as an action item, due Friday, and we have eighteen minutes left for the policy.",
           "ko": "동의해요. Sam이 금요일 기한으로 액션 아이템을 맡고, 정책 논의에는 18분 남겼습니다.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I agree, and the owner will finish it by Friday."
         }
       ]
     }
