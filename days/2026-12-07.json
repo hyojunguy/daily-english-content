@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 118,
+  "date": "2026-12-07",
+  "week": 17,
+  "block": "meeting-lead",
+  "theme": "회의를 여는 법",
+  "topic": "필요 없는 사람을 정중히 내보내기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d118-s1",
+      "title_ko": "화상회의 직전, 안건과 무관한 참석자에게 빠져도 된다고 말하기",
+      "context_ko": "롤아웃 순서를 정하는 화상회의 시작 직전, 초대만 받고 들어온 플랫폼팀 동료가 남아야 하는지 묻는다. {name}은 진행자로서 정중하게 빠져도 된다고 알려야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "플랫폼 엔지니어",
+          "en": "Hey, I got the invite for the rollout sync. Should I stay? I don't really own anything on the agenda.",
+          "ko": "저기, 롤아웃 싱크 초대받았는데요. 남아 있어야 할까요? 안건 중에 제가 맡은 건 없어서요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "The goal today is to decide rollout order, and nothing needs your input. Feel free to drop off; I'll send notes.",
+          "ko": "오늘 목표는 롤아웃 순서를 정하는 건데, 그쪽 의견이 필요한 건 없어요. 나가셔도 돼요. 회의록 보내 드릴게요.",
+          "is_target": true,
+          "en_easy": "We decide the order today, so you can leave."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "플랫폼 엔지니어",
+          "en": "Great, thanks. Is it okay if I skim the notes tomorrow, or will there be something I need to act on?",
+          "ko": "좋아요, 고마워요. 회의록은 내일 훑어봐도 될까요, 아니면 제가 조치해야 할 게 있을까요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Nothing to act on. If anything touches your side, I'll tag you directly, so you can skip the live call.",
+          "ko": "조치하실 건 없어요. 그쪽에 영향 주는 게 나오면 제가 직접 태그할게요. 실시간 회의는 건너뛰셔도 돼요.",
+          "is_target": true,
+          "en_easy": "I'll tag you if it affects you, so don't join the call."
+        }
+      ]
+    },
+    {
+      "id": "d118-s2",
+      "title_ko": "엘리베이터 앞 로비에서 초대받은 동료에게 이번 회의는 빠지라고 말하기",
+      "context_ko": "리뷰 회의장으로 가던 데이터 엔지니어와 엘리베이터 앞에서 마주쳤다. 이번 회의는 학습팀만 필요하고, 시간은 30분뿐이라 {name}이 참석자를 줄이고 싶다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Hey Marco, quick thing before the review. You're on the invite, but we only need the training folks for this one.",
+          "ko": "마르코, 리뷰 전에 잠깐만요. 초대에는 들어 있는데, 이번 건 학습팀 사람들만 있으면 돼요.",
+          "is_target": true,
+          "en_easy": "You're on the invite, but we need only training people."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "데이터 엔지니어",
+          "en": "Oh, I was just heading in. I thought the data pipeline stuff would come up, so I wanted to listen in.",
+          "ko": "아, 지금 들어가려던 참이었어요. 데이터 파이프라인 얘기가 나올 것 같아서 들어 보려고 했거든요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We have 30 minutes, so I'd like to keep it tight. If the pipeline comes up, I'll ping you.",
+          "ko": "시간이 30분뿐이라 인원을 좀 줄이고 싶어요. 파이프라인 얘기가 나오면 바로 연락할게요.",
+          "is_target": true,
+          "en_easy": "I'll message you if we discuss the pipeline."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "데이터 엔지니어",
+          "en": "Okay, that works. Honestly I've got a backlog of tickets anyway. Just ping me if you need a number from me.",
+          "ko": "알겠어요, 그게 낫겠네요. 사실 밀린 티켓도 많아서요. 제 수치가 필요하면 연락만 주세요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Will do. Thanks for understanding, and sorry for the confusing invite. I'll trim the list next time.",
+          "ko": "그럴게요. 이해해 줘서 고마워요. 초대가 헷갈리게 가서 미안해요. 다음엔 명단 좀 줄일게요.",
+          "is_target": true,
+          "en_easy": "Thanks for understanding, and sorry for the confusing invite."
+        }
+      ]
+    },
+    {
+      "id": "d118-s3",
+      "title_ko": "회의 중간, 자기 안건이 끝난 하드웨어 엔지니어를 새 주제는 보류하고 내보내기",
+      "context_ko": "대회의실에서 GPU 쿼터 논의가 끝났다. 하드웨어 엔지니어가 나가기 전에 냉각 예산 이야기를 꺼내려 하자, {name}이 이를 보류하고 다음 안건 전에 정중히 퇴장시킨다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "하드웨어 엔지니어",
+          "en": "That covers the GPU quota part. Before I go, can we also revisit the cooling budget while I'm here?",
+          "ko": "GPU 쿼터 부분은 끝났네요. 가기 전에, 제가 있는 김에 냉각 예산도 다시 얘기해 볼까요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's park that for now and take it offline. You're good to drop off; next item is just eval.",
+          "ko": "그건 일단 보류하고 따로 얘기해요. 이제 나가셔도 돼요. 다음 안건은 평가 얘기뿐이에요.",
+          "is_target": true,
+          "en_easy": "Let's talk about that later, and you can leave now."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "하드웨어 엔지니어",
+          "en": "Got it. Will you put the cooling budget on a separate agenda so it doesn't get lost?",
+          "ko": "알겠어요. 냉각 예산이 묻히지 않게 별도 안건으로 올려 주실 수 있을까요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Yes, I'll add it to Thursday's agenda and tag you as the owner. Thanks for staying through the quota discussion.",
+          "ko": "네, 목요일 안건에 올리고 담당자로 태그할게요. 쿼터 논의까지 같이 있어 줘서 고마워요.",
+          "is_target": true,
+          "en_easy": "Yes, I'll add it to Thursday's agenda and tag you as owner."
+        }
+      ]
+    },
+    {
+      "id": "d118-s4",
+      "title_ko": "모니터 앞 디버깅 세션에 참관하려는 매니저에게 요약본으로 대신하자고 하기",
+      "context_ko": "손실 급등 원인을 정하는 디버깅 세션에 상위 매니저가 조용히 앉아 있겠다고 한다. 사람들이 위축될까 봐, {name}은 요약 공유를 대안으로 제안한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "시니어 매니저",
+          "en": "Mind if I sit in on the loss-spike debugging session? I won't say anything, I just want to follow along.",
+          "ko": "손실 급등 디버깅 세션에 참관해도 될까요? 말은 안 할게요. 그냥 흐름만 따라가고 싶어서요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Happy to keep you posted, but the goal today is to decide on a fix. I'll send a summary right after.",
+          "ko": "계속 공유드리고 싶어요. 다만 오늘 목표는 수정 방향을 정하는 거라서요. 끝나자마자 요약해서 보내 드릴게요.",
+          "is_target": true,
+          "en_easy": "I'll send you a summary after we choose a fix."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "시니어 매니저",
+          "en": "Fair enough. I just don't want to be the last to hear if the loss spike points to the data.",
+          "ko": "그렇군요. 다만 손실 급등이 데이터 문제로 밝혀지면 제가 제일 늦게 아는 건 싫어서요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Understood. If the cause points to the data, I'll message you the moment we know, before the summary.",
+          "ko": "알겠습니다. 원인이 데이터 쪽으로 나오면 요약보다 먼저, 알게 되는 즉시 메시지 드릴게요.",
+          "is_target": true,
+          "en_easy": "If the cause is the data, I'll message you first."
+        }
+      ]
+    },
+    {
+      "id": "d118-s5",
+      "title_ko": "라운지 소파에서 출시 결정만 필요한 PM에게 먼저 자리를 비워도 된다고 말하기",
+      "context_ko": "탁 트인 라운지 소파에서 평가 지표를 놓고 세부 논의가 시작될 참이다. 출시 결정만 필요한 PM에게 {name}은 결정 내용을 바로 전달하겠다며 자리를 비우라고 권한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before we get into metric details, you're welcome to drop off if you're only here for the launch decision.",
+          "ko": "지표 세부 논의로 들어가기 전에요, 출시 결정 때문에 오신 거라면 먼저 가셔도 괜찮아요.",
+          "is_target": true,
+          "en_easy": "You can leave now if you only want the launch decision."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "Quick question. If I leave now, will I miss the final call? I need to report it to leadership today.",
+          "ko": "하나만 여쭤볼게요. 지금 나가면 최종 결정을 놓치나요? 오늘 경영진에 보고해야 해서요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "No, we have 30 minutes, so I'll make the call in the first ten minutes and message you right after.",
+          "ko": "아니요. 시간이 30분이라 처음 10분 안에 결정하고 바로 메시지 드릴게요.",
+          "is_target": true,
+          "en_easy": "We have 30 minutes, so I'll decide early and message you."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "Perfect. I'll grab a coffee and wait for your message. Ping me if the plan changes.",
+          "ko": "좋아요. 커피 한잔하면서 메시지 기다릴게요. 계획이 바뀌면 알려 주세요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Will do. Thanks for flagging that, and feel free to rejoin if the numbers surprise us.",
+          "ko": "그럴게요. 미리 말해 줘서 고마워요. 숫자가 예상 밖이면 언제든 다시 들어오세요.",
+          "is_target": true,
+          "en_easy": "Thanks for telling me, and come back if numbers surprise us."
+        }
+      ]
+    }
+  ]
+}

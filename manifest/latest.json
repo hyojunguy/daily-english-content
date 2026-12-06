@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T21:03:50+00:00",
+  "updated": "2026-12-06T21:04:00+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 117,
-  "total_days": 101,
-  "total_turns": 2179,
-  "total_target_turns": 1185,
+  "latest_day": 118,
+  "total_days": 102,
+  "total_turns": 2201,
+  "total_target_turns": 1197,
   "days": [
     {
       "day": 1,
@@ -1622,6 +1622,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-06.json"
+    },
+    {
+      "day": 118,
+      "date": "2026-12-07",
+      "week": 17,
+      "block": "meeting-lead",
+      "theme": "회의를 여는 법",
+      "topic": "필요 없는 사람을 정중히 내보내기",
+      "difficulty": 3,
+      "situations": 5,
+      "turns": 22,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-07.json"
     }
   ]
 }
