@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "day": 119,
+  "date": "2026-12-08",
+  "week": 17,
+  "block": "meeting-lead",
+  "theme": "회의를 여는 법",
+  "topic": "회의 없이 결정하자고 제안하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d119-s1",
+      "title_ko": "복도에서: 지표 정하자고 잡은 회의, 문서로 대신하자고 제안하기",
+      "context_ko": "평가 지표 두 개 중 하나를 고르려고 팀 리드가 30분 싱크 초대장을 보냈다. {name}은 복도에서 마주친 리드에게 문서와 기한으로 결정하자고 제안한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Hey Dana, saw your invite for the metric sync. Can we skip the meeting and decide in a doc instead?",
+          "ko": "다나, 지표 싱크 초대 봤어요. 회의 말고 문서로 정하면 안 될까요?",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "Maybe. It's just choosing between two eval metrics, but I figured people would want to argue about it live.",
+          "ko": "그럴 수도 있죠. 평가 지표 둘 중에 고르는 건데, 다들 직접 만나서 따지고 싶어 할 줄 알았거든요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll write a one-page summary with a recommendation. If nobody objects by end of day tomorrow, we go with it.",
+          "ko": "제가 추천안 담아서 한 장짜리로 정리할게요. 내일 퇴근 전까지 반대 없으면 그걸로 가죠.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "And if someone does object? I don't want a decision that gets reopened next week.",
+          "ko": "그런데 누가 반대하면요? 다음 주에 결정이 또 뒤집히는 건 싫어요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then we book fifteen minutes with just the people who objected. Fair enough?",
+          "ko": "그럼 반대한 분들하고만 15분 잡죠. 괜찮으세요?",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d119-s2",
+      "title_ko": "화상회의 시작 직전: 표로 투표하고 딴 얘기는 보류하기",
+      "context_ko": "체크포인트 선택을 위한 통화가 막 시작됐다. 스레드에 비교표가 이미 있어서 {name}은 통화 없이 결정하자고 하고, 토크나이저 얘기로 새려는 흐름을 막는다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "프로젝트 리드",
+          "en": "Everyone's here. Quick question before we start: do we really need this call to pick a checkpoint?",
+          "ko": "다 들어오셨네요. 시작 전에 하나만요. 체크포인트 고르는 데 이 통화가 정말 필요할까요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "The goal today is to decide which checkpoint to ship. Honestly, the comparison table in the thread might be enough.",
+          "ko": "오늘 목표는 어떤 체크포인트를 내보낼지 정하는 거잖아요. 솔직히 스레드에 있는 비교표면 충분할 것 같아요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "프로젝트 리드",
+          "en": "Sure, but Marco wants to talk about retraining the tokenizer next quarter, and he's been waiting for a slot.",
+          "ko": "그렇긴 한데, 마르코가 다음 분기 토크나이저 재학습 얘기를 하고 싶어 해요. 자리를 계속 기다렸거든요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That matters, but it's a different decision. Let's park that for now and vote on the checkpoint in the thread.",
+          "ko": "중요한 건 맞는데 그건 다른 결정이에요. 그건 일단 보류하고 체크포인트는 스레드에서 투표로 정하죠.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d119-s3",
+      "title_ko": "모니터 앞에서: GPU 쿼터 싱크를 선택지 문서와 기본안으로 대체하기",
+      "context_ko": "세 팀이 GPU 쿼터를 나눠야 해서 프리야가 싱크를 잡으려 한다. {name}은 선택지와 기본안을 먼저 보내고, 이견이 있을 때만 모이자고 설득한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Priya, before you book a sync about GPU quota, can I try writing up the options and a default?",
+          "ko": "프리야, GPU 쿼터 싱크 잡기 전에 제가 선택지랑 기본안을 먼저 정리해 봐도 될까요?",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "인프라 동료",
+          "en": "A default? The quota split affects three teams. I think people will want to hear each other out before anything gets decided.",
+          "ko": "기본안이요? 쿼터 배분은 세 팀이 걸려 있어요. 뭐든 정하기 전에 서로 얘기를 들어 보고 싶어 할 것 같은데요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Understood. Then let me send the options tonight, and we only meet if someone actually disagrees with the default.",
+          "ko": "알겠어요. 그럼 오늘 밤에 선택지를 보내고, 기본안에 반대하는 사람이 있을 때만 모이죠.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "인프라 동료",
+          "en": "Okay, but put the cost per team in the table. If the numbers are vague, I'll ask for the meeting anyway.",
+          "ko": "좋아요, 대신 표에 팀별 비용을 넣어 주세요. 숫자가 애매하면 어쨌든 회의를 요청할 거예요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Deal. I'll add cost per team and a deadline for replies, so nobody can say they missed it.",
+          "ko": "좋아요. 팀별 비용이랑 답변 기한도 넣을게요. 놓쳤다는 말이 안 나오게요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d119-s4",
+      "title_ko": "서버룸 앞에서: 랙 배치 회의 대신 서면 제안으로 결정하기",
+      "context_ko": "하드웨어 엔지니어가 새 노드를 어느 랙에 넣을지 정하려고 내일 한 시간짜리 회의를 잡았다. {name}은 전력·냉각 수치를 받아 서면 제안으로 먼저 정하자고 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "하드웨어 엔지니어",
+          "en": "I'm blocking an hour tomorrow to pick which rack gets the new nodes. Can you and Sam both join?",
+          "ko": "새 노드를 어느 랙에 넣을지 정하려고 내일 한 시간 잡아 놨어요. 샘이랑 같이 와 줄 수 있어요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Can we skip the hour? Send me the power and cooling numbers, and I'll propose a rack by noon.",
+          "ko": "그 한 시간 없애도 될까요? 전력이랑 냉각 수치 보내 주시면 제가 낮 12시까지 랙을 제안할게요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "하드웨어 엔지니어",
+          "en": "Rack placement is hard to undo once cables are run. I'd feel better if we all agreed in the room.",
+          "ko": "랙 배치는 케이블 깔고 나면 되돌리기 힘들어요. 다 같이 모여서 합의하는 게 마음이 편하죠.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's exactly why a written proposal helps. Everyone can check the numbers, and nothing gets cabled before we sign off.",
+          "ko": "그래서 서면 제안이 낫다는 거예요. 다들 수치를 확인할 수 있고, 승인 전에는 케이블 작업도 안 하니까요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d119-s5",
+      "title_ko": "화이트보드 스탠드업: 추가 회의 대신 지금 재시도 정책 정하기",
+      "context_ko": "스탠드업이 30분 남았는데 팀 리드가 불안정한 평가 재시도 문제로 금요일 별도 세션을 잡으려 한다. {name}은 지금 이 자리에서 결정하자고 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "The flaky eval retries are still unresolved. I'll send an invite for a separate working session on Friday.",
+          "ko": "평가 재시도가 불안정한 문제가 아직 안 풀렸네요. 금요일에 별도 작업 세션 초대장 보낼게요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We have 30 minutes, so let's decide the retry policy here instead of booking another meeting.",
+          "ko": "우리 30분 있잖아요. 회의 또 잡지 말고 재시도 정책은 여기서 정하죠.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "We don't have last week's failure rates in front of us, though. Isn't that the reason for a longer session?",
+          "ko": "근데 지난주 실패율 자료가 지금 없잖아요. 그래서 더 긴 세션이 필요한 거 아닌가요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I can pull them up now. If two retries cover the failures, we cap it there and skip the meeting.",
+          "ko": "지금 바로 띄울게요. 재시도 두 번으로 실패가 커버되면 거기서 상한 두고 회의는 건너뛰죠.",
+          "is_target": true
+        }
+      ]
+    }
+  ]
+}
