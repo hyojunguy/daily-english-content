@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 120,
+  "date": "2026-12-09",
+  "week": 18,
+  "block": "meeting-lead",
+  "theme": "발언을 끌어내는 법",
+  "topic": "조용한 참석자에게 의견을 청하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d120-s1",
+      "title_ko": "화상회의에서 카메라 끈 후배에게 의견 청하기",
+      "context_ko": "샘플러 변경 여부를 정하는 설계 리뷰입니다. 어블레이션을 직접 돌린 후배 Jiwoo는 카메라를 끈 채 20분째 한마디도 하지 않았고, {name}이 진행을 맡고 있습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We've heard from Sam and Priya on the sampler change. I'd like to hear from Jiwoo, since you ran the ablations.",
+          "ko": "샘플러 변경은 Sam이랑 Priya 의견은 들었고요. 어블레이션 직접 돌린 Jiwoo 님 얘기도 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "You ran the tests, so please tell us your view."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "후배 엔지니어 Jiwoo",
+          "en": "Oh, um... I wasn't sure it was my place. The ablations were only on the small model, so I don't know if they'd hold up.",
+          "ko": "아, 어... 제가 말해도 되는 자리인지 몰라서요. 어블레이션이 작은 모델에서만 돌린 거라 그대로 통할지는 모르겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's exactly the caveat we need. Small-model-only is useful to know, so please walk us through what you saw.",
+          "ko": "바로 그런 단서가 필요했어요. 작은 모델 한정이라는 것도 중요한 정보니까, 본 내용을 설명해 주세요.",
+          "is_target": true,
+          "en_easy": "Please tell us what you saw with the small model."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "후배 엔지니어 Jiwoo",
+          "en": "Okay. Basically the gain disappeared at 1B scale, and variance went up a lot on the long-context subset.",
+          "ko": "네. 기본적으로 1B 규모에서는 이득이 사라졌고, 긴 컨텍스트 서브셋에서는 분산이 많이 커졌어요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Thanks, that changes my view. Sam, does that shift your recommendation, or do we still run the larger test first?",
+          "ko": "고마워요, 제 생각이 달라지네요. Sam, 그러면 권고안이 바뀌나요, 아니면 큰 모델 테스트를 먼저 돌릴까요?",
+          "is_target": true,
+          "en_easy": "Does that change your plan, or do we test large first?"
+        }
+      ]
+    },
+    {
+      "id": "d120-s2",
+      "title_ko": "화이트보드 스탠드업에서 '다 동의하죠?'를 돌아가며 확인하기",
+      "context_ko": "리드가 \"다들 동의하죠?\" 하며 주말 전에 학습 설정을 동결하려 합니다. 목소리 큰 사람들만 말했고, 조용한 Tomas는 뭔가 걸리는 눈치입니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "I think we're all aligned, right? Let's just freeze the config and kick off the run tonight.",
+          "ko": "다들 같은 생각이죠? 그냥 설정 동결하고 오늘 밤에 학습 돌립시다.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's go around quickly — one line each on risks before we lock the config.",
+          "ko": "설정 확정하기 전에 빠르게 돌아가면서 위험 요소 한 줄씩만 말해 봐요.",
+          "is_target": true,
+          "en_easy": "Let's hear one risk from each person quickly."
+        },
+        {
+          "n": 3,
+          "speaker": "C",
+          "role_ko": "조용한 동료 Tomas",
+          "en": "Mine's small, but the data loader still reads from the old shard path. Might bite us after two hours.",
+          "ko": "사소하긴 한데, 데이터 로더가 아직 예전 샤드 경로를 읽어요. 두 시간쯤 지나서 터질 수 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good catch, glad we asked. Can you fix the path before lunch so we can still launch tonight?",
+          "ko": "잘 잡았어요, 물어보길 잘했네요. 점심 전에 경로 고쳐 주실 수 있어요? 그러면 오늘 밤 시작할 수 있어요.",
+          "is_target": true,
+          "en_easy": "Can you fix the path before lunch so we launch tonight?"
+        }
+      ]
+    },
+    {
+      "id": "d120-s3",
+      "title_ko": "회의 후 복도에서 말 못 한 우려를 조용히 묻기",
+      "context_ko": "평가 데이터 분할을 논의한 회의가 끝났습니다. Hana는 회의 내내 말이 없었는데, {name}은 그가 뭔가 걸려 한다는 걸 눈치챘습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "조용한 동료 Hana",
+          "en": "Oh, hey. I think the meeting went well. Nothing from my side.",
+          "ko": "아, 안녕하세요. 회의 잘 끝난 것 같아요. 저는 따로 드릴 말씀 없었어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "You were quiet in there, though. Was there something about the eval split you didn't want to raise in front of everyone?",
+          "ko": "그래도 회의 내내 조용하셨잖아요. 평가셋 분할 관련해서 다들 앞에서 말하기 부담스러운 게 있었어요?",
+          "is_target": true,
+          "en_easy": "Did you want to say something about the eval split?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "조용한 동료 Hana",
+          "en": "Kind of. I think two test prompts also appear in the training mix, but I wasn't certain, and Dan sounded so sure.",
+          "ko": "조금요. 테스트 프롬프트 두 개가 학습 데이터에도 있는 것 같은데, 확실하지 않았고 Dan이 너무 확신해서요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's worth raising. Send me the overlap check tonight, and I'll put it first on tomorrow's agenda.",
+          "ko": "그건 꼭 짚어야죠. 오늘 밤 중복 체크 결과 보내 주세요. 내일 안건 맨 앞에 올릴게요.",
+          "is_target": true,
+          "en_easy": "Send me the overlap check tonight, and I'll put it first tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "d120-s4",
+      "title_ko": "원형 회의 테이블에서 침묵을 깨고 우려 확인하기",
+      "context_ko": "서빙 배치 크기를 64로 올리는 안건입니다. 리드는 \"괜찮다\"고 넘어가려 하지만, Marco가 노트만 내려다보며 미간을 찌푸리고 있습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before we move on — any concerns about moving the batch size to 64 for serving?",
+          "ko": "다음으로 넘어가기 전에, 서빙 배치 크기를 64로 올리는 것에 우려되는 점 있나요?",
+          "is_target": true,
+          "en_easy": "Does anyone worry about batch size 64 for serving?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "Nothing from me. Seems fine.",
+          "ko": "저는 없어요. 괜찮아 보여요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Marco, you've been looking at your notes for a while. Is there a latency number that's bothering you?",
+          "ko": "Marco, 한참 노트를 보고 계시던데요. 신경 쓰이는 지연 시간 수치가 있어요?",
+          "is_target": true,
+          "en_easy": "Is a latency number bothering you?"
+        },
+        {
+          "n": 4,
+          "speaker": "C",
+          "role_ko": "조용한 동료 Marco",
+          "en": "Yeah... p99 latency doubled in my test on the older GPUs. I didn't want to hold up the meeting.",
+          "ko": "네... 제 테스트에서 구형 GPU의 p99 지연이 두 배가 됐어요. 회의 흐름 끊고 싶지 않았어요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "You're not holding it up, you're saving us a rollback. Please put that p99 chart on the screen.",
+          "ko": "흐름 끊는 게 아니라 롤백을 막아 주시는 거예요. 그 p99 차트 화면에 띄워 주세요.",
+          "is_target": true,
+          "en_easy": "You're saving us a rollback, so please show the latency chart."
+        }
+      ]
+    },
+    {
+      "id": "d120-s5",
+      "title_ko": "옥상 벤치에서 회의 전, 먼저 말하기 싫어하는 선임에게 순서 맞추기",
+      "context_ko": "내일 리뷰에서 보상 모델 파트를 가장 잘 아는 선임 Yuna가 늘 말을 아낍니다. 커피를 들고 나온 옥상 벤치에서, {name}이 발언 순서를 미리 조율합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "선임 연구원 Yuna",
+          "en": "You wanted to talk? I'm not presenting anything in tomorrow's review, right?",
+          "ko": "할 얘기 있다고요? 내일 리뷰에서 저는 발표할 거 없는 거 맞죠?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "No slides needed. I'd like to hear from you first on the reward model section, since you built that pipeline.",
+          "ko": "슬라이드는 필요 없어요. 보상 모델 파트는 파이프라인을 만드신 Yuna 님 얘기를 먼저 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "Please speak first on the reward model, since you built it."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "선임 연구원 Yuna",
+          "en": "I'd rather listen first. When I go first, people just agree with me and the discussion ends.",
+          "ko": "저는 먼저 듣는 게 나아요. 제가 먼저 말하면 다들 그냥 따라와서 논의가 끝나 버리거든요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's fair. Then I'll go around in reverse order, and you'll speak last, so everyone's view stays independent.",
+          "ko": "일리 있네요. 그럼 역순으로 돌릴게요. Yuna 님은 마지막에 말씀하시고, 다들 각자 생각을 말할 수 있게요.",
+          "is_target": true,
+          "en_easy": "I'll go in reverse order so you speak last."
+        }
+      ]
+    }
+  ]
+}
