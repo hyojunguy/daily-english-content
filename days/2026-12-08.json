@@ -21,7 +21,8 @@
           "role_ko": "나",
           "en": "Hey Dana, saw your invite for the metric sync. Can we skip the meeting and decide in a doc instead?",
           "ko": "다나, 지표 싱크 초대 봤어요. 회의 말고 문서로 정하면 안 될까요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Can we decide in a document, not a meeting?"
         },
         {
           "n": 2,
@@ -37,7 +38,8 @@
           "role_ko": "나",
           "en": "I'll write a one-page summary with a recommendation. If nobody objects by end of day tomorrow, we go with it.",
           "ko": "제가 추천안 담아서 한 장짜리로 정리할게요. 내일 퇴근 전까지 반대 없으면 그걸로 가죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "If nobody objects by tomorrow, we use my summary."
         },
         {
           "n": 4,
@@ -53,7 +55,8 @@
           "role_ko": "나",
           "en": "Then we book fifteen minutes with just the people who objected. Fair enough?",
           "ko": "그럼 반대한 분들하고만 15분 잡죠. 괜찮으세요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Then we meet for 15 minutes with only those against it, OK?"
         }
       ]
     },
@@ -78,7 +81,8 @@
           "role_ko": "나",
           "en": "The goal today is to decide which checkpoint to ship. Honestly, the comparison table in the thread might be enough.",
           "ko": "오늘 목표는 어떤 체크포인트를 내보낼지 정하는 거잖아요. 솔직히 스레드에 있는 비교표면 충분할 것 같아요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Maybe the comparison table is enough to decide."
         },
         {
           "n": 3,
@@ -94,7 +98,8 @@
           "role_ko": "나",
           "en": "That matters, but it's a different decision. Let's park that for now and vote on the checkpoint in the thread.",
           "ko": "중요한 건 맞는데 그건 다른 결정이에요. 그건 일단 보류하고 체크포인트는 스레드에서 투표로 정하죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "That's a different decision, so let's vote on the checkpoint now."
         }
       ]
     },
@@ -111,7 +116,8 @@
           "role_ko": "나",
           "en": "Priya, before you book a sync about GPU quota, can I try writing up the options and a default?",
           "ko": "프리야, GPU 쿼터 싱크 잡기 전에 제가 선택지랑 기본안을 먼저 정리해 봐도 될까요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Can I write the GPU quota options before we meet?"
         },
         {
           "n": 2,
@@ -127,7 +133,8 @@
           "role_ko": "나",
           "en": "Understood. Then let me send the options tonight, and we only meet if someone actually disagrees with the default.",
           "ko": "알겠어요. 그럼 오늘 밤에 선택지를 보내고, 기본안에 반대하는 사람이 있을 때만 모이죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I'll send the options tonight, and we meet only if someone disagrees."
         },
         {
           "n": 4,
@@ -143,7 +150,8 @@
           "role_ko": "나",
           "en": "Deal. I'll add cost per team and a deadline for replies, so nobody can say they missed it.",
           "ko": "좋아요. 팀별 비용이랑 답변 기한도 넣을게요. 놓쳤다는 말이 안 나오게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I'll add cost per team and a reply deadline."
         }
       ]
     },
@@ -168,7 +176,8 @@
           "role_ko": "나",
           "en": "Can we skip the hour? Send me the power and cooling numbers, and I'll propose a rack by noon.",
           "ko": "그 한 시간 없애도 될까요? 전력이랑 냉각 수치 보내 주시면 제가 낮 12시까지 랙을 제안할게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Send me the power and cooling numbers, and I'll decide by 12."
         },
         {
           "n": 3,
@@ -184,7 +193,8 @@
           "role_ko": "나",
           "en": "That's exactly why a written proposal helps. Everyone can check the numbers, and nothing gets cabled before we sign off.",
           "ko": "그래서 서면 제안이 낫다는 거예요. 다들 수치를 확인할 수 있고, 승인 전에는 케이블 작업도 안 하니까요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "A written proposal helps because everyone can check the numbers."
         }
       ]
     },
@@ -209,7 +219,8 @@
           "role_ko": "나",
           "en": "We have 30 minutes, so let's decide the retry policy here instead of booking another meeting.",
           "ko": "우리 30분 있잖아요. 회의 또 잡지 말고 재시도 정책은 여기서 정하죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's decide the policy here, not in another meeting."
         },
         {
           "n": 3,
@@ -225,7 +236,8 @@
           "role_ko": "나",
           "en": "I can pull them up now. If two retries cover the failures, we cap it there and skip the meeting.",
           "ko": "지금 바로 띄울게요. 재시도 두 번으로 실패가 커버되면 거기서 상한 두고 회의는 건너뛰죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I'll open them now, and we decide without a meeting."
         }
       ]
     }
