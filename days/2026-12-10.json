@@ -21,7 +21,8 @@
           "role_ko": "나",
           "en": "Marco, thanks, that's helpful context. I'd like to hear from Priya before we go further, since she ran the second eval.",
           "ko": "Marco, 설명 감사해요. 더 가기 전에 Priya 얘기도 듣고 싶어요. 두 번째 평가를 직접 돌렸거든요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Thanks, I want to hear from her about the second eval."
         },
         {
           "n": 2,
@@ -37,7 +38,8 @@
           "role_ko": "나",
           "en": "Understood. Let's park contamination for two minutes, and I'll come back to you right after Priya shares her numbers.",
           "ko": "알겠어요. 오염 건은 2분만 보류하고, Priya가 숫자 공유하면 바로 다시 넘겨드릴게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's wait for her numbers, then I'll ask you again."
         },
         {
           "n": 4,
@@ -53,7 +55,8 @@
           "role_ko": "나",
           "en": "That's exactly what I wanted to see. Before we move on — any concerns about using her split as the baseline?",
           "ko": "바로 그게 보고 싶었어요. 넘어가기 전에, Priya 스플릿을 베이스라인으로 쓰는 것에 우려 있으세요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Do you have any concerns about using her split as the baseline?"
         }
       ]
     },
@@ -70,7 +73,8 @@
           "role_ko": "나",
           "en": "Dana, you've covered a lot already. Let's go around quickly — one idea each, thirty seconds, and then we pick.",
           "ko": "Dana, 벌써 많이 짚어주셨어요. 빠르게 한 바퀴 돌죠. 한 사람당 아이디어 하나, 30초, 그다음에 고르죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's hear one idea from each person, then choose."
         },
         {
           "n": 2,
@@ -86,7 +90,8 @@
           "role_ko": "나",
           "en": "Totally fair. Write the chain on the board in one line, and then the rest of us each add one.",
           "ko": "맞는 말씀이에요. 그 흐름을 보드에 한 줄로 적어주시면, 나머지가 하나씩 보태죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Write the chain on the board, and we'll each add one."
         },
         {
           "n": 4,
@@ -102,7 +107,8 @@
           "role_ko": "나",
           "en": "Not obvious at all, Jin. Let's put that on the board next to Dana's chain and compare.",
           "ko": "전혀 당연하지 않아요, Jin. 그거 Dana 라인 옆에 적어두고 비교해보죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "It's not obvious, so let's write both ideas and compare."
         }
       ]
     },
@@ -127,7 +133,8 @@
           "role_ko": "나",
           "en": "The content was good, but you spoke for about forty of the fifty minutes. Others had no room to push back.",
           "ko": "내용은 좋았는데, 50분 중 한 40분을 혼자 말했어. 다른 사람들이 반박할 틈이 없었어.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "The content was good, but you spoke for most of the time."
         },
         {
           "n": 3,
@@ -143,7 +150,8 @@
           "role_ko": "나",
           "en": "Quiet doesn't always mean agreement. Next time I'll say I'd like to hear from someone else — can you roll with it?",
           "ko": "조용하다고 동의는 아니야. 다음엔 내가 다른 사람 얘기 듣고 싶다고 할 건데, 그냥 맞춰줄 수 있어?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Quiet doesn't mean agreement, so can I ask others next time?"
         }
       ]
     },
@@ -160,7 +168,8 @@
           "role_ko": "나",
           "en": "Raj, I'll stop you there — we've got ten minutes before the cutover. Let's go around quickly: each person, one risk.",
           "ko": "Raj, 여기서 잠깐만요. 컷오버까지 10분이에요. 빠르게 돌죠. 한 사람당 리스크 하나씩.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "We have little time, so each person says one risk."
         },
         {
           "n": 2,
@@ -176,7 +185,8 @@
           "role_ko": "나",
           "en": "Drop the excerpts into the channel and I'll read them tonight. Right now I need everyone's top risk, starting with Lena.",
           "ko": "발췌본은 채널에 올려주세요, 오늘 밤에 읽을게요. 지금은 다들 최대 리스크가 필요해요. Lena부터요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Post your notes later, because I need your top risk now."
         },
         {
           "n": 4,
@@ -209,7 +219,8 @@
           "role_ko": "나",
           "en": "I name someone first, like 'I'd like to hear from Mei on the serving side.' Then I thank Kenji.",
           "ko": "제가 먼저 사람을 지목해요. 예를 들면 '서빙 쪽은 Mei 얘기 듣고 싶어요' 하고, 그다음에 Kenji한테 고맙다고 해요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I name someone first, then I thank the other person."
         },
         {
           "n": 3,
@@ -225,7 +236,8 @@
           "role_ko": "나",
           "en": "Then I'll tell him privately that his answers are great, but the team needs room to think out loud.",
           "ko": "그럼 따로 말해요. 답변은 훌륭한데, 팀이 소리 내어 생각할 여유가 필요하다고요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Later I'll tell him his answers are great, but we need room."
         }
       ]
     }
