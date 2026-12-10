@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "day": 122,
+  "date": "2026-12-11",
+  "week": 18,
+  "block": "meeting-lead",
+  "theme": "발언을 끌어내는 법",
+  "topic": "반대 의견을 일부러 요청하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d122-s1",
+      "title_ko": "탕비실에서 선임에게 일부러 반대 의견 부탁하기",
+      "context_ko": "내일 평가 계획 리뷰를 앞두고 탕비실에서 조용한 선임 엔지니어를 만났습니다. {name}은 형식적인 동의 대신 진짜 허점을 짚어 달라고 부탁하려 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before tomorrow's review, I'd like you to poke holes in my eval plan. What would you push back on?",
+          "ko": "내일 리뷰 전에 제 평가 계획의 허점을 좀 찔러봐 주세요. 어떤 부분이 걸리세요?",
+          "is_target": true,
+          "en_easy": "Please find the problems in my eval plan before tomorrow's review."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "선임 엔지니어",
+          "en": "Honestly, it looks solid to me. You're only scoring on the held-out set, though. Is that enough?",
+          "ko": "솔직히 괜찮아 보여요. 근데 홀드아웃 셋으로만 채점하시네요. 그걸로 충분할까요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's exactly the kind of pushback I need. Can you be the devil's advocate on that during the meeting tomorrow?",
+          "ko": "제가 딱 듣고 싶던 지적이에요. 내일 회의에서 그 부분 반대 역할을 좀 맡아주실 수 있을까요?",
+          "is_target": true,
+          "en_easy": "Can you argue against that in tomorrow's meeting?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "선임 엔지니어",
+          "en": "Sure, but I'm usually the one who stays quiet. Won't it feel awkward if I challenge you in front of everyone?",
+          "ko": "그러죠, 근데 전 보통 조용히 있는 편인데. 다들 보는 앞에서 반박하면 좀 어색하지 않을까요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Not at all. I'd rather hear it from you in the room than find out after we ship.",
+          "ko": "전혀요. 출시하고 나서 알게 되는 것보다 회의에서 직접 듣는 게 훨씬 낫죠.",
+          "is_target": true,
+          "en_easy": "I prefer hearing it from you before we ship."
+        }
+      ]
+    },
+    {
+      "id": "d122-s2",
+      "title_ko": "화상회의에서 조용한 참석자들에게 우려를 한 명씩 묻기",
+      "context_ko": "롤아웃 계획 화상회의에서 모두 고개만 끄덕이고 있습니다. {name}은 침묵을 동의로 넘기지 않고 한 명씩 위험 요소를 말하게 하려 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before we move on — any concerns? I'd like to hear from anyone who thinks this rollout plan is too risky.",
+          "ko": "넘어가기 전에, 우려되는 점 없으세요? 이 롤아웃 계획이 너무 위험하다고 생각하는 분 의견을 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "Does anyone think this plan is too risky?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "팀 동료",
+          "en": "Looks fine on my end. Everyone's nodding, so I guess we're good? Should we just lock the canary at five percent?",
+          "ko": "제 쪽은 괜찮아 보여요. 다들 끄덕이니 된 거 아닐까요? 카나리는 그냥 5%로 확정할까요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Nodding on camera isn't a yes for me. Let's go around quickly — one risk each, even if it's small.",
+          "ko": "카메라 앞에서 끄덕인다고 동의로 보진 않아요. 빠르게 돌아가면서 한 명씩 작은 리스크라도 하나씩 말해봐요.",
+          "is_target": true,
+          "en_easy": "Please say one risk each, even a small one."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "팀 동료",
+          "en": "Okay, I'll start. My worry is the rollback path — we've never actually tested it on the new serving stack.",
+          "ko": "좋아요, 제가 먼저 할게요. 걱정되는 건 롤백 경로예요. 새 서빙 스택에서는 실제로 테스트해 본 적이 없거든요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Thanks, that's a real one. Let's add a rollback drill before the canary and keep going around.",
+          "ko": "고마워요, 진짜 중요한 지적이네요. 카나리 전에 롤백 훈련을 추가하고 계속 돌아가 봅시다.",
+          "is_target": true,
+          "en_easy": "Good point, let's add a safety test before launch."
+        }
+      ]
+    },
+    {
+      "id": "d122-s3",
+      "title_ko": "후배 책상 옆에서 베이스라인 선택에 반박해 보라고 하기",
+      "context_ko": "논문 실험의 베이스라인을 고른 {name}이 자기 편향이 걱정됩니다. 후배 책상 옆에 걸터앉아 일부러 반대 논리를 펴 달라고 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I picked this baseline, but I might be biased. Can you try to argue against it for a minute?",
+          "ko": "제가 이 베이스라인을 골랐는데 편향됐을 수도 있어요. 잠깐만 반대편에서 반박해 볼래요?",
+          "is_target": true,
+          "en_easy": "Can you argue against this baseline for a minute?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "후배 엔지니어",
+          "en": "Um, I don't really disagree. You've used it in every paper so far, so reviewers will probably accept it.",
+          "ko": "음, 딱히 반대는 없어요. 지금까지 논문마다 쓰셨던 거라 리뷰어들도 아마 받아들일 거예요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's the problem, though. If we only use the baseline we like, the gains might look bigger than they are.",
+          "ko": "그게 문제죠. 우리가 좋아하는 베이스라인만 쓰면 성능 향상이 실제보다 커 보일 수 있잖아요.",
+          "is_target": true,
+          "en_easy": "Using only our favorite baseline can make gains look bigger."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "후배 엔지니어",
+          "en": "Well... the newer open-weight model is stronger on long context. Maybe a reviewer would ask why we skipped it.",
+          "ko": "음... 새로 나온 오픈 웨이트 모델이 긴 컨텍스트에선 더 강해요. 리뷰어가 왜 뺐냐고 물을 수도 있겠네요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good, that's the objection I was hoping for. Please write it up and I'll add that baseline to the plan.",
+          "ko": "좋아요, 제가 바라던 반론이에요. 정리해 주면 그 베이스라인을 계획에 넣을게요.",
+          "is_target": true,
+          "en_easy": "Please write your point, and I'll add that baseline."
+        }
+      ]
+    },
+    {
+      "id": "d122-s4",
+      "title_ko": "서버룸 앞에서 마이그레이션 날짜에 불만 있는 동료의 반대 끌어내기",
+      "context_ko": "새 클러스터로 학습 인프라를 옮기는 날짜를 확정하기 직전입니다. {name}은 서버룸 앞에서 말이 없던 인프라 엔지니어에게 솔직한 반대 의견을 청합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'd like to hear from Priya before we commit. You've been quiet, and I suspect you disagree with the migration date.",
+          "ko": "확정하기 전에 프리야 의견을 듣고 싶어요. 계속 조용하셨는데, 마이그레이션 날짜에 동의하지 않으시는 것 같아서요.",
+          "is_target": true,
+          "en_easy": "You're quiet, so do you disagree with the date?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "Since you asked, yes. The new cluster's network drivers are untested at scale, and a failed job would cost us a week of compute.",
+          "ko": "물어보셨으니 말씀드리면, 맞아요. 새 클러스터 네트워크 드라이버가 대규모로는 검증이 안 됐고, 작업 하나 실패하면 일주일치 컴퓨트를 날려요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Thank you for saying that. What evidence would change your mind — a stress test, or a smaller pilot first?",
+          "ko": "말씀해 주셔서 고마워요. 어떤 근거가 있으면 생각이 바뀌실까요? 스트레스 테스트인가요, 아니면 작은 파일럿 먼저요?",
+          "is_target": true,
+          "en_easy": "What proof would change your mind?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "A pilot with two nodes for a few days would convince me. I just didn't want to slow everyone down.",
+          "ko": "노드 두 개로 며칠 돌려보는 파일럿이면 납득할 것 같아요. 다만 다들 일정 늦어지는 게 싫을까 봐 말을 못 했어요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Slowing us down is your job here. Disagreement now is cheaper than a failed run later, so please keep it coming.",
+          "ko": "일정에 제동 거는 것도 역할이에요. 지금 반대하는 게 나중에 학습 실패하는 것보다 싸니까, 계속 말해 주세요.",
+          "is_target": true,
+          "en_easy": "Please keep disagreeing, because it's cheaper now than later."
+        }
+      ]
+    }
+  ]
+}
