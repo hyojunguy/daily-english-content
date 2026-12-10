@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T14:20:17+00:00",
+  "updated": "2026-12-10T22:44:16+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 121,
-  "total_days": 105,
-  "total_turns": 2267,
-  "total_target_turns": 1233,
+  "latest_day": 122,
+  "total_days": 106,
+  "total_turns": 2287,
+  "total_target_turns": 1245,
   "days": [
     {
       "day": 1,
@@ -1686,6 +1686,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-10.json"
+    },
+    {
+      "day": 122,
+      "date": "2026-12-11",
+      "week": 18,
+      "block": "meeting-lead",
+      "theme": "발언을 끌어내는 법",
+      "topic": "반대 의견을 일부러 요청하기",
+      "difficulty": 3,
+      "situations": 4,
+      "turns": 20,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-11.json"
     }
   ]
 }
