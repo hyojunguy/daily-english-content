@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T07:34:54+00:00",
+  "updated": "2026-12-10T14:20:17+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 120,
-  "total_days": 104,
-  "total_turns": 2245,
-  "total_target_turns": 1221,
+  "latest_day": 121,
+  "total_days": 105,
+  "total_turns": 2267,
+  "total_target_turns": 1233,
   "days": [
     {
       "day": 1,
@@ -1670,6 +1670,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-09.json"
+    },
+    {
+      "day": 121,
+      "date": "2026-12-10",
+      "week": 18,
+      "block": "meeting-lead",
+      "theme": "발언을 끌어내는 법",
+      "topic": "한 사람이 독점할 때 흐름을 나누기",
+      "difficulty": 3,
+      "situations": 5,
+      "turns": 22,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-10.json"
     }
   ]
 }

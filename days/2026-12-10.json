@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "day": 121,
+  "date": "2026-12-10",
+  "week": 18,
+  "block": "meeting-lead",
+  "theme": "발언을 끌어내는 법",
+  "topic": "한 사람이 독점할 때 흐름을 나누기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d121-s1",
+      "title_ko": "화상회의에서 12분째 혼자 말하는 시니어 끊고 신입에게 마이크 넘기기",
+      "context_ko": "평가 결과 리뷰 화상회의에서 시니어 Marco가 12분째 혼자 설명 중입니다. 두 번째 평가를 직접 돌린 Priya는 한마디도 못 했고, {name}이 진행을 맡고 있습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Marco, thanks, that's helpful context. I'd like to hear from Priya before we go further, since she ran the second eval.",
+          "ko": "Marco, 설명 감사해요. 더 가기 전에 Priya 얘기도 듣고 싶어요. 두 번째 평가를 직접 돌렸거든요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "시니어 연구원 Marco",
+          "en": "Sure, but I'm not done with the contamination part. It affects how you read every number on that slide, so let me finish first.",
+          "ko": "그러죠, 근데 오염 얘기가 아직 안 끝났어요. 그 슬라이드 숫자를 전부 어떻게 읽느냐가 달려 있어서, 먼저 마무리할게요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Understood. Let's park contamination for two minutes, and I'll come back to you right after Priya shares her numbers.",
+          "ko": "알겠어요. 오염 건은 2분만 보류하고, Priya가 숫자 공유하면 바로 다시 넘겨드릴게요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "C",
+          "role_ko": "신입 연구원 Priya",
+          "en": "Okay, um, my run used the held-out split, and the gap on long-context prompts was smaller than Marco's. I can share my screen.",
+          "ko": "네, 음, 제 실험은 held-out split을 썼고요, 긴 컨텍스트 프롬프트에서 격차가 Marco 결과보다 작았어요. 화면 공유할게요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's exactly what I wanted to see. Before we move on — any concerns about using her split as the baseline?",
+          "ko": "바로 그게 보고 싶었어요. 넘어가기 전에, Priya 스플릿을 베이스라인으로 쓰는 것에 우려 있으세요?",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d121-s2",
+      "title_ko": "화이트보드 앞 브레인스토밍, PI 혼자 아이디어를 쏟아낼 때 한 명씩 돌기",
+      "context_ko": "데이터 필터링 기준을 정하는 브레인스토밍에서 PI Dana가 혼자 보드를 채우고 있습니다. 막내 Jin은 아이디어가 있어 보이는데 끼어들 틈이 없고, {name}이 사회를 봅니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Dana, you've covered a lot already. Let's go around quickly — one idea each, thirty seconds, and then we pick.",
+          "ko": "Dana, 벌써 많이 짚어주셨어요. 빠르게 한 바퀴 돌죠. 한 사람당 아이디어 하나, 30초, 그다음에 고르죠.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "PI Dana",
+          "en": "I have four more, though, and they build on each other. If we split them up, we'll lose the logic.",
+          "ko": "근데 저 네 개 더 있어요, 서로 이어지는 거라서. 쪼개면 논리가 끊겨요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Totally fair. Write the chain on the board in one line, and then the rest of us each add one.",
+          "ko": "맞는 말씀이에요. 그 흐름을 보드에 한 줄로 적어주시면, 나머지가 하나씩 보태죠.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "C",
+          "role_ko": "막내 연구원 Jin",
+          "en": "Could we dedupe by near-match instead of exact hash? Sorry, it might be obvious.",
+          "ko": "정확한 해시 말고 유사 매칭으로 중복 제거하면 어떨까요? 죄송해요, 당연한 얘기일 수도 있는데요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Not obvious at all, Jin. Let's put that on the board next to Dana's chain and compare.",
+          "ko": "전혀 당연하지 않아요, Jin. 그거 Dana 라인 옆에 적어두고 비교해보죠.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d121-s3",
+      "title_ko": "동료 책상 옆에 걸터앉아 리뷰 시간을 독차지한 동료에게 조용히 말하기",
+      "context_ko": "방금 끝난 설계 리뷰 50분 중 Tom이 40분을 혼자 말했습니다. {name}은 사람들이 빠진 자리에서 Tom에게 부드럽게 짚고 다음 리뷰 방식을 맞추려 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "동료 Tom",
+          "en": "You wanted to chat? I thought the review went well. Everyone had the info they needed.",
+          "ko": "얘기 좀 하자고? 리뷰 잘 끝났다고 생각했는데. 다들 필요한 정보는 얻었잖아.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "The content was good, but you spoke for about forty of the fifty minutes. Others had no room to push back.",
+          "ko": "내용은 좋았는데, 50분 중 한 40분을 혼자 말했어. 다른 사람들이 반박할 틈이 없었어.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "동료 Tom",
+          "en": "Honestly, nobody jumped in. If they had concerns, I figured they'd say something.",
+          "ko": "솔직히 아무도 안 끼어들었잖아. 우려가 있으면 말하겠지 싶었어.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Quiet doesn't always mean agreement. Next time I'll say I'd like to hear from someone else — can you roll with it?",
+          "ko": "조용하다고 동의는 아니야. 다음엔 내가 다른 사람 얘기 듣고 싶다고 할 건데, 그냥 맞춰줄 수 있어?",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d121-s4",
+      "title_ko": "서버룸 앞 컷오버 직전, 로그만 읊는 인프라 리드를 끊고 리스크 한 바퀴 돌기",
+      "context_ko": "GPU 노드 교체 컷오버까지 10분 남았는데 인프라 리드 Raj가 로그를 계속 설명합니다. {name}은 각자 최대 리스크 하나씩만 듣고 결정하려 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Raj, I'll stop you there — we've got ten minutes before the cutover. Let's go around quickly: each person, one risk.",
+          "ko": "Raj, 여기서 잠깐만요. 컷오버까지 10분이에요. 빠르게 돌죠. 한 사람당 리스크 하나씩.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "인프라 리드 Raj",
+          "en": "But the NCCL timeout pattern matters. I still have three more log excerpts to walk through.",
+          "ko": "근데 NCCL 타임아웃 패턴이 중요해요. 아직 로그 발췌본 세 개 더 설명해야 하는데.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Drop the excerpts into the channel and I'll read them tonight. Right now I need everyone's top risk, starting with Lena.",
+          "ko": "발췌본은 채널에 올려주세요, 오늘 밤에 읽을게요. 지금은 다들 최대 리스크가 필요해요. Lena부터요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "C",
+          "role_ko": "엔지니어 Lena",
+          "en": "Mine is rollback. We haven't tested restoring the old driver image on the new nodes.",
+          "ko": "제 건 롤백이에요. 새 노드에서 예전 드라이버 이미지 복구는 테스트를 안 해봤어요.",
+          "is_target": false
+        }
+      ]
+    },
+    {
+      "id": "d121-s5",
+      "title_ko": "점심 테이블에서 매니저에게 회의를 독점하는 사람 다루는 법 알려주기",
+      "context_ko": "점심을 먹다가 매니저 Elena가 주간 싱크에서 Kenji가 모든 질문을 가로채는 문제를 털어놓습니다. {name}은 평소 쓰는 방법을 공유합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "매니저 Elena",
+          "en": "In the weekly sync, Kenji answers every question before anyone else can. How do you handle that without insulting him?",
+          "ko": "주간 싱크에서 Kenji가 다른 사람이 말하기도 전에 질문마다 다 답해요. 기분 안 상하게 하려면 어떻게 해요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I name someone first, like 'I'd like to hear from Mei on the serving side.' Then I thank Kenji.",
+          "ko": "제가 먼저 사람을 지목해요. 예를 들면 '서빙 쪽은 Mei 얘기 듣고 싶어요' 하고, 그다음에 Kenji한테 고맙다고 해요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "매니저 Elena",
+          "en": "What if he keeps jumping in anyway? He gets visibly impatient.",
+          "ko": "그래도 계속 끼어들면요? 눈에 띄게 답답해하거든요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then I'll tell him privately that his answers are great, but the team needs room to think out loud.",
+          "ko": "그럼 따로 말해요. 답변은 훌륭한데, 팀이 소리 내어 생각할 여유가 필요하다고요.",
+          "is_target": true
+        }
+      ]
+    }
+  ]
+}
