@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "day": 123,
+  "date": "2026-12-12",
+  "week": 18,
+  "block": "meeting-lead",
+  "theme": "발언을 끌어내는 법",
+  "topic": "초보 참석자가 편하게 말하도록 판 깔기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d123-s1",
+      "title_ko": "카페에서 첫 평가 리뷰를 앞둔 신입 안심시키기",
+      "context_ko": "내일 첫 평가 리뷰에 참석하는 신입 Priya가 영어가 느려 흐름을 끊을까 걱정한다. {name}은 쉬운 질문으로 시작하겠다고 약속해 준다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Don't worry about tomorrow's review. I'll ask you an easy warm-up question first, so you can ease in.",
+          "ko": "내일 리뷰는 너무 걱정 마요. 쉬운 질문부터 드릴 테니 천천히 적응하면 돼요.",
+          "is_target": true,
+          "en_easy": "I'll ask an easy question first, so don't worry about tomorrow."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "신입 연구원 Priya",
+          "en": "Thanks. I'm worried my English will slow everyone down, and the senior folks talk so fast in these reviews.",
+          "ko": "고마워요. 제 영어 때문에 다들 느려질까 걱정이에요. 선임분들은 말도 빠르시고요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Nobody will rush you. If you need a second, say 'let me think for a moment', and I'll hold the floor.",
+          "ko": "아무도 재촉 안 해요. 시간이 필요하면 '잠깐 생각할게요'라고 해요. 제가 흐름을 잡고 있을게요.",
+          "is_target": true,
+          "en_easy": "Nobody will rush you, so just say 'let me think'."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "신입 연구원 Priya",
+          "en": "Okay. What if I only have a small result, like one ablation on the data filter?",
+          "ko": "알겠어요. 결과가 작으면요? 데이터 필터 어블레이션 하나뿐인데요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's perfect. I'd like to hear from you on that ablation, since you ran it and nobody else did.",
+          "ko": "딱 좋아요. 그 어블레이션은 직접 돌린 사람이 Priya뿐이니 Priya 얘기를 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "You ran that test, so I want your opinion."
+        }
+      ]
+    },
+    {
+      "id": "d123-s2",
+      "title_ko": "화상 1:1에서 원격 신입에게 발언할 틈 만들어 주기",
+      "context_ko": "10분 뒤 팀 싱크가 시작된다. 원격 근무하는 Marco는 참석자가 많으면 끼어들 타이밍을 못 잡아서, {name}이 질문을 미리 정해 준다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Quick prep before the sync: I'll introduce your inference benchmark in one sentence, then you take over from there.",
+          "ko": "싱크 전에 간단히 맞춰 보죠. 제가 추론 벤치마크를 한 문장으로 소개하면 그다음은 Marco가 이어가요.",
+          "is_target": true,
+          "en_easy": "I'll introduce your benchmark in one sentence, then you continue."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "원격 신입 Marco",
+          "en": "That helps, but when the whole team is on the call, I never find a gap to jump in.",
+          "ko": "도움은 되는데, 팀 전체가 들어오면 끼어들 틈을 도무지 못 찾겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll make the gap. When you're ready, I'll say your name and ask one specific question about latency.",
+          "ko": "틈은 제가 만들게요. 준비되면 이름을 부르고 지연 시간에 대해 구체적인 질문을 하나 드릴게요.",
+          "is_target": true,
+          "en_easy": "When you're ready, I'll say your name and ask one question."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "원격 신입 Marco",
+          "en": "What kind of question? I'd rather know now so I can prepare the numbers.",
+          "ko": "어떤 질문인데요? 숫자를 준비하게 지금 알려 주시면 좋겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Probably, 'Why did p99 jump after the batching change?' You already know the answer, so just walk us through it.",
+          "ko": "아마 '배칭 변경 후 p99가 왜 튀었죠?'일 거예요. 답을 이미 아니까 그냥 설명해 주면 돼요.",
+          "is_target": true,
+          "en_easy": "I'll ask why it got slower, and you know why."
+        }
+      ]
+    },
+    {
+      "id": "d123-s3",
+      "title_ko": "높은 테이블 앞에서 서두르는 선임을 설득해 한 바퀴 돌기",
+      "context_ko": "새 평가 스위트 승인 직전, 리드 Sam은 빨리 끝내고 싶어 한다. 아직 말 한마디 안 한 신입 Lena와 Tomas가 실제로 쓸 사람이라 {name}이 의견을 확인한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before we move on — any concerns? Lena and Tomas haven't said anything yet, and they'll run this suite.",
+          "ko": "넘어가기 전에, 우려되는 점 있나요? Lena와 Tomas가 아직 말이 없는데 이 스위트는 두 사람이 돌릴 거라서요.",
+          "is_target": true,
+          "en_easy": "Do you have any concerns before we continue?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "리드 Sam",
+          "en": "I think it's fine. We discussed this twice already, and the deadline is Friday, so I'd rather keep going.",
+          "ko": "괜찮아 보이는데요. 이미 두 번 논의했고 마감도 금요일이라 그냥 진행했으면 해요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Understood, so let's go around quickly. One sentence each, and it's totally fine to say 'no concerns'.",
+          "ko": "알겠어요. 그럼 빠르게 한 바퀴만 돌죠. 한 사람당 한 문장이고 '우려 없음'이라고 해도 돼요.",
+          "is_target": true,
+          "en_easy": "Please give one sentence each, and 'no concerns' is fine."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "리드 Sam",
+          "en": "Fine, but keep it short. Lena, you're first, since you'll own the nightly runs.",
+          "ko": "좋아요, 대신 짧게요. Lena부터 하죠. 나이틀리 런은 Lena가 맡을 테니까요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Thanks, Sam. Lena, take your time. Is there anything about the nightly runs that feels unclear or risky?",
+          "ko": "고마워요, Sam. Lena, 천천히 해요. 나이틀리 런에서 불분명하거나 불안한 부분이 있어요?",
+          "is_target": true,
+          "en_easy": "Is anything unclear, or do you see a risk?"
+        }
+      ]
+    },
+    {
+      "id": "d123-s4",
+      "title_ko": "GPU 워크스테이션 옆에서 회고 전 인턴에게 기본 규칙 말해 두기",
+      "context_ko": "곧 회고가 시작된다. 인턴 Yuki는 기초적인 질문을 하면 바보처럼 보일까 봐 입을 못 연다. {name}은 질문하기 좋은 분위기를 미리 만들어 준다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before the retro starts, I want to say it out loud: no question is too basic in this room.",
+          "ko": "회고 시작 전에 분명히 말해 둘게요. 이 방에서는 너무 기초적인 질문이란 없어요.",
+          "is_target": true,
+          "en_easy": "No question is too basic in this room."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "인턴 Yuki",
+          "en": "Even something like what 'warmup steps' mean? I looked it up, but I still feel silly asking.",
+          "ko": "'워밍업 스텝'이 뭔지 같은 것도요? 찾아보긴 했는데 그래도 물어보기가 좀 민망해요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Especially that one. Half the room probably wonders, and I'd like to hear from you first.",
+          "ko": "오히려 그런 질문이 좋아요. 절반은 궁금해할 테니 Yuki 질문부터 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "Half the room wonders, so I want your question first."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "인턴 Yuki",
+          "en": "Okay. And if my question is wrong, will people laugh or correct me in front of everyone?",
+          "ko": "알겠어요. 그런데 제 질문이 틀리면 사람들이 웃거나 다 보는 앞에서 고쳐 주진 않을까요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "No one will laugh. If it's off, I'll rephrase it as a good question and we'll sort it out together.",
+          "ko": "웃는 사람 없어요. 질문이 빗나가면 제가 좋은 질문으로 다듬어서 같이 풀어 볼게요.",
+          "is_target": true,
+          "en_easy": "No one will laugh, and we'll fix the question together."
+        }
+      ]
+    }
+  ]
+}
