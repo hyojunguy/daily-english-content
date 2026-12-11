@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T22:44:16+00:00",
+  "updated": "2026-12-11T22:49:30+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 122,
-  "total_days": 106,
-  "total_turns": 2287,
-  "total_target_turns": 1245,
+  "latest_day": 123,
+  "total_days": 107,
+  "total_turns": 2307,
+  "total_target_turns": 1257,
   "days": [
     {
       "day": 1,
@@ -1702,6 +1702,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-11.json"
+    },
+    {
+      "day": 123,
+      "date": "2026-12-12",
+      "week": 18,
+      "block": "meeting-lead",
+      "theme": "발언을 끌어내는 법",
+      "topic": "초보 참석자가 편하게 말하도록 판 깔기",
+      "difficulty": 3,
+      "situations": 4,
+      "turns": 20,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-12.json"
     }
   ]
 }
