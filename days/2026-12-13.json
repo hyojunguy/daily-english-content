@@ -21,7 +21,8 @@
           "role_ko": "나",
           "en": "Sorry, you both unmuted at once. Marco, go ahead first, and Priya, I'll come right back to you.",
           "ko": "죄송한데 두 분이 동시에 켜셨네요. Marco 먼저 말씀하시고, Priya는 바로 이어서 들을게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "You both spoke at once, so please go one by one."
         },
         {
           "n": 2,
@@ -37,7 +38,8 @@
           "role_ko": "나",
           "en": "Understood. Priya, I'd like to hear from you next, since your numbers might back that up.",
           "ko": "알겠습니다. Priya, 다음엔 말씀 들어볼게요. 가지고 계신 수치가 그걸 뒷받침할 수도 있으니까요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I want to hear you next, because your numbers may help."
         },
         {
           "n": 4,
@@ -53,7 +55,8 @@
           "role_ko": "나",
           "en": "Good to know. Before we move on — any concerns about pausing the launch until we recheck the split?",
           "ko": "알려줘서 고마워요. 넘어가기 전에, 분할을 다시 확인할 때까지 출시를 멈추는 데 걸리는 점 있으세요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Any concerns about stopping the launch until we check the split?"
         }
       ]
     },
@@ -78,7 +81,8 @@
           "role_ko": "나",
           "en": "Sorry, Dana, that's on us. I'd like to hear from the remote folks first on the rollback question.",
           "ko": "미안해요 Dana, 저희 잘못이에요. 롤백 건은 원격 쪽 의견부터 들을게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Sorry about that, let's hear the remote team first."
         },
         {
           "n": 3,
@@ -94,7 +98,8 @@
           "role_ko": "나",
           "en": "Jun, you're on the call too, right? Let's go around quickly, remote people first, then the room.",
           "ko": "Jun도 접속해 있죠? 빠르게 한 바퀴 돌죠. 원격 분들 먼저, 그다음 회의실 순서로요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's hear remote people first, then the room."
         }
       ]
     },
@@ -119,7 +124,8 @@
           "role_ko": "나",
           "en": "Let's use a handoff phrase. When you finish, say 'over to you', and I'll do the same.",
           "ko": "말 넘기는 신호를 정해요. 끝나면 'over to you'라고 하시고, 저도 똑같이 할게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "When you finish, please say 'over to you'."
         },
         {
           "n": 3,
@@ -135,7 +141,8 @@
           "role_ko": "나",
           "en": "Fair. I'll share the order in chat now, and I'd like to hear from Lena first.",
           "ko": "맞아요. 순서를 지금 채팅에 올릴게요. Lena 얘기부터 듣고 싶고요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Fair, I'll post the order in chat now."
         }
       ]
     },
@@ -160,7 +167,8 @@
           "role_ko": "나",
           "en": "Presenting takes all your attention, so I'll watch the queue. Just pause at each section and I'll call names.",
           "ko": "발표하려면 신경 다 쓰셔야 하니까 대기열은 제가 볼게요. 섹션마다 잠깐 멈추시면 제가 이름 부를게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "You must focus on presenting, so I'll watch the queue."
         },
         {
           "n": 3,
@@ -176,7 +184,8 @@
           "role_ko": "나",
           "en": "Then two pauses only. At each one I'll say, 'Before we move on — any concerns?' and call on hands.",
           "ko": "그럼 두 번만 멈춰요. 그때마다 제가 '넘어가기 전에 걱정되는 점 있나요?' 하고 손든 분들을 부를게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I'll stop twice and ask who has concerns."
         }
       ]
     },
@@ -193,7 +202,8 @@
           "role_ko": "나",
           "en": "There are twelve questions in chat and ten minutes left. We can't answer them all live.",
           "ko": "채팅에 질문이 열두 개인데 10분밖에 안 남았어요. 다 라이브로 답하긴 어려워요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "We have many questions in chat and little time."
         },
         {
           "n": 2,
@@ -209,7 +219,8 @@
           "role_ko": "나",
           "en": "Group them by topic first. Then let's go around quickly and ask each team for their one top question.",
           "ko": "먼저 주제별로 묶어요. 그다음 빠르게 돌면서 팀마다 가장 중요한 질문 하나씩만 받죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Group the questions by topic, then ask each team for one."
         },
         {
           "n": 4,
@@ -225,7 +236,8 @@
           "role_ko": "나",
           "en": "Then I'd like to hear from the data team next. I'll answer the leftovers in the doc afterward.",
           "ko": "그럼 다음은 데이터 팀 얘기를 들어요. 남는 질문은 나중에 문서에 답변 달게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Next I want to hear the data team."
         }
       ]
     }
