@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "day": 124,
+  "date": "2026-12-13",
+  "week": 18,
+  "block": "meeting-lead",
+  "theme": "발언을 끌어내는 법",
+  "topic": "화상회의에서 발언 순서 관리하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d124-s1",
+      "title_ko": "화상회의에서 두 사람이 동시에 말할 때 순서 정하기",
+      "context_ko": "평가 데이터 분할 문제를 논의하는 화상회의에서 Marco와 Priya가 동시에 마이크를 켰습니다. {name}이 진행자로서 순서를 정하고, 출시를 멈출지 결정해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Sorry, you both unmuted at once. Marco, go ahead first, and Priya, I'll come right back to you.",
+          "ko": "죄송한데 두 분이 동시에 켜셨네요. Marco 먼저 말씀하시고, Priya는 바로 이어서 들을게요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 Marco",
+          "en": "Thanks. My point is that the eval split leaks test data, which could change the whole launch plan.",
+          "ko": "고마워요. 제 얘기는 평가 분할에서 테스트 데이터가 새고 있어서 출시 계획이 통째로 바뀔 수 있다는 거예요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Understood. Priya, I'd like to hear from you next, since your numbers might back that up.",
+          "ko": "알겠습니다. Priya, 다음엔 말씀 들어볼게요. 가지고 계신 수치가 그걸 뒷받침할 수도 있으니까요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 Priya",
+          "en": "I do have numbers. The overlap between train and test is about four percent in the new shard.",
+          "ko": "수치 있어요. 새 샤드에서 학습이랑 테스트가 4% 정도 겹쳐요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good to know. Before we move on — any concerns about pausing the launch until we recheck the split?",
+          "ko": "알려줘서 고마워요. 넘어가기 전에, 분할을 다시 확인할 때까지 출시를 멈추는 데 걸리는 점 있으세요?",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d124-s2",
+      "title_ko": "회의실 스피커폰 때문에 묻히는 원격 참석자 먼저 듣기",
+      "context_ko": "회의실에 모인 사람들이 계속 말을 이어가는 바람에 스피커폰으로 연결된 Dana가 10분째 끼어들지 못했습니다. 롤백 문제를 결정하려면 원격 참석자 의견부터 들어야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "원격 참석자 Dana",
+          "en": "Hi, it's Dana. I've been trying to jump in for ten minutes, but the room keeps talking over me.",
+          "ko": "저 Dana예요. 10분째 끼어들려고 하는데 회의실에서 계속 말씀하셔서요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Sorry, Dana, that's on us. I'd like to hear from the remote folks first on the rollback question.",
+          "ko": "미안해요 Dana, 저희 잘못이에요. 롤백 건은 원격 쪽 의견부터 들을게요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "원격 참석자 Dana",
+          "en": "Thanks. I think we should keep the old checkpoint warm for a week, but Jun disagrees.",
+          "ko": "고마워요. 저는 이전 체크포인트를 일주일 정도 살려 두자는 쪽인데, Jun은 반대예요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Jun, you're on the call too, right? Let's go around quickly, remote people first, then the room.",
+          "ko": "Jun도 접속해 있죠? 빠르게 한 바퀴 돌죠. 원격 분들 먼저, 그다음 회의실 순서로요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d124-s3",
+      "title_ko": "지연이 심한 연결에서 말 넘기는 신호 정하기",
+      "context_ko": "코워킹 스페이스 폰부스에서 회의에 접속했는데 오디오 지연이 커서 서로 말이 계속 끊깁니다. {name}이 말 넘기는 신호를 제안하고, 기다리는 사람들 순서도 챙겨야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "팀 리드 Sam",
+          "en": "Sorry, your audio is lagging, and we keep cutting each other off. Should I just keep talking?",
+          "ko": "죄송한데 소리가 계속 밀려서 서로 말이 끊기네요. 그냥 제가 계속 말할까요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's use a handoff phrase. When you finish, say 'over to you', and I'll do the same.",
+          "ko": "말 넘기는 신호를 정해요. 끝나면 'over to you'라고 하시고, 저도 똑같이 할게요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "팀 리드 Sam",
+          "en": "Okay, over to you works. But the other five people are waiting for their turns too.",
+          "ko": "좋아요, 그거면 되겠네요. 근데 다른 다섯 분도 순서 기다리고 계세요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Fair. I'll share the order in chat now, and I'd like to hear from Lena first.",
+          "ko": "맞아요. 순서를 지금 채팅에 올릴게요. Lena 얘기부터 듣고 싶고요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d124-s4",
+      "title_ko": "탕비실에서 발표자에게 손들기 대기열 맡아 주겠다고 하기",
+      "context_ko": "30분짜리 결과 공유 회의를 앞두고 탕비실에서 Ravi와 마주쳤습니다. Ravi는 발표에만 집중하고 싶어 하고, {name}이 질문 순서 관리를 맡아야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "발표자 Ravi",
+          "en": "You want me to keep an eye on raised hands? I'd rather focus on presenting my results.",
+          "ko": "제가 손든 사람도 챙기라고요? 발표 결과 설명에만 집중하고 싶은데요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Presenting takes all your attention, so I'll watch the queue. Just pause at each section and I'll call names.",
+          "ko": "발표하려면 신경 다 쓰셔야 하니까 대기열은 제가 볼게요. 섹션마다 잠깐 멈추시면 제가 이름 부를게요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "발표자 Ravi",
+          "en": "Pausing every section will eat the time. We only have thirty minutes.",
+          "ko": "섹션마다 멈추면 시간 다 가요. 30분밖에 없잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then two pauses only. At each one I'll say, 'Before we move on — any concerns?' and call on hands.",
+          "ko": "그럼 두 번만 멈춰요. 그때마다 제가 '넘어가기 전에 걱정되는 점 있나요?' 하고 손든 분들을 부를게요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d124-s5",
+      "title_ko": "채팅 질문이 쏟아지는 대형 Q&A 세션 정리하기",
+      "context_ko": "전사 화상 Q&A 종료 10분 전, 채팅에 질문이 12개나 쌓였습니다. 옆자리에서 같이 진행하는 Hana와 모니터를 보며 어떤 순서로 답할지 정해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "There are twelve questions in chat and ten minutes left. We can't answer them all live.",
+          "ko": "채팅에 질문이 열두 개인데 10분밖에 안 남았어요. 다 라이브로 답하긴 어려워요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "공동 진행자 Hana",
+          "en": "Should I just read them top to bottom? Some of these people have waited since the start.",
+          "ko": "그냥 위에서부터 읽을까요? 처음부터 기다린 사람도 있는데.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Group them by topic first. Then let's go around quickly and ask each team for their one top question.",
+          "ko": "먼저 주제별로 묶어요. 그다음 빠르게 돌면서 팀마다 가장 중요한 질문 하나씩만 받죠.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "공동 진행자 Hana",
+          "en": "Got it. The serving team has three, and nobody from the data team has asked anything yet.",
+          "ko": "알겠어요. 서빙 팀이 세 개고, 데이터 팀은 아직 아무도 질문을 안 했어요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then I'd like to hear from the data team next. I'll answer the leftovers in the doc afterward.",
+          "ko": "그럼 다음은 데이터 팀 얘기를 들어요. 남는 질문은 나중에 문서에 답변 달게요.",
+          "is_target": true
+        }
+      ]
+    }
+  ]
+}
