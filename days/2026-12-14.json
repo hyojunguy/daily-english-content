@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 125,
+  "date": "2026-12-14",
+  "week": 18,
+  "block": "meeting-lead",
+  "theme": "발언을 끌어내는 법",
+  "topic": "동의처럼 보이는 침묵을 확인하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d125-s1",
+      "title_ko": "화이트보드 앞, 아무도 말이 없을 때 평가셋 동결 확인하기",
+      "context_ko": "연구실 화이트보드 앞 스탠드업에서 {name}이 금요일에 평가셋을 동결하자고 제안했는데 모두 조용하다. 동료는 이걸 동의로 보고 바로 넘어가려 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'm proposing we freeze the eval set Friday. Silence isn't a yes for me, so let's check.",
+          "ko": "평가셋을 금요일에 동결하자고 제안드려요. 조용한 걸 동의로 볼 순 없으니 확인하고 갈게요.",
+          "is_target": true,
+          "en_easy": "Can we freeze the eval set on Friday?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 연구원",
+          "en": "Honestly, I think everyone's fine with it. Nobody's pushed back in the last five minutes, so we can just write it down.",
+          "ko": "솔직히 다들 괜찮은 것 같은데요. 5분 동안 아무도 반대 안 했으니 그냥 적어 두죠.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's go around quickly. One sentence each: freeze Friday, yes or no, and what would change your answer?",
+          "ko": "빠르게 한 바퀴 돌죠. 한 문장씩요. 금요일 동결에 예스냐 노냐, 그리고 뭐가 바뀌면 답이 달라질지요.",
+          "is_target": true,
+          "en_easy": "Does everyone agree to freeze on Friday, yes or no?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 연구원",
+          "en": "Okay, fine. I'd say yes, but the long-context subset is still missing a few hundred examples.",
+          "ko": "알겠어요. 저는 찬성인데, 롱컨텍스트 서브셋에 예시가 아직 몇백 개 빠져 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's exactly the kind of thing I was worried about. Let's add it to the list before we freeze.",
+          "ko": "제가 걱정한 게 바로 그런 거예요. 동결하기 전에 그것도 목록에 넣죠.",
+          "is_target": true,
+          "en_easy": "Let's add that to the list before we freeze."
+        }
+      ]
+    },
+    {
+      "id": "d125-s2",
+      "title_ko": "점심 테이블에서 고개만 끄덕인 후배의 속마음 듣기",
+      "context_ko": "오전 회의에서 새 지표에 대한 우려를 물었을 때 후배는 고개만 끄덕였다. 점심 때 후배가 사실 확신이 없었다고 털어놓는다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "후배 연구원",
+          "en": "You asked if anyone had concerns about the new metric this morning, and I just nodded. I wasn't really sure.",
+          "ko": "오전에 새 지표 우려 없냐고 물으셨을 때 저는 그냥 끄덕였어요. 사실 확신이 없었어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Thanks for telling me. A nod in the room doesn't always mean yes, so I'd rather hear it now.",
+          "ko": "말해 줘서 고마워요. 회의실에서 끄덕인다고 늘 동의는 아니니까, 지금이라도 듣는 게 나아요.",
+          "is_target": true,
+          "en_easy": "Thanks, I'd rather hear this now than later."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "후배 연구원",
+          "en": "It's the sampling. I think the score will jump just because we dropped the hard prompts, and nobody noticed.",
+          "ko": "샘플링 때문이에요. 어려운 프롬프트를 뺐다는 이유만으로 점수가 오를 텐데 아무도 눈치 못 챈 것 같아요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good catch. Next time I'll ask, 'Before we move on — any concerns?' and wait longer before moving on.",
+          "ko": "좋은 지적이에요. 다음엔 '넘어가기 전에 우려되는 점 없나요?' 하고 묻고 더 오래 기다릴게요.",
+          "is_target": true,
+          "en_easy": "Good point, next time I'll wait longer for your concerns."
+        }
+      ]
+    },
+    {
+      "id": "d125-s3",
+      "title_ko": "화상회의에서 아무도 마이크를 켜지 않을 때 이름 불러 묻기",
+      "context_ko": "옛 체크포인트를 폐기하는 계획을 설명한 뒤 침묵이 흐른다. PM은 반대 없음으로 간주하고 넘어가려 하지만, 해당 체크포인트에 의존하는 팀이 있다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's the plan for retiring the old checkpoints. Before we move on — any concerns? I'll wait a few seconds.",
+          "ko": "이게 예전 체크포인트를 정리하는 계획이에요. 넘어가기 전에 우려되는 점 있나요? 몇 초 기다릴게요.",
+          "is_target": true,
+          "en_easy": "Any concerns about the plan to delete old checkpoints?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "No objections? Great, sounds like we're done here. Let's jump to the serving latency numbers.",
+          "ko": "반대 없죠? 좋아요, 이건 끝난 것 같네요. 서빙 지연시간 수치로 넘어가죠.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Nobody's unmuted yet. I'd like to hear from Dana, since her team still depends on checkpoint seven.",
+          "ko": "아직 아무도 마이크를 안 켰어요. 다나 팀이 아직 7번 체크포인트를 쓰니까 다나 의견을 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "I want to hear from the team using that checkpoint."
+        },
+        {
+          "n": 4,
+          "speaker": "C",
+          "role_ko": "다른 팀 엔지니어",
+          "en": "Thanks for asking. We do still use it for regression tests. I'd need two weeks to migrate.",
+          "ko": "물어봐 줘서 고마워요. 회귀 테스트에 아직 쓰고 있어요. 이전하려면 2주는 필요해요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Two weeks works. Let's keep it until the end of the month and make the deletion date explicit in the doc.",
+          "ko": "2주면 괜찮아요. 이번 달 말까지 두고, 삭제 날짜를 문서에 명확히 적어 두죠.",
+          "is_target": true,
+          "en_easy": "Let's keep it until month end and write the date."
+        }
+      ]
+    },
+    {
+      "id": "d125-s4",
+      "title_ko": "유리벽 회의실에서 매니저의 '침묵 = 승인' 판단 막기",
+      "context_ko": "GPU 예산안에 팀원들이 아무 말도 안 했다며 매니저가 재무팀에 승인됐다고 알리려 한다. {name}은 명시적 확인을 받고 가자고 설득한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "The team seemed fine with the GPU budget plan. Nobody said a word, so I'm going to tell finance it's approved.",
+          "ko": "팀이 GPU 예산안은 괜찮아 보였어요. 아무도 말이 없었으니 재무팀엔 승인됐다고 알릴게요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I wouldn't count silence as approval yet. Can I send a short note asking for explicit yes or no by tomorrow?",
+          "ko": "아직은 침묵을 승인으로 보기 어렵다고 생각해요. 내일까지 명확히 예스·노로 답해 달라고 짧게 메시지 보내도 될까요?",
+          "is_target": true,
+          "en_easy": "Can I ask everyone for a yes or no by tomorrow?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "That feels slow. Last time we asked, we got three replies and a lot of emoji.",
+          "ko": "너무 느린 것 같은데요. 지난번엔 물었더니 답장 세 개에 이모지만 잔뜩 왔어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then let's make it easy: two options, one deadline, and I'll chase anyone who hasn't replied by noon.",
+          "ko": "그럼 쉽게 만들죠. 선택지 두 개, 마감 하나, 정오까지 답 없는 분은 제가 챙길게요.",
+          "is_target": true,
+          "en_easy": "Let's keep it easy, and I'll remind people after the deadline."
+        }
+      ]
+    },
+    {
+      "id": "d125-s5",
+      "title_ko": "셔틀버스 안에서 조용했던 안전 평가 담당자 챙기기",
+      "context_ko": "출시 리뷰가 조용히 끝나자 PM이 월요일 출시를 파트너 팀에 알리려 한다. 안전 평가 담당자가 아무 말도 하지 않았다는 점이 {name}은 마음에 걸린다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "The launch review went smooth. Nobody argued, so can I tell the partner team we're shipping Monday?",
+          "ko": "출시 리뷰가 순조로웠어요. 아무도 반대 안 했으니 파트너 팀에 월요일 출시라고 알려도 되죠?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Smooth might just mean quiet. Raj never said anything, and he owns the safety eval, so I'll message him.",
+          "ko": "순조로웠다는 게 그냥 조용했다는 뜻일 수도 있어요. 라지가 한마디도 안 했고 안전 평가 담당이라 제가 메시지 보낼게요.",
+          "is_target": true,
+          "en_easy": "The safety owner said nothing, so I'll message him."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "Fair, but if he had a problem, wouldn't he have said so in the room?",
+          "ko": "맞는 말이지만, 문제가 있었다면 회의실에서 말했을 것 같은데요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Not always. He's more comfortable writing, so I'd like to hear from him tonight before we confirm Monday.",
+          "ko": "꼭 그렇진 않아요. 글로 말하는 걸 더 편해하니까, 월요일 확정 전에 오늘 밤 그분 의견을 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "He prefers writing, so I want his answer tonight."
+        }
+      ]
+    }
+  ]
+}
