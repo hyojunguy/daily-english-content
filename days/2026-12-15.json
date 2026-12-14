@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 126,
+  "date": "2026-12-15",
+  "week": 18,
+  "block": "meeting-lead",
+  "theme": "발언을 끌어내는 법",
+  "topic": "감정이 올라온 참석자를 진정시키기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d126-s1",
+      "title_ko": "화상회의에서 평가 결과를 의심받아 격해진 리드 달래기",
+      "context_ko": "주간 평가 리뷰 중 데이터 분할을 두 번 지적받은 리서치 리드 Dana가 목소리를 높입니다. {name}은 진행자로서 분위기를 가라앉히고 Dana의 말을 먼저 들어야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "리서치 리드 Dana",
+          "en": "That's the third time my numbers have been questioned. If nobody trusts the eval, why am I even presenting it?",
+          "ko": "제 숫자를 의심하는 게 이번이 세 번째예요. 아무도 평가를 못 믿는다면 제가 왜 발표하고 있는 거죠?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I hear you. Your eval is solid. Before we continue, I'd like to hear from you on what felt unfair.",
+          "ko": "무슨 말인지 알아요. 평가는 탄탄해요. 계속하기 전에, 뭐가 부당하게 느껴졌는지 먼저 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "Your eval is solid, but what felt unfair to you?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "리서치 리드 Dana",
+          "en": "Fine. Two people questioned the split without reading the doc. I spent a week on that split, and it felt dismissive.",
+          "ko": "좋아요. 두 분이 문서도 안 읽고 분할 방식을 따지셨어요. 그거 일주일 걸려 만든 건데, 무시당하는 기분이었어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's fair, and I'm sorry it landed that way. Let's go around quickly so everyone can say what they actually checked.",
+          "ko": "맞는 말씀이에요, 그렇게 느끼게 해서 죄송해요. 다들 실제로 뭘 확인했는지 빠르게 한 명씩 말해 봅시다.",
+          "is_target": true,
+          "en_easy": "I'm sorry, so let's each say what we checked."
+        }
+      ]
+    },
+    {
+      "id": "d126-s2",
+      "title_ko": "화이트보드 앞, 샤딩 방식으로 언성 높인 두 엔지니어 중재",
+      "context_ko": "학습 인프라 샤딩 전략을 두고 Marco와 Priya가 서로 말을 끊으며 싸웁니다. {name}이 속도를 늦추고 둘의 순서를 정해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Okay, let's lower the volume a bit. Marco, I want to make sure you finish your point.",
+          "ko": "자, 목소리 좀 낮춰 봅시다. Marco, 말씀 끝까지 하실 수 있게 하고 싶어요.",
+          "is_target": true,
+          "en_easy": "Please lower your voice and finish your point."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "엔지니어 Marco",
+          "en": "Everyone keeps cutting me off! We lose two weeks if we shard this wrong, and nobody's listening to that.",
+          "ko": "다들 계속 말을 끊잖아요! 샤딩을 잘못하면 2주를 날리는데, 아무도 그 얘길 안 들어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "You're right, that's a real cost. Priya, I'd like to hear from you after Marco wraps up.",
+          "ko": "맞아요, 그건 실제 비용이에요. Priya, Marco 말이 끝나면 의견 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "You're right, so now I want your opinion."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "엔지니어 Priya",
+          "en": "Sure. I wasn't dismissing it. I just think the sharding change is riskier than the two weeks we'd lose.",
+          "ko": "네. 무시한 건 아니에요. 다만 샤딩을 바꾸는 게 날리는 2주보다 더 위험하다고 생각해서요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good, that's the actual tradeoff. Before we move on — any concerns about writing both options on the board?",
+          "ko": "좋아요, 그게 진짜 트레이드오프네요. 넘어가기 전에, 두 안을 보드에 다 적는 것에 걱정되는 점 있나요?",
+          "is_target": true,
+          "en_easy": "Any concerns about writing both options on the board?"
+        }
+      ]
+    },
+    {
+      "id": "d126-s3",
+      "title_ko": "새벽 장애 뒤 지친 인프라 리드를 자리에서 다독이기",
+      "context_ko": "밤새 온콜을 선 Sam이 정오까지 회고를 내라는 요청에 폭발 직전입니다. {name}은 모니터 앞 Sam의 자리 옆에서 일정을 조정해 줍니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "인프라 리드 Sam",
+          "en": "I've been up since three with that outage, and now they want a full retro by noon? I can't do this today.",
+          "ko": "새벽 3시부터 장애 때문에 못 잤는데 정오까지 회고 전체를 내라고요? 오늘은 도저히 못 해요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's reasonable. Take a breath. I'll push the retro to tomorrow — I'd like to hear from you once you've slept.",
+          "ko": "그럴 만해요. 숨 좀 돌려요. 회고는 내일로 미룰게요. 눈 좀 붙이고 나서 얘기 듣고 싶어요.",
+          "is_target": true,
+          "en_easy": "I'll move the retro to tomorrow so you can sleep."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "인프라 리드 Sam",
+          "en": "Thanks. I just don't want people thinking I dropped the ball on the failover.",
+          "ko": "고마워요. 다만 페일오버에서 제가 실수했다고 다들 생각할까 봐 그래요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Nobody thinks that. Let's go around quickly tomorrow and start with the timeline, not with blame.",
+          "ko": "그렇게 생각하는 사람 없어요. 내일 빠르게 한 바퀴 돌면서 책임 말고 타임라인부터 보죠.",
+          "is_target": true,
+          "en_easy": "Tomorrow let's talk about what happened, not blame."
+        }
+      ]
+    },
+    {
+      "id": "d126-s4",
+      "title_ko": "리뷰에서 면박당한 후배를 복도에서 따라가 진정시키기",
+      "context_ko": "논문 리뷰 미팅에서 시니어가 후배 Jin의 ablation을 '엉성하다'고 말했고, Jin이 굳은 얼굴로 나갔습니다. {name}이 복도에서 Jin을 따로 만납니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Hey, got a second? That review got heated, and I wanted to check on you.",
+          "ko": "저기, 잠깐 시간 돼요? 리뷰가 좀 격해졌는데 괜찮은지 보고 싶어서요.",
+          "is_target": true,
+          "en_easy": "Hey, are you okay after that hard review?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "후배 Jin",
+          "en": "I'm fine. It's just that he called my ablation sloppy in front of everyone.",
+          "ko": "괜찮아요. 다만 다들 보는 앞에서 제 ablation을 엉성하다고 하셔서요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That was harsh, and I should have stepped in sooner. Do you want to walk through what he flagged?",
+          "ko": "좀 심했어요, 제가 더 빨리 끼어들었어야 했어요. 지적한 부분을 같이 짚어 볼까요?",
+          "is_target": true,
+          "en_easy": "Do you want to review his comments together?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "후배 Jin",
+          "en": "Maybe. Some of it was fair, honestly, but the tone made me want to quit the project.",
+          "ko": "그럴까요. 솔직히 일부는 맞는 말인데, 말투 때문에 프로젝트를 그만두고 싶었어요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Your ablation was careful. Let's fix the two real issues, and I'll set ground rules before the next review.",
+          "ko": "ablation은 꼼꼼했어요. 진짜 문제 두 개만 고치고, 다음 리뷰 전에 제가 기본 규칙을 정해 둘게요.",
+          "is_target": true,
+          "en_easy": "Your test was careful, so let's fix the main problems."
+        }
+      ]
+    },
+    {
+      "id": "d126-s5",
+      "title_ko": "랩 앞 짧은 싱크, 일정 지연에 화난 PM 가라앉히기",
+      "context_ko": "출시일이 또 밀리자 PM Lena가 GPU 랩 유리문 앞에서 팀에 불만을 터뜨립니다. {name}이 감정과 사실을 분리해 진짜 문제를 끌어내야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "PM Lena",
+          "en": "This is the second slip on the launch date. I'm sorry, but I'm losing patience with this team.",
+          "ko": "출시일이 벌써 두 번째 밀렸어요. 미안하지만 이 팀에 인내심이 바닥나고 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Understood. Let's separate what slipped from why. Before we move on — any concerns beyond the date itself?",
+          "ko": "알겠어요. 뭐가 밀렸는지와 왜 밀렸는지를 나눠 봐요. 넘어가기 전에, 날짜 말고 다른 걱정은 없나요?",
+          "is_target": true,
+          "en_easy": "Do you have any concerns besides the date?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "PM Lena",
+          "en": "Yes. Nobody told me the eval backlog was growing until last week. That's what upsets me.",
+          "ko": "있어요. 평가 백로그가 쌓이고 있다는 걸 지난주에야 알았어요. 그게 제일 화가 나요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's on us, and we'll fix it. I'd like to hear from Ravi on what the backlog looks like now.",
+          "ko": "그건 저희 책임이고 고칠게요. Ravi, 지금 백로그가 어떤 상태인지 얘기해 주세요.",
+          "is_target": true,
+          "en_easy": "We'll fix it, so please explain the backlog now."
+        }
+      ]
+    }
+  ]
+}
