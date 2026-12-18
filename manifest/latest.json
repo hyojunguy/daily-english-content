@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T21:03:53+00:00",
+  "updated": "2026-12-18T21:08:05+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 128,
-  "total_days": 111,
-  "total_turns": 2395,
-  "total_target_turns": 1305,
+  "latest_day": 129,
+  "total_days": 112,
+  "total_turns": 2414,
+  "total_target_turns": 1316,
   "days": [
     {
       "day": 1,
@@ -1782,6 +1782,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-17.json"
+    },
+    {
+      "day": 129,
+      "date": "2026-12-18",
+      "week": 19,
+      "block": "meeting-lead",
+      "theme": "이견을 결정으로 만들기",
+      "topic": "결정 기준을 먼저 합의하자고 제안하기",
+      "difficulty": 3,
+      "situations": 4,
+      "turns": 19,
+      "target_turns": 11,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-18.json"
     }
   ]
 }
