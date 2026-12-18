@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 128,
+  "date": "2026-12-17",
+  "week": 19,
+  "block": "meeting-lead",
+  "theme": "이견을 결정으로 만들기",
+  "topic": "합의 가능한 부분부터 확정하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d128-s1",
+      "title_ko": "화이트보드 앞: 평가 주기 논쟁에서 진짜 쟁점 짚기",
+      "context_ko": "스프린트 계획 중 평가 엔지니어 둘이 '매일 밤 풀 평가 vs 커밋마다 스모크 테스트'로 20분째 평행선입니다. {name}이 쟁점을 정리해 합의 가능한 부분부터 확정하려 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "평가 엔지니어",
+          "en": "We've been going in circles for twenty minutes. Nightly full evals or per-commit smoke tests? I say nightly, Ravi says per-commit, and neither of us is moving.",
+          "ko": "벌써 20분째 제자리예요. 밤마다 풀 평가냐, 커밋마다 스모크 테스트냐. 저는 야간, 라비는 커밋마다인데 둘 다 안 물러나네요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "It sounds like the real disagreement is how fast we need feedback, not how thorough the evals should be.",
+          "ko": "제가 듣기엔 진짜 쟁점은 평가를 얼마나 꼼꼼히 하느냐가 아니라, 피드백이 얼마나 빨리 필요하냐인 것 같아요.",
+          "is_target": true,
+          "en_easy": "I think the real issue is how fast we need feedback."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "평가 엔지니어",
+          "en": "Huh, maybe. I just don't want regressions sitting for a day before anyone notices. Per-commit would catch those, but it's expensive.",
+          "ko": "음, 그럴 수도요. 성능 저하가 하루 동안 아무도 모르게 방치되는 건 싫거든요. 커밋마다 돌리면 잡히긴 하는데 비용이 크죠.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Okay, so we both want fast regression signals. Let's write that down as settled and tackle the cost question separately.",
+          "ko": "좋아요, 둘 다 회귀를 빨리 잡고 싶다는 건 같네요. 그건 합의된 걸로 적어두고 비용 문제는 따로 다뤄요.",
+          "is_target": true,
+          "en_easy": "We both want fast regression signals, so let's discuss cost separately."
+        }
+      ]
+    },
+    {
+      "id": "d128-s2",
+      "title_ko": "화상회의: 양자화 논쟁 전에 지연 시간 목표부터 확정",
+      "context_ko": "배포 리뷰 화상회의에서 양자화 방식을 두고 두 사람이 맞서 회의가 멈췄습니다. {name}이 진행을 맡아 이견이 없는 부분부터 확정합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Can we agree on the latency target first, before arguing about which quantization scheme to use?",
+          "ko": "양자화 방식 얘기하기 전에, 지연 시간 목표부터 먼저 합의할 수 있을까요?",
+          "is_target": true,
+          "en_easy": "Can we agree on the latency target first?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "추론 엔지니어",
+          "en": "Fine, but I'm not budging on int8. Anything below that and our tail-quality numbers fall apart on the long-context set.",
+          "ko": "좋아요, 근데 int8은 양보 못 해요. 그 밑으로 가면 긴 컨텍스트 셋에서 꼬리 품질 수치가 무너져요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Noted. So we agree on a p95 latency under 200 milliseconds? That part nobody has objected to, right?",
+          "ko": "알겠어요. 그럼 p95 지연 시간 200밀리초 이하는 합의된 거죠? 그 부분은 아무도 반대 안 하셨고요.",
+          "is_target": true,
+          "en_easy": "Does everyone agree latency must stay under 200?"
+        },
+        {
+          "n": 4,
+          "speaker": "C",
+          "role_ko": "리서처",
+          "en": "Yes, 200 is fine with me. I only care that we hit it without dropping accuracy on the long-context set.",
+          "ko": "네, 200이면 저도 괜찮아요. 긴 컨텍스트 셋 정확도만 안 떨어지고 맞출 수 있으면 돼요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Great, latency target is locked. I'll note quantization as open, and you two can bring benchmark numbers tomorrow.",
+          "ko": "좋아요, 지연 시간 목표는 확정입니다. 양자화는 미결로 적어둘 테니, 두 분이 내일 벤치마크 수치를 가져와 주세요.",
+          "is_target": true,
+          "en_easy": "Good, the latency target is final."
+        }
+      ]
+    },
+    {
+      "id": "d128-s3",
+      "title_ko": "유리벽 회의실: 재학습 vs 파인튜닝, 오늘 못 정하면",
+      "context_ko": "오후 5시까지 제품팀에 알려야 하는데, 재학습과 파인튜닝 중 어느 쪽인지 의견이 갈립니다. {name}이 오늘 결정 못 할 경우의 다음 단계를 제안합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "We've got until five to tell the product team. Retrain from scratch or patch with a fine-tune? Honestly, I can't tell which one you two prefer.",
+          "ko": "5시까지 제품팀에 알려야 해요. 처음부터 재학습이냐, 파인튜닝으로 땜질이냐. 솔직히 두 분이 뭘 원하는지 잘 모르겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We agree the regression is real. If we can't decide today, let's name an owner and a deadline for the estimate.",
+          "ko": "성능 저하가 실제라는 건 같은 의견이에요. 오늘 결정 못 하면, 비용 추정 담당자와 기한부터 정해요.",
+          "is_target": true,
+          "en_easy": "Let's name an owner and a deadline today."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "That works. I'll tell product we have a confirmed regression and a decision by Friday. Can you draft the two options with GPU-hour costs?",
+          "ko": "좋아요. 제품팀엔 회귀는 확인됐고 금요일까지 결정하겠다고 전할게요. 두 안을 GPU 시간 비용과 함께 정리해 줄 수 있어요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Sure. I'll send a one-page comparison tonight, so we can pick between retraining and fine-tuning tomorrow morning.",
+          "ko": "네. 오늘 밤 한 페이지짜리 비교표 보낼게요. 내일 아침에 재학습과 파인튜닝 중 고르면 돼요.",
+          "is_target": true,
+          "en_easy": "I'll send a short comparison tonight, then we choose tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "d128-s4",
+      "title_ko": "점심 테이블: 오후 회의 전에 합의된 어블레이션부터 가자",
+      "context_ko": "논문 리비전에서 어블레이션을 몇 개 추가할지 PI와 이견이 있습니다. 점심 중 {name}이 동료와 오후 2시 회의 전략을 짭니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "동료 리서처",
+          "en": "The reviewers want three more ablations, but Leo says two are enough. I really don't want to fight about it at the two o'clock meeting.",
+          "ko": "리뷰어들은 어블레이션을 세 개 더 원하는데 리오는 두 개면 충분하대요. 2시 회의에서 이걸로 싸우긴 싫어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's walk in with the ablations everyone already agrees on, and only argue about the leftover one.",
+          "ko": "다들 이미 동의한 어블레이션부터 들고 들어가고, 남은 하나만 논의해요.",
+          "is_target": true,
+          "en_easy": "Let's start with what everyone already agrees on."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "동료 리서처",
+          "en": "Good idea. The first two are obvious. The third one needs a week of compute, and that's where Leo will push back.",
+          "ko": "좋은 생각이에요. 앞의 둘은 당연하고요. 세 번째는 컴퓨팅이 일주일 걸려서 리오가 거기서 반대할 거예요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then we start with the two and ask Leo to name what evidence would justify the extra compute.",
+          "ko": "그럼 두 개부터 확정하고, 리오한테 추가 컴퓨팅을 정당화할 근거가 뭔지 말해달라고 해요.",
+          "is_target": true,
+          "en_easy": "Then let's ask what evidence would justify more compute."
+        }
+      ]
+    },
+    {
+      "id": "d128-s5",
+      "title_ko": "오프사이트 워크숍: 스티커 메모로 합의와 쟁점 분리",
+      "context_ko": "분기 인프라 로드맵 오프사이트에서 서빙 비용 대 학습 처리량으로 의견이 갈립니다. 진행을 맡은 {name}이 스티커 메모로 합의 항목부터 잠급니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Looks like eight of these are green for everyone. Let's lock those in now and only discuss the red ones.",
+          "ko": "여덟 개는 다들 초록이네요. 이건 지금 확정하고, 빨간 것들만 얘기해요.",
+          "is_target": true,
+          "en_easy": "Everyone agrees on the green ones, so let's lock them."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "But the red ones are the ones that matter. Serving cost versus training throughput will decide our whole Q1 budget, and nobody agrees on it.",
+          "ko": "근데 중요한 건 빨간 것들이잖아요. 서빙 비용 대 학습 처리량이 1분기 예산을 다 좌우하는데 아무도 합의를 못 했어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I hear you. Locking the green ones shrinks the debate to two items, so we can give those proper time.",
+          "ko": "무슨 말씀인지 알아요. 초록을 확정하면 논의가 두 항목으로 줄어서 그것들에 제대로 시간을 쓸 수 있어요.",
+          "is_target": true,
+          "en_easy": "Locking the green ones gives us time for the red ones."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "Fair. Then my question for the room is simple: do we optimize for serving cost or training speed first this quarter?",
+          "ko": "맞네요. 그럼 제 질문은 간단해요. 이번 분기엔 서빙 비용과 학습 속도 중 뭘 먼저 최적화하죠?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good, that's the real question. Let's each write one sentence on a sticky note and see how split we are.",
+          "ko": "좋아요, 그게 진짜 질문이네요. 각자 스티커 메모에 한 문장씩 적고 의견이 얼마나 갈리는지 봐요.",
+          "is_target": true,
+          "en_easy": "Let's each write one sentence to see who disagrees."
+        }
+      ]
+    }
+  ]
+}
