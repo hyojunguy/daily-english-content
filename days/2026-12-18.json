@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "day": 129,
+  "date": "2026-12-18",
+  "week": 19,
+  "block": "meeting-lead",
+  "theme": "이견을 결정으로 만들기",
+  "topic": "결정 기준을 먼저 합의하자고 제안하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d129-s1",
+      "title_ko": "복도에서 서빙 스택 논쟁을 기준 논의로 돌리기",
+      "context_ko": "리뷰 직전 복도에서 {name}이 시니어 마르코를 붙잡는다. 서빙 스택 교체를 두고 마르코와 레나가 일주일째 맴돌고 있고, 오늘 리뷰에서 방향을 정해야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Quick thing before the review: the serving stack debate is going in circles, and I think we're arguing past each other.",
+          "ko": "리뷰 전에 잠깐만요. 서빙 스택 논쟁이 계속 제자리인데, 서로 다른 얘기를 하고 있는 것 같아요.",
+          "is_target": true,
+          "en_easy": "Our talk about the server is going nowhere."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "시니어 엔지니어 마르코",
+          "en": "Honestly, I think the in-house server is safer. We know every failure mode, and migrating would eat a whole quarter.",
+          "ko": "솔직히 사내 서버가 더 안전하다고 봐. 장애 패턴을 다 아는데, 옮기면 한 분기는 날아가.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "It sounds like the real disagreement is whether we optimize for throughput or for operational risk, not which server is better.",
+          "ko": "진짜 쟁점은 어느 서버가 낫냐가 아니라, 처리량을 우선할지 운영 리스크를 우선할지 같네요.",
+          "is_target": true,
+          "en_easy": "I think we disagree about speed versus risk."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "시니어 엔지니어 마르코",
+          "en": "Maybe. Lena keeps quoting benchmark numbers, and I keep quoting outages. They don't even measure the same thing.",
+          "ko": "그럴지도. 레나는 벤치마크 숫자만 말하고 나는 장애 사례만 말하니, 애초에 비교가 안 되긴 하지.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Can we agree on the ranking criteria first, before we look at any benchmark or outage numbers?",
+          "ko": "벤치마크나 장애 숫자를 보기 전에, 평가 기준부터 먼저 합의할 수 있을까요?",
+          "is_target": true,
+          "en_easy": "Can we choose the ranking rules before we see numbers?"
+        }
+      ]
+    },
+    {
+      "id": "d129-s2",
+      "title_ko": "여러 모니터 앞에서 후배의 지표 선택 도와주기",
+      "context_ko": "모니터 세 대가 놓인 자리에서 후배 프리야가 새 체크포인트의 결과를 가리키며 어떤 지표를 헤드라인으로 보고해야 할지 묻는다. 두 지표가 서로 다른 결론을 내고 있다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Those two charts disagree on the new checkpoint, right? Walk me through what you're stuck on.",
+          "ko": "새 체크포인트에서 두 차트 결과가 서로 다른 거죠? 어디서 막혔는지 얘기해 봐요.",
+          "is_target": true,
+          "en_easy": "Where are you stuck with the charts for the new checkpoint?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "후배 연구원 프리야",
+          "en": "Exact match dropped two points, but the judge score went up. I can't tell which one to put in the headline.",
+          "ko": "정확도는 2포인트 떨어졌는데 평가 모델 점수는 올랐어요. 헤드라인에 뭘 써야 할지 모르겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's pin down what decision this report drives first. The right headline depends on that, not on the numbers.",
+          "ko": "이 보고서가 어떤 결정에 쓰이는지부터 정하죠. 헤드라인은 숫자가 아니라 그걸로 정해져요.",
+          "is_target": true,
+          "en_easy": "First, let's decide what this report is for."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "후배 연구원 프리야",
+          "en": "It's for the launch review. They decide whether the new checkpoint replaces the current one in production.",
+          "ko": "런칭 리뷰용이에요. 새 체크포인트가 현재 운영 모델을 대체할지 거기서 결정해요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then the criterion is user-facing quality, so the judge score only counts if it tracks human ratings.",
+          "ko": "그럼 기준은 사용자가 체감하는 품질이니까, 평가 모델 점수는 사람 평가와 맞을 때만 의미가 있어요.",
+          "is_target": true,
+          "en_easy": "Then quality matters most, so the judge score must match people."
+        }
+      ]
+    },
+    {
+      "id": "d129-s3",
+      "title_ko": "카페 라운지 소파에서 PM과 필터링 기준 정하기",
+      "context_ko": "사내 카페 라운지 소파에서 {name}이 PM 데이나와 마주 앉았다. 데이터 필터링 임계값을 두고 샘과 데이나가 사흘째 평행선이고, 금요일 싱크 전에 정리가 필요하다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "You and Sam still disagree on the filtering threshold, right? I'd like to settle it before Friday's sync.",
+          "ko": "샘이랑 필터링 임계값 아직 의견이 갈리죠? 금요일 싱크 전에 정리하고 싶어요.",
+          "is_target": true,
+          "en_easy": "Do you still disagree about the filtering threshold?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "PM 데이나",
+          "en": "He wants a strict cutoff, I want more data. We've gone back and forth for three days with nothing to show.",
+          "ko": "샘은 엄격한 컷오프를, 저는 더 많은 데이터를 원해요. 사흘째 오가는데 남은 게 없네요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "If we can't decide today, let's at least write down the criteria and pick a deadline for the final call.",
+          "ko": "오늘 결정을 못 내리더라도, 기준을 적어 두고 최종 결정 기한이라도 정해요.",
+          "is_target": true,
+          "en_easy": "If we do not decide today, let's set a deadline."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "PM 데이나",
+          "en": "Fine, but what criteria? He says quality, I say coverage. Those are both just words right now.",
+          "ko": "좋아요. 근데 무슨 기준이요? 샘은 품질, 저는 커버리지라고 하는데, 지금은 둘 다 말뿐이에요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's turn them into one measurable test: which threshold gives the best score on the held-out set per training dollar?",
+          "ko": "측정 가능한 하나의 테스트로 바꿔요. 학습 비용 대비 홀드아웃 점수가 가장 좋은 임계값이 뭔지로요.",
+          "is_target": true,
+          "en_easy": "Which threshold gives a higher score for less training cost?"
+        }
+      ]
+    },
+    {
+      "id": "d129-s4",
+      "title_ko": "화상회의에서 '준비됐다'의 기준부터 정의하기",
+      "context_ko": "{name}의 노트북 화면에 팀원 세 명의 얼굴이 떠 있다. 체크포인트가 릴리스 준비가 됐는지 20분째 토론 중인데, 사람마다 '준비됐다'의 뜻이 다르다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "팀 리드 토마스",
+          "en": "We've spent twenty minutes on whether this checkpoint is ready, and honestly, everyone seems to mean something different by ready.",
+          "ko": "이 체크포인트가 준비됐는지로 20분째인데, 솔직히 다들 '준비됐다'를 다르게 이해하는 것 같아요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's define what \"ready\" means first: regression limits, latency, and safety evals. Then we score the checkpoint against that list.",
+          "ko": "'준비됐다'가 뭔지부터 정하죠. 성능 퇴보 허용치, 지연 시간, 안전성 평가요. 그다음 그 목록으로 점수를 매기고요.",
+          "is_target": true,
+          "en_easy": "First, let's define what ready means for the checkpoint."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "팀 리드 토마스",
+          "en": "Okay, but Kim will say regressions on rare languages shouldn't block us, and I'm not sure I disagree with Kim.",
+          "ko": "좋아요. 근데 킴은 소수 언어 성능 하락은 릴리스를 막으면 안 된다고 할 텐데, 저도 완전히 반대하진 않아요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's a criteria question, so let's put it in the list now and vote on it, not on the checkpoint.",
+          "ko": "그건 기준에 관한 문제니까 지금 목록에 올려서, 체크포인트가 아니라 그 항목을 두고 투표해요.",
+          "is_target": true,
+          "en_easy": "That's a rule question, so let's vote on it now."
+        }
+      ]
+    }
+  ]
+}
