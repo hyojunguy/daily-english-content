@@ -21,7 +21,8 @@
           "role_ko": "나",
           "en": "I know four of you wanted a full retrain, so I want to explain why I'm going with fine-tuning.",
           "ko": "네 분이 처음부터 재학습하길 원하셨던 건 아는데, 제가 왜 파인튜닝으로 가는지 설명드릴게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I will explain why I chose the faster plan."
         },
         {
           "n": 2,
@@ -37,7 +38,8 @@
           "role_ko": "나",
           "en": "Nothing changed. I just weighed the risks differently, since a retrain eats three weeks of GPU time we don't have.",
           "ko": "달라진 건 없어요. 리스크를 다르게 따져 봤을 뿐이에요. 재학습은 우리한테 없는 GPU 시간을 3주나 먹으니까요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I only judged the risk differently, because training again takes too long."
         },
         {
           "n": 4,
@@ -53,7 +55,8 @@
           "role_ko": "나",
           "en": "It's not a bet. If the first fine-tune misses the target by Friday, we switch to retraining with a clear signal.",
           "ko": "도박이 아니에요. 금요일까지 첫 파인튜닝이 목표에 못 미치면, 확실한 근거를 갖고 재학습으로 넘어가면 돼요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "If the first try misses the goal by Friday, we train again."
         }
       ]
     },
@@ -78,7 +81,8 @@
           "role_ko": "나",
           "en": "It sounds like the real disagreement is whether the vote was binding, not whether fine-tuning is the right call.",
           "ko": "진짜 쟁점은 파인튜닝이 맞느냐가 아니라, 그 투표에 구속력이 있었느냐인 것 같네요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I think the real issue is the vote, not the plan."
         },
         {
           "n": 3,
@@ -94,7 +98,8 @@
           "role_ko": "나",
           "en": "That's fair. I should have said at the start that I'd make the final call after hearing everyone's input.",
           "ko": "맞는 말이에요. 모두의 의견을 들은 뒤 제가 최종 결정을 내린다고 처음에 말했어야 했어요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "You are right, I forgot to say I decide last."
         }
       ]
     },
@@ -119,7 +124,8 @@
           "role_ko": "나",
           "en": "I understand the pressure, but I'm not comfortable shipping with a regression on the long-context benchmark.",
           "ko": "압박은 이해하지만, 장문맥 벤치마크에서 성능이 떨어진 채로 내보내는 건 마음이 편치 않아요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I understand, but I will not ship with worse results."
         },
         {
           "n": 3,
@@ -135,7 +141,8 @@
           "role_ko": "나",
           "en": "Can we agree on what counts as a blocker first? Then the launch date almost decides itself.",
           "ko": "먼저 뭘 출시 차단 사유로 볼지부터 합의할 수 있을까요? 그러면 출시일은 거의 저절로 정해져요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Can we first agree on what blocks the launch?"
         }
       ]
     },
@@ -152,7 +159,8 @@
           "role_ko": "나",
           "en": "I'm boarding in ten minutes, so I'll keep this short: I'm rolling back the new serving config tonight.",
           "ko": "10분 뒤에 탑승이라 짧게 말할게요. 오늘 밤 새 서빙 설정을 롤백합니다.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Tonight I will return to the old serving config."
         },
         {
           "n": 2,
@@ -168,7 +176,8 @@
           "role_ko": "나",
           "en": "I hear that, but the p99 latency has doubled twice this week. Waiting costs us more than a cold start.",
           "ko": "알아요, 그런데 이번 주에만 p99 지연이 두 번이나 두 배로 뛰었어요. 기다리는 게 콜드 스타트보다 손해예요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Latency doubled twice this week, so waiting costs more."
         },
         {
           "n": 4,
@@ -184,7 +193,8 @@
           "role_ko": "나",
           "en": "Please note this in the channel. If we can't decide today, we default to the safer option and revisit tomorrow.",
           "ko": "채널에 이렇게 남겨 주세요. 오늘 결정을 못 내리면 더 안전한 쪽으로 가고, 내일 다시 따져 보자고요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "If we do not decide today, we choose the safer option."
         }
       ]
     },
@@ -209,7 +219,8 @@
           "role_ko": "나",
           "en": "Sure. It doesn't change our main claim, and it adds a confound we can't fully control before the deadline.",
           "ko": "네. 핵심 주장은 바뀌지 않는데, 마감 전에 완전히 통제할 수 없는 교란 요인이 하나 늘어나거든요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "It keeps our main claim but adds a new problem."
         },
         {
           "n": 3,
@@ -225,7 +236,8 @@
           "role_ko": "나",
           "en": "I'll share my reasoning in the doc first, then move the ablation to the appendix as a compromise.",
           "ko": "먼저 문서에 제 판단 근거를 공유하고, 절충안으로 그 어블레이션은 부록으로 옮길게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I will share my reasons first, then move the test."
         }
       ]
     }
