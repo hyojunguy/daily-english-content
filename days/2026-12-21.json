@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 132,
+  "date": "2026-12-21",
+  "week": 19,
+  "block": "meeting-lead",
+  "theme": "이견을 결정으로 만들기",
+  "topic": "결정권자가 없을 때 잠정 결정 내리기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d132-s1",
+      "title_ko": "휴가 간 디렉터 대신, 데이터 믹스 일정 잠정 결정",
+      "context_ko": "엘리베이터를 기다리는 로비. 데이터 믹스 변경을 월요일에 돌릴지 일주일 미룰지로 팀이 갈렸는데, 결정권자인 디렉터는 목요일까지 연락이 안 된다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "리서치 리드",
+          "en": "Marco wants to ship the new data mix Monday, I want another week. Dana's the one who decides, and she's offline until Thursday.",
+          "ko": "마르코는 월요일에 새 데이터 믹스를 내보내자는데, 난 일주일 더 보고 싶어요. 결정할 사람은 데이나인데 목요일까지 연락이 안 돼요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "It sounds like the real disagreement is whether a one-week delay costs us more than a bad mix would.",
+          "ko": "결국 진짜 쟁점은 일주일 늦추는 비용이 나쁜 믹스의 비용보다 큰지 아닌지네요.",
+          "is_target": true,
+          "en_easy": "Does a week of delay cost more than a bad mix?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "리서치 리드",
+          "en": "Fair. But nobody can sign off, and Marco's team needs to know today whether to queue the run.",
+          "ko": "맞아요. 근데 승인해 줄 사람이 없고, 마르코 팀은 오늘 중으로 학습을 걸지 말지 알아야 해요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then let's make a provisional call: queue the run on a small slice, and Dana can overrule us Thursday.",
+          "ko": "그럼 잠정 결정을 내리죠. 작은 슬라이스로만 학습을 걸고, 목요일에 데이나가 뒤집을 수 있게 해두는 거예요.",
+          "is_target": true,
+          "en_easy": "Let's train a small slice, and the boss can change it Thursday."
+        }
+      ]
+    },
+    {
+      "id": "d132-s2",
+      "title_ko": "카풀 뒷좌석에서 GPU 예약 수량부터 합의",
+      "context_ko": "오프사이트로 가는 카풀 뒷좌석. VP는 비행 중인데 클라우드 업체가 오늘 5시까지 예약 용량을 확정하라고 한다. 슬랙에선 가격 얘기만 오가고 있다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "프로그램 매니저",
+          "en": "The VP is on a flight until tomorrow, and the cloud vendor wants an answer on reserved capacity by five. Everyone in the thread is arguing about pricing.",
+          "ko": "VP는 내일까지 비행 중인데, 클라우드 업체가 5시까지 예약 용량을 답하라네요. 스레드에선 다들 가격 얘기만 하고 있고요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Can we agree on how many GPUs we actually need next quarter first, before we argue about price?",
+          "ko": "가격 얘기하기 전에, 다음 분기에 GPU가 실제로 몇 장 필요한지부터 합의할 수 있을까요?",
+          "is_target": true,
+          "en_easy": "Can we agree on the number of GPUs we need first?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "프로그램 매니저",
+          "en": "Okay, the forecast says sixty-four, but Lena thinks it's closer to a hundred. Who breaks that tie without the VP?",
+          "ko": "좋아요. 예측치는 64장인데 레나는 100장에 가깝다고 봐요. VP 없이 누가 이 동점을 깨죠?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's take sixty-four as the committed number and ask for an option on the rest, so nothing is locked.",
+          "ko": "64장을 확정 수량으로 하고 나머지는 옵션으로 요청하죠. 그러면 아무것도 못 박히지 않으니까요.",
+          "is_target": true,
+          "en_easy": "Let's make 64 sure and ask for an option on the rest."
+        }
+      ]
+    },
+    {
+      "id": "d132-s3",
+      "title_ko": "재택 부엌에서 벤치마크 제출 체크포인트 고르기",
+      "context_ko": "집 부엌 카운터에 노트북을 올려놓고 하는 화상 허들. 제출 담당자가 육아휴직 중인데 마감은 내일이고, 후보 체크포인트 두 개가 다 기준을 통과했다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "The owner of the benchmark submission is on leave, and both candidate checkpoints pass. I can't tell which one to submit before tomorrow's deadline.",
+          "ko": "벤치마크 제출 담당자가 휴직 중인데 후보 체크포인트 둘 다 통과했어요. 내일 마감 전에 뭘 낼지 모르겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "If we can't decide today, we should submit the safer checkpoint and note that the other one is under review.",
+          "ko": "오늘 못 정하면, 더 안전한 체크포인트를 내고 다른 건 검토 중이라고 적어 두는 게 좋겠어요.",
+          "is_target": true,
+          "en_easy": "If we decide nothing today, we should send the safer one."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "Safer by what measure, though? Checkpoint A has better accuracy, but B had fewer regressions on the long-context set.",
+          "ko": "근데 뭘 기준으로 안전하다는 거죠? A는 정확도가 높고, B는 긴 컨텍스트 셋에서 퇴보가 적었어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's define safer as fewer regressions, since a rollback would hurt more than a small accuracy gap would.",
+          "ko": "안전을 퇴보가 적은 쪽으로 정의하죠. 롤백이 작은 정확도 차이보다 훨씬 아프니까요.",
+          "is_target": true,
+          "en_easy": "Let's define safer as fewer regressions, because a rollback hurts more."
+        }
+      ]
+    },
+    {
+      "id": "d132-s4",
+      "title_ko": "퇴근 열차에서 전화로 롤백 기준 잠정 확정",
+      "context_ko": "지연 시간이 튀는 장애 중에 {name}이 퇴근 열차에서 전화로 합류했다. 디렉터는 연락이 안 되고, 배칭 변경을 되돌릴지 큐 길이만 제한할지 팀이 반으로 갈렸다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'm on the train, so I'll be quick: the director isn't answering, and we still need to pick a rollback plan.",
+          "ko": "지금 열차 안이라 짧게 말할게요. 디렉터가 전화를 안 받는데, 그래도 롤백 계획은 정해야 해요.",
+          "is_target": true,
+          "en_easy": "The director isn't answering, so we must choose a rollback plan."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "온콜 엔지니어",
+          "en": "Right. Half of us want to revert the batching change, and half want to just cap the queue length. It's getting noisy.",
+          "ko": "맞아요. 절반은 배칭 변경을 되돌리자, 절반은 큐 길이만 제한하자고 해서 좀 시끄러워지고 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's make it a temporary call: cap the queue now, and we revisit the revert once the director's back.",
+          "ko": "임시 결정으로 하죠. 지금은 큐를 제한하고, 되돌릴지는 디렉터가 돌아오면 다시 보자고요.",
+          "is_target": true,
+          "en_easy": "Let's make a temporary decision and limit the queue now."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "온콜 엔지니어",
+          "en": "And if the queue cap doesn't bring p95 down? Then we've wasted an hour while customers still see timeouts.",
+          "ko": "큐 제한으로 p95가 안 내려가면요? 한 시간 날리는 동안 고객은 계속 타임아웃을 겪잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then we revert at the thirty-minute mark, no further discussion. I'll write that trigger in the incident channel now.",
+          "ko": "그럼 30분 시점에 더 논의 없이 되돌리는 걸로 해요. 그 트리거를 지금 장애 채널에 적어 둘게요.",
+          "is_target": true,
+          "en_easy": "We return to the old plan at 30 minutes, no more talk."
+        }
+      ]
+    },
+    {
+      "id": "d132-s5",
+      "title_ko": "주차장에서 PI 없이 논문 프레이밍 정하기",
+      "context_ko": "오프사이트가 끝난 주차장, 차 트렁크 옆에서 이야기 중이다. 카메라레디 마감은 일요일인데 PI는 학회 중이라 하루에 한 번만 메일을 확인한다. 논문 프레이밍을 두고 의견이 갈린다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Kim only checks email once a day, but camera-ready is due Sunday, so somebody has to choose the framing.",
+          "ko": "킴은 메일을 하루에 한 번만 보는데 카메라레디는 일요일이에요. 누군가는 프레이밍을 정해야 해요.",
+          "is_target": true,
+          "en_easy": "She reads email once a day, but the paper is due Sunday."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "공저 연구원",
+          "en": "I'd frame it as an efficiency paper. Jo insists it's a robustness paper, and honestly the data supports both stories.",
+          "ko": "난 효율성 논문으로 가고 싶은데, 조는 강건성 논문이라고 우겨요. 솔직히 데이터는 둘 다 뒷받침해요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's pick the framing that the strongest table supports, and write the other angle as a short discussion section.",
+          "ko": "가장 강한 표가 뒷받침하는 쪽으로 프레이밍을 잡고, 다른 관점은 짧은 논의 섹션으로 쓰죠.",
+          "is_target": true,
+          "en_easy": "Let's choose the framing the strongest table supports."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "공저 연구원",
+          "en": "But if Kim hates the framing, we can't resubmit. It's a big risk without her sign-off.",
+          "ko": "근데 킴이 그 프레이밍을 싫어하면 다시 제출 못 해요. 승인 없이 가기엔 리스크가 커요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "That's fair, so let's tell her what we chose and why, and ask for a veto by Saturday noon.",
+          "ko": "맞는 말이에요. 그러니 뭘 왜 골랐는지 킴에게 알리고, 토요일 정오까지 거부권을 행사할 수 있게 하죠.",
+          "is_target": true,
+          "en_easy": "Let's tell her our choice, and she can say no by Saturday."
+        }
+      ]
+    }
+  ]
+}
