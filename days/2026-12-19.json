@@ -21,7 +21,8 @@
           "role_ko": "나",
           "en": "I've read both threads. It sounds like the real disagreement is whether we migrate before or after the benchmark refresh.",
           "ko": "두 스레드 다 읽어봤어요. 진짜 쟁점은 벤치마크 갱신 전에 옮기느냐 후에 옮기느냐네요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Should we move first, or wait for the benchmark update?"
         },
         {
           "n": 2,
@@ -37,7 +38,8 @@
           "role_ko": "나",
           "en": "If we can't decide today, we run a one-dataset pilot and pick the tool by Friday.",
           "ko": "오늘 못 정하면, 데이터셋 하나로 파일럿 돌려 보고 금요일까지 도구를 정해요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "If we don't decide today, we run one pilot."
         },
         {
           "n": 4,
@@ -53,7 +55,8 @@
           "role_ko": "나",
           "en": "I'll own the pilot. If it's inconclusive, we stay on the current setup until the refresh ships, no more debate.",
           "ko": "파일럿은 제가 맡을게요. 결론이 안 나면 갱신 끝날 때까지 지금 구성 그대로 가고, 더 이상 논쟁은 없는 걸로 해요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "If the pilot is unclear, we keep the current setup."
         }
       ]
     },
@@ -70,7 +73,8 @@
           "role_ko": "나",
           "en": "Can we agree on the goal first, restore speed or storage cost, before we argue formats?",
           "ko": "포맷 얘기 전에 목표부터 합의할까요? 복구 속도인가요, 저장 비용인가요?",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Should we choose the goal first, speed or storage cost?"
         },
         {
           "n": 2,
@@ -86,7 +90,8 @@
           "role_ko": "나",
           "en": "Okay, then the open question is the sharded format. I'd defer that until we've measured reload time on the 70B run.",
           "ko": "좋아요, 그럼 남은 건 샤딩 포맷이네요. 70B 런에서 재로딩 시간을 재 볼 때까지 그건 미루죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's decide the format after we measure the load time."
         },
         {
           "n": 4,
@@ -102,7 +107,8 @@
           "role_ko": "나",
           "en": "Yes, freeze the interface today and leave the format open. We revisit Thursday with the reload numbers.",
           "ko": "네, 인터페이스는 오늘 고정하고 포맷은 열어 두죠. 목요일에 재로딩 수치 보고 다시 얘기해요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Yes, we fix the interface today and discuss the format Thursday."
         }
       ]
     },
@@ -119,7 +125,8 @@
           "role_ko": "나",
           "en": "Looking at this rack, I think we're debating the purchase before we know our real utilization.",
           "ko": "이 랙 보니까, 실제 사용률도 모르는 채로 구매를 두고 논쟁하는 것 같아요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "We're debating the purchase before we know our real utilization."
         },
         {
           "n": 2,
@@ -135,7 +142,8 @@
           "role_ko": "나",
           "en": "If we can't decide today, we buy only if average utilization stayed above seventy percent last month.",
           "ko": "오늘 못 정하면, 지난달 평균 사용률이 70%를 넘었을 때만 사는 걸로 해요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "We buy only if last month's average use was above 70%."
         },
         {
           "n": 4,
@@ -151,7 +159,8 @@
           "role_ko": "나",
           "en": "I'll pull the data tonight and ask for a one-week extension. If they refuse, we take four nodes, not eight.",
           "ko": "오늘 밤에 데이터 뽑고 1주일 연장을 요청할게요. 거절하면 8대 말고 4대만 가져가요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I'll get the data tonight and ask for more time."
         }
       ]
     },
@@ -176,7 +185,8 @@
           "role_ko": "나",
           "en": "I hear you. Let's report both metrics for now and defer picking the primary one until the ablation finishes.",
           "ko": "무슨 말인지 알아요. 일단 두 지표 다 보고하고, 주 지표는 어블레이션 끝날 때까지 미뤄요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's report both metrics now and pick the main one later."
         },
         {
           "n": 3,
@@ -192,7 +202,8 @@
           "role_ko": "나",
           "en": "Fair. If the ablation isn't done by the twentieth, we default to exact match and flag it as provisional in the doc.",
           "ko": "맞는 말이에요. 20일까지 어블레이션이 안 끝나면 exact match를 기본값으로 쓰고, 문서에 잠정이라고 표시해 둘게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "If we don't finish the tests in time, we use exact match."
         }
       ]
     }
