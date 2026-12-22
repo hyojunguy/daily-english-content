@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 134,
+  "date": "2026-12-23",
+  "week": 20,
+  "block": "meeting-lead",
+  "theme": "회의를 닫는 법",
+  "topic": "결정 사항을 다시 읽어 확인받기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d134-s1",
+      "title_ko": "대형 회의실 프로젝터 앞, 퇴장 직전에 결정과 담당자 확인",
+      "context_ko": "평가 일정 회의가 끝나갈 무렵, 프로젝터 앞에 선 {name}이 결정 사항을 다시 읽어 확인받으려 한다. PM은 다른 결정이 있었다고 기억해서 어긋남을 바로잡아야 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "To recap, we decided to freeze the eval set and move the launch review to Thursday. Did I miss anything?",
+          "ko": "정리하면 평가셋은 동결하고 런치 리뷰는 목요일로 옮기기로 했습니다. 빠진 거 있나요?",
+          "is_target": true,
+          "en_easy": "We froze the eval set and moved the review to Thursday, right?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "That's right, but I thought we'd also agreed to drop the multilingual slice from this round. Is that still the plan, or did we leave it open?",
+          "ko": "맞아요. 근데 이번 라운드에서 다국어 슬라이스는 빼기로 한 걸로 기억하는데, 그대로인가요? 아니면 열어 둔 거였나요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good catch, we dropped it. Now let's put a name and a date next to each item before we leave.",
+          "ko": "좋은 지적이에요, 그건 뺐어요. 나가기 전에 항목마다 담당자 이름이랑 날짜를 붙여 봅시다.",
+          "is_target": true,
+          "en_easy": "Let's add a name and date to each item before leaving."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "PM",
+          "en": "I'll take the eval freeze by Wednesday. Marco has the review invite. Can you own the written summary?",
+          "ko": "평가셋 동결은 제가 수요일까지 할게요. 리뷰 초대는 마르코가 맡고요. 서면 요약은 맡아 주실 수 있나요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Yes, I'll take the summary, with each owner and date listed, so you can correct anything I got wrong.",
+          "ko": "네, 제가 요약 맡을게요. 담당자랑 날짜 다 적어 둘 테니 틀린 데 있으면 바로 고쳐 주세요.",
+          "is_target": true,
+          "en_easy": "I'll write the summary, and you can fix anything wrong."
+        }
+      ]
+    },
+    {
+      "id": "d134-s2",
+      "title_ko": "엘리베이터 안에서 디렉터에게 결정 조건 확인받기",
+      "context_ko": "회의에 못 들어온 디렉터가 엘리베이터에서 {name}에게 비용 리뷰 결정이 어떻게 됐는지 묻는다. 디렉터는 동의 조건이 있었다고 하는데, 기록에는 없다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "디렉터",
+          "en": "I missed the sync. Did we actually decide to push the inference cost review to January, or is that still open?",
+          "ko": "싱크 못 들어갔는데요, 추론 비용 리뷰를 1월로 미루기로 확정된 건가요, 아직 열려 있나요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Yes. To recap, we decided to push the cost review to January and keep the current serving config until then.",
+          "ko": "네. 정리하면 비용 리뷰는 1월로 미루고, 그때까지는 지금 서빙 설정을 유지하기로 했습니다.",
+          "is_target": true,
+          "en_easy": "We moved the cost review to January and kept the current config."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "디렉터",
+          "en": "Hmm, I only agreed to that if latency stays under the target. Did anyone write that condition down anywhere?",
+          "ko": "음, 저는 지연 시간이 목표 아래로 유지된다는 조건으로 동의했던 건데요. 그 조건을 어디에 적어 둔 사람 있나요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Fair point, that wasn't written down. I'll add the latency condition to the decision log and ask everyone to confirm it today.",
+          "ko": "맞는 말씀입니다, 적어 두지 않았네요. 결정 기록에 지연 시간 조건을 추가하고 오늘 안에 다들 확인받겠습니다.",
+          "is_target": true,
+          "en_easy": "I'll add the latency condition to the decision log today."
+        }
+      ]
+    },
+    {
+      "id": "d134-s3",
+      "title_ko": "시차가 다른 동료와 화상회의 마무리, 읽어 주며 확인",
+      "context_ko": "도쿄에 있는 동료가 밤늦게 접속한 화상회의가 끝나간다. {name}이 적은 결정 사항을 읽어 주자 동료가 두 번째 항목이 다르다고 바로잡는다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let me read back the three decisions I wrote down, and please stop me if any of them sounds wrong.",
+          "ko": "제가 적은 결정 세 가지를 다시 읽어 드릴게요. 틀린 게 있으면 바로 말씀해 주세요.",
+          "is_target": true,
+          "en_easy": "Let me read the decisions, and tell me if one is wrong."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "도쿄 동료",
+          "en": "Sure. I'm on my phone so I might lag, but I'm worried the second one isn't what we agreed.",
+          "ko": "네. 폰으로 접속해서 좀 끊길 수 있는데, 두 번째는 우리가 합의한 내용이 아닌 것 같아서 걱정돼요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "No problem. The second one: we decided to run the ablation on the smaller model first. Is that what you remember?",
+          "ko": "괜찮아요. 두 번째는 어블레이션을 작은 모델에서 먼저 돌리기로 한 건데, 기억하시는 게 그게 맞나요?",
+          "is_target": true,
+          "en_easy": "We decided to test the smaller model first, right?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "도쿄 동료",
+          "en": "Not quite. I said the smaller model first only if the full run is blocked by the GPU queue. Otherwise we go straight to the full run.",
+          "ko": "아니요, 정확히는 아니에요. 작은 모델 먼저는 GPU 대기열 때문에 풀 런이 막힐 때만이고, 아니면 바로 풀 런으로 가는 거예요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Got it, so it's conditional. I'll send notes within the hour with that fixed, so you can verify it.",
+          "ko": "아, 조건부였군요. 그 부분 고쳐서 한 시간 안에 노트 보내 드릴게요. 확인해 주세요.",
+          "is_target": true,
+          "en_easy": "I'll send fixed notes in one hour, so please check them."
+        }
+      ]
+    },
+    {
+      "id": "d134-s4",
+      "title_ko": "구내식당 줄에서 후배가 기억하는 결정과 다를 때",
+      "context_ko": "점심 줄에서 후배 연구원이 기준선 실험을 새 클러스터에서 돌리는 걸로 알고 있다. {name}이 실제 결정을 다시 읽어 주고, 서면으로 남기자는 요청을 받는다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "후배 연구원",
+          "en": "Wait, in the standup I thought we agreed that I'd run the baselines on the new cluster. Did that get finalized?",
+          "ko": "잠깐만요, 스탠드업에서 제가 새 클러스터에서 기준선 돌리기로 한 걸로 알았는데, 그게 확정된 건가요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Not exactly. To recap, we decided you'd run baselines on the old cluster until the new one passes the burn-in test.",
+          "ko": "정확히는 아니에요. 정리하면 새 클러스터가 번인 테스트를 통과할 때까지는 기존 클러스터에서 돌리기로 했어요.",
+          "is_target": true,
+          "en_easy": "You run baselines on the old cluster until the new one passes."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "후배 연구원",
+          "en": "Oh, that changes my week. Can we confirm it in writing? I don't want to rerun everything if someone changes their mind again.",
+          "ko": "아, 그럼 이번 주 계획이 달라지네요. 글로 확인받을 수 있을까요? 또 누가 마음 바꿔서 전부 다시 돌리기는 싫어서요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Absolutely. I'll write down your name and Friday for the baselines, and ask the infra lead to confirm the burn-in date.",
+          "ko": "물론이죠. 기준선 항목에 이름이랑 금요일 적어 두고, 번인 날짜는 인프라 리드한테 확인해 달라고 할게요.",
+          "is_target": true,
+          "en_easy": "I'll write your name and Friday, and ask for the date."
+        }
+      ]
+    },
+    {
+      "id": "d134-s5",
+      "title_ko": "회사 앞 커피 트럭 줄에서 담당자 없는 결정 짚기",
+      "context_ko": "너무 빨리 끝난 회의 뒤, 동료와 커피 줄에 서 있다. 재실행하기로 한 평가에 담당자도 기한도 없다는 걸 {name}이 짚고 합의를 끌어낸다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "동료",
+          "en": "That meeting ended so fast. I think we agreed on a plan, but I honestly can't tell who is doing what next.",
+          "ko": "회의가 너무 빨리 끝났어요. 계획은 정한 것 같은데, 솔직히 다음에 누가 뭘 하는지 모르겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Same here. We decided to rerun the long-context eval, but nobody picked an owner. Who owns this by when?",
+          "ko": "저도요. 롱컨텍스트 평가를 다시 돌리기로 했는데 담당자를 아무도 안 정했어요. 누가 언제까지 맡죠?",
+          "is_target": true,
+          "en_easy": "Who will do the eval again, and by when?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "동료",
+          "en": "I can take it, but the GPU queue is full until Tuesday. Would Thursday work, or does someone need results sooner?",
+          "ko": "제가 할 수 있는데 GPU 대기열이 화요일까지 꽉 차 있어요. 목요일이면 될까요, 더 빨리 필요한 사람 있나요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Thursday works. So we're agreed: you rerun the eval by Thursday, and I'll post that in the channel so it's official.",
+          "ko": "목요일 괜찮아요. 그럼 정리됐네요. 목요일까지 평가 재실행은 맡아 주시고, 공식화되게 제가 채널에 올릴게요.",
+          "is_target": true,
+          "en_easy": "You do the eval again by Thursday, and I'll post that."
+        }
+      ]
+    }
+  ]
+}
