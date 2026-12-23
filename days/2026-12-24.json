@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 135,
+  "date": "2026-12-24",
+  "week": 20,
+  "block": "meeting-lead",
+  "theme": "회의를 닫는 법",
+  "topic": "액션 아이템에 담당자와 기한 붙이기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d135-s1",
+      "title_ko": "화이트보드 스탠드업: '다 같이 지켜보자'를 담당자 한 명으로",
+      "context_ko": "야간 평가 작업이 일주일에 두어 번씩 타임아웃되는데 아무도 맡지 않고 있습니다. 스탠드업이 끝나기 직전, {name}이 화이트보드 앞에서 담당자와 기한을 묻습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before we break, the nightly eval keeps timing out. Who owns this by when?",
+          "ko": "흩어지기 전에요, 야간 평가가 자꾸 타임아웃 나는데 이거 누가 언제까지 맡죠?",
+          "is_target": true,
+          "en_easy": "Who fixes the night eval timeout, and by when?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "I figured we'd all keep an eye on it. It only fails a couple of times a week.",
+          "ko": "다 같이 지켜보면 되는 줄 알았어요. 일주일에 두어 번밖에 안 터지잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "If everyone's watching it, nobody's fixing it. Can one of us take it through Friday?",
+          "ko": "다 같이 보면 결국 아무도 안 고쳐요. 금요일까지 한 사람이 맡아 줄 수 있을까요?",
+          "is_target": true,
+          "en_easy": "Can one person own this problem until Friday?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Fine, I'll take it. But I can't promise a fix by Friday, just a diagnosis.",
+          "ko": "알겠어요, 제가 할게요. 근데 금요일까지 수정은 장담 못 하고 원인 파악까지만요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "A diagnosis by Friday works. I'll put your name and that date on the board.",
+          "ko": "금요일까지 원인 파악이면 충분해요. 보드에 이름이랑 날짜 적어 둘게요.",
+          "is_target": true,
+          "en_easy": "Friday is fine, and I'll write your name on the board."
+        }
+      ]
+    },
+    {
+      "id": "d135-s2",
+      "title_ko": "서버실 문 앞: '최대한 빨리'를 시각으로 바꾸기",
+      "context_ko": "학습에 써야 할 GPU 노드에서 메모리 오류가 계속 납니다. 인프라 담당 Marco는 업체에 '최대한 빨리' 연락하겠다고만 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "인프라 담당자",
+          "en": "That node's still throwing memory errors. I'll chase the hardware vendor as soon as possible.",
+          "ko": "그 노드 아직도 메모리 오류 나요. 하드웨어 업체에는 최대한 빨리 연락해 볼게요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Can we put a time on that? Say, a ticket filed by three today?",
+          "ko": "시간을 정해 둘까요? 오늘 3시까지 티켓 접수하는 걸로 어때요?",
+          "is_target": true,
+          "en_easy": "Can we file a ticket by 3 today?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "인프라 담당자",
+          "en": "Three works for the ticket. The replacement could take a week, though, and the training run needs that node.",
+          "ko": "티켓은 3시까지 가능해요. 근데 교체는 일주일 걸릴 수도 있는데, 학습에 그 노드가 필요하잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then I'll move the run to the spare nodes and confirm it's stable by tomorrow noon.",
+          "ko": "그럼 제가 학습을 여유 노드로 옮기고, 내일 정오까지 안정적인지 확인해 드릴게요.",
+          "is_target": true,
+          "en_easy": "I'll move the run and confirm it's stable by 12 tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "d135-s3",
+      "title_ko": "동료 책상에 걸터앉아: 월요일에 몰린 액션 아이템 다시 나누기",
+      "context_ko": "Priya가 회의에서 세 가지 일을 모두 월요일까지 하겠다고 했습니다. 하나라도 밀리면 연구팀의 체크포인트 선정이 늦어질 수 있습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "You've got three action items due Monday. Is that actually doable, or just optimistic?",
+          "ko": "월요일 마감인 일이 세 개던데, 진짜 가능해요? 아니면 희망 사항이에요?",
+          "is_target": true,
+          "en_easy": "You have 3 tasks due Monday, so is that really possible?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 연구원",
+          "en": "Honestly? The tokenizer fix and the eval rerun, yes. The profiling report is probably wishful thinking.",
+          "ko": "솔직히요? 토크나이저 수정이랑 평가 재실행은 돼요. 프로파일링 보고서는 아마 희망 사항이고요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Which one blocks other people? Let's keep that on Monday and move the rest.",
+          "ko": "다른 사람이 못 넘어가는 건 어느 거예요? 그건 월요일로 두고 나머지는 옮기죠.",
+          "is_target": true,
+          "en_easy": "Which task blocks other people and must stay on Monday?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 연구원",
+          "en": "The eval rerun. The research team can't pick a checkpoint without it.",
+          "ko": "평가 재실행이요. 그게 없으면 연구팀이 체크포인트를 못 골라요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Okay, rerun stays Monday, profiling moves to Thursday, and I'll take the tokenizer fix.",
+          "ko": "좋아요, 재실행은 월요일 그대로, 프로파일링은 목요일로 미루고, 토크나이저는 제가 가져갈게요.",
+          "is_target": true,
+          "en_easy": "We run again Monday and profile Thursday, and I'll fix tokens."
+        }
+      ]
+    },
+    {
+      "id": "d135-s4",
+      "title_ko": "재택 화상회의: 자리에 없는 팀에게 떠넘긴 일 붙잡기",
+      "context_ko": "데이터 중복 제거를 '데이터 팀이 하겠지' 하고 회의가 끝나려 합니다. 정작 데이터 팀에서는 아무도 참석하지 않았습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "프로젝트 리드",
+          "en": "So the data team will handle the deduplication. Are we good to hang up?",
+          "ko": "그럼 중복 제거는 데이터 팀에서 하는 걸로 하고, 이제 끊을까요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Not quite. Nobody from that team is here. Who's going to ask them, and when?",
+          "ko": "잠깐만요. 그 팀에선 아무도 안 들어왔잖아요. 누가 언제 요청하죠?",
+          "is_target": true,
+          "en_easy": "That team isn't here, so who will ask them when?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "프로젝트 리드",
+          "en": "I can ping their lead, but I'm out tomorrow, so it'd have to be today.",
+          "ko": "제가 그쪽 리드한테 연락할 수는 있는데, 내일 휴가라 오늘 해야 해요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "To recap, we decided you'll ask today, and I'll follow up with them Monday morning.",
+          "ko": "정리하면, 요청은 오늘 해 주시고 후속 확인은 제가 월요일 오전에 할게요.",
+          "is_target": true,
+          "en_easy": "You'll ask today, and I'll contact them again Monday morning."
+        }
+      ]
+    },
+    {
+      "id": "d135-s5",
+      "title_ko": "점심 테이블: 밥 먹다 나온 합의를 할 일로 만들기",
+      "context_ko": "점심을 먹다가 지연 시간 문제의 해법에 합의했습니다. 하지만 설정 변경과 부하 테스트를 누가 할지는 아직 아무도 말하지 않았습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "서빙 담당 엔지니어",
+          "en": "So we're agreed over noodles: we cap the batch size and retest latency. Great, problem solved.",
+          "ko": "그럼 국수 먹으면서 합의 본 거네요. 배치 크기 제한 걸고 지연 시간 다시 재는 걸로. 해결됐네!",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "To recap, we decided to cap it at sixteen. Who's changing the config, though?",
+          "ko": "정리하면 상한은 16으로 정한 거고요. 근데 설정은 누가 바꿔요?",
+          "is_target": true,
+          "en_easy": "We chose a limit of 16, but who changes the config?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "서빙 담당 엔지니어",
+          "en": "I can do the config. I assumed you'd run the load test, since it's your dashboard.",
+          "ko": "설정은 제가 할게요. 대시보드가 그쪽 거니까 부하 테스트는 해 주시는 줄 알았어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Sure, load test by Wednesday. I'll send notes within the hour so we don't forget.",
+          "ko": "네, 부하 테스트는 수요일까지 할게요. 까먹지 않게 한 시간 안에 정리해서 보낼게요.",
+          "is_target": true,
+          "en_easy": "I'll load test by Wednesday and send notes within one hour."
+        }
+      ]
+    }
+  ]
+}
