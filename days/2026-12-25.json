@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 136,
+  "date": "2026-12-25",
+  "week": 20,
+  "block": "meeting-lead",
+  "theme": "회의를 닫는 법",
+  "topic": "결론 없이 끝날 때 다음 단계 정하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d136-s1",
+      "title_ko": "화상회의: 벤치마크 오염 여부를 못 가린 채 시간이 끝날 때",
+      "context_ko": "평가 담당 Nadia와 화상회의 중인데, 벤치마크 점수가 학습 데이터에 오염됐는지 끝내 의견이 갈렸다. 이 점수는 다음 주 경영진 보고서에 들어간다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We're out of time and still split on whether those benchmark scores are contaminated.",
+          "ko": "시간 다 됐는데, 그 벤치마크 점수가 오염된 건지 아직 의견이 갈리네요.",
+          "is_target": true,
+          "en_easy": "Time is up, and we still disagree about those benchmark scores."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "평가 담당 동료",
+          "en": "I don't think we can settle it today. But the report goes to leadership next week, so we can't just leave it hanging.",
+          "ko": "오늘 결론 내긴 어려울 것 같아요. 근데 다음 주에 경영진 보고가 있어서 그냥 둘 수는 없어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Agreed. To recap, we decided nothing on the scores, only to run an overlap check first.",
+          "ko": "맞아요. 정리하면, 점수에 대해선 정한 게 없고 중복 검사부터 돌리기로만 했어요.",
+          "is_target": true,
+          "en_easy": "Yes, we only decided to check overlap before judging the scores."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "평가 담당 동료",
+          "en": "Fine by me. I can run the overlap check, but I'd need the exact test split you used.",
+          "ko": "좋아요. 중복 검사는 제가 돌릴게요. 대신 쓰신 테스트 스플릿이 정확히 필요해요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll send the split path today. Can you have overlap numbers by Tuesday noon?",
+          "ko": "스플릿 경로는 오늘 보낼게요. 중복 수치는 화요일 정오까지 가능할까요?",
+          "is_target": true,
+          "en_easy": "I'll send the split path today, can you send overlap numbers Tuesday?"
+        }
+      ]
+    },
+    {
+      "id": "d136-s2",
+      "title_ko": "모니터 앞: 손실 급등 원인을 못 찾고 디버깅을 접을 때",
+      "context_ko": "Theo의 자리에서 한 시간째 학습 손실 그래프를 들여다봤지만 원인을 좁히지 못했다. 가설은 둘인데, 이대로 흩어지면 내일도 같은 자리에서 시작하게 된다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "We've been staring at these curves for an hour. Could be the data loader, could be mixed precision. I honestly can't tell.",
+          "ko": "이 그래프만 한 시간째예요. 데이터 로더일 수도 있고 혼합 정밀도일 수도 있는데, 솔직히 모르겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then let's stop guessing and test one each. Who owns this by when?",
+          "ko": "그럼 추측은 그만하고 하나씩 맡아서 확인하죠. 누가 언제까지 할까요?",
+          "is_target": true,
+          "en_easy": "Let's test one each, so who does it by when?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "I'll take the loader. I can replay the bad batches tonight if the cluster isn't full.",
+          "ko": "로더는 제가 볼게요. 클러스터에 자리만 있으면 오늘 밤에 문제 배치를 다시 돌려볼 수 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Great, I'll rerun that window in full precision and report back by ten tomorrow.",
+          "ko": "좋아요, 저는 그 구간을 풀 정밀도로 다시 돌리고 내일 10시까지 공유할게요.",
+          "is_target": true,
+          "en_easy": "Great, I'll run that window again in full precision by 10 tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "d136-s3",
+      "title_ko": "하드웨어 랩: 가속기 도입 판단을 못 내린 채 끝날 때",
+      "context_ko": "새 가속기 시험 장비 앞에서 Elena와 결과를 확인했는데, 두 번의 처리량 수치가 크게 다르다. 구매팀은 금요일까지 도입 여부를 알려 달라고 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "인프라 담당 동료",
+          "en": "Two runs, two very different throughput numbers. Procurement wants a yes or no on these cards by Friday.",
+          "ko": "두 번 돌렸는데 처리량이 완전 다르게 나와요. 구매팀은 금요일까지 이 카드 살지 말지 답 달래요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We can't give a yes yet, but we can say exactly what's blocking it.",
+          "ko": "아직 사자고는 못 해도, 뭐 때문에 못 정하는지는 정확히 말해줄 수 있어요.",
+          "is_target": true,
+          "en_easy": "We cannot say yes yet, but we know the exact problem."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "인프라 담당 동료",
+          "en": "Okay, but 'we need more testing' is what we told them last time. They'll want something concrete.",
+          "ko": "그렇긴 한데, 지난번에도 '테스트가 더 필요하다'고 했잖아요. 이번엔 구체적인 걸 원할 거예요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then I'll own three reruns on a pinned driver, and you'll have numbers Thursday.",
+          "ko": "그럼 드라이버 버전 고정해서 세 번 재실행하는 건 제가 맡고, 목요일에 수치 드릴게요.",
+          "is_target": true,
+          "en_easy": "Then I'll run it 3 times on 1 driver version by Thursday."
+        }
+      ]
+    },
+    {
+      "id": "d136-s4",
+      "title_ko": "화이트보드 앞: 캐싱 설계가 평행선일 때 판단 기준 남기기",
+      "context_ko": "추론 서버 캐싱 설계를 두고 Jonas와 Ravi가 화이트보드 앞에서 맞섰지만 결론이 안 났다. 둘 다 데이터 없이 주장 중이라, {name}은 지우기 전에 다음 단계를 정하려 한다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before we erase the board, we haven't picked a caching design, right?",
+          "ko": "보드 지우기 전에 확인할게요. 캐싱 설계는 아직 안 정한 거 맞죠?",
+          "is_target": true,
+          "en_easy": "We didn't choose a cache design yet, right?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "서빙 담당 엔지니어",
+          "en": "Right. I still think prefix caching is enough. Ravi wants the full two-tier setup, and neither of us has data.",
+          "ko": "맞아요. 저는 여전히 프리픽스 캐싱이면 충분하다고 보고, Ravi는 2단 구조를 원하는데, 둘 다 데이터는 없어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "So what single measurement would change your mind? Let's name it now.",
+          "ko": "그럼 어떤 수치 하나가 나오면 생각이 바뀔까요? 지금 정해두죠.",
+          "is_target": true,
+          "en_easy": "What one number can change your mind?"
+        },
+        {
+          "n": 4,
+          "speaker": "C",
+          "role_ko": "다른 서빙 엔지니어",
+          "en": "Cache hit rate on real traffic. If it's above sixty percent with prefixes alone, I'll drop the second tier.",
+          "ko": "실제 트래픽의 캐시 적중률이요. 프리픽스만으로 60% 넘으면 2단 구조는 접을게요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Perfect. I'll pull a week of traces, and I'll send notes within the hour.",
+          "ko": "좋아요. 일주일 치 트레이스는 제가 뽑고, 한 시간 안에 정리해서 보낼게요.",
+          "is_target": true,
+          "en_easy": "I'll get one week of traces and send notes within an hour."
+        }
+      ]
+    },
+    {
+      "id": "d136-s5",
+      "title_ko": "유리벽 1:1: 연구 과제 지속 여부가 보류될 때",
+      "context_ko": "매니저와의 1:1에서 긴 문맥 연구를 계속할지 물었지만 확답을 못 받았다. 재검토 날짜와 기준이 없으면 과제가 애매하게 떠 있게 된다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "I'm not ready to kill the long-context project, but I can't promise it another quarter either.",
+          "ko": "긴 문맥 과제를 접자는 건 아닌데, 한 분기 더 간다고 약속도 못 하겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Understood. What would you need to see to make that call, and by when?",
+          "ko": "알겠습니다. 결정하시려면 뭘 보셔야 하고, 시점은 언제로 할까요?",
+          "is_target": true,
+          "en_easy": "What do you need to see to decide, and by when?"
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "Show me it beats simple retrieval on at least one task we care about. Let's say end of January.",
+          "ko": "우리한테 중요한 과제 하나에서라도 단순 검색 방식보다 낫다는 걸 보여줘요. 1월 말로 하죠.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "To recap, we decided to revisit on January thirtieth, with a retrieval comparison in hand.",
+          "ko": "정리하면, 검색 방식과 비교한 결과를 가지고 1월 30일에 다시 논의하는 거네요.",
+          "is_target": true,
+          "en_easy": "So we'll discuss it again on January 30 with search test results."
+        }
+      ]
+    }
+  ]
+}

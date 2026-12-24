@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T21:03:21+00:00",
+  "updated": "2026-12-24T21:03:31+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 135,
-  "total_days": 118,
-  "total_turns": 2540,
-  "total_target_turns": 1386,
+  "latest_day": 136,
+  "total_days": 119,
+  "total_turns": 2562,
+  "total_target_turns": 1398,
   "days": [
     {
       "day": 1,
@@ -1894,6 +1894,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-24.json"
+    },
+    {
+      "day": 136,
+      "date": "2026-12-25",
+      "week": 20,
+      "block": "meeting-lead",
+      "theme": "회의를 닫는 법",
+      "topic": "결론 없이 끝날 때 다음 단계 정하기",
+      "difficulty": 3,
+      "situations": 5,
+      "turns": 22,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-25.json"
     }
   ]
 }
