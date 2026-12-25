@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 137,
+  "date": "2026-12-26",
+  "week": 20,
+  "block": "meeting-lead",
+  "theme": "회의를 닫는 법",
+  "topic": "시간이 부족할 때 우아하게 끊기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d137-s1",
+      "title_ko": "다음 팀이 문 앞에서 기다릴 때, 새 안건 끊고 결정만 확인하기",
+      "context_ko": "유리벽 소회의실 예약 시간이 2분 남았고 다음 팀이 문밖에 서 있습니다. 동료가 토크나이저 불일치 이야기를 새로 꺼내려 해서 {name}이 끊고 오늘의 결정을 정리해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Sorry to jump in, but we've got two minutes and another team's waiting outside.",
+          "ko": "말 끊어서 미안한데, 2분 남았고 다음 팀이 밖에서 기다리고 있어요.",
+          "is_target": true,
+          "en_easy": "Sorry, we only have 2 minutes and another team is waiting."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 리서처",
+          "en": "Wait, I haven't even gotten to the tokenizer mismatch yet. That one's pretty important.",
+          "ko": "잠깐만요, 토크나이저 불일치 얘긴 아직 꺼내지도 못했어요. 그거 꽤 중요한데.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "It is, so let's give it a proper slot tomorrow instead of rushing it now.",
+          "ko": "중요하니까 지금 급하게 넘기지 말고 내일 제대로 시간 잡아요.",
+          "is_target": true,
+          "en_easy": "It's important, so let's discuss it properly tomorrow."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 리서처",
+          "en": "Fine. But what are we actually walking out with today?",
+          "ko": "좋아요. 그럼 오늘은 뭘 정하고 나가는 거예요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "To recap, we decided to rerun the eval with the old tokenizer before comparing anything.",
+          "ko": "정리하면, 비교하기 전에 이전 토크나이저로 평가부터 다시 돌리기로 했어요.",
+          "is_target": true,
+          "en_easy": "So we'll first run the eval again with the old token tool."
+        }
+      ]
+    },
+    {
+      "id": "d137-s2",
+      "title_ko": "스탠드업이 한 사람의 디버깅 설명으로 길어질 때 따로 빼기",
+      "context_ko": "화이트보드 앞 아침 스탠드업에서 후배의 데이터 로더 디버깅 설명이 길어지고 있습니다. {name}은 후배를 무안하게 하지 않으면서 끊고, 도움은 따로 주려 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "후배 엔지니어",
+          "en": "So then I checked the data loader, and the workers were stalling, but only on the second epoch, which is weird because...",
+          "ko": "그래서 데이터 로더를 봤는데 워커가 멈추더라고요. 근데 두 번째 에폭에서만 그래요. 이상한 게 뭐냐면…",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let me pause you there. This deserves more than a standup, so let's park it.",
+          "ko": "잠깐 끊을게요. 스탠드업에서 다루기엔 아까운 건이니까 따로 빼 둡시다.",
+          "is_target": true,
+          "en_easy": "Let's stop here and discuss this after the standup."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "후배 엔지니어",
+          "en": "Sure, but I'm kind of stuck. I don't want to lose another day on it.",
+          "ko": "네, 근데 제가 좀 막혀서요. 이걸로 하루를 더 날리긴 싫어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Stay back five minutes with me and Priya. Everyone else, you're free to go.",
+          "ko": "저랑 Priya랑 5분만 남아서 봐요. 다른 분들은 가셔도 돼요.",
+          "is_target": true,
+          "en_easy": "Please stay 5 minutes with me, and everyone else can go."
+        }
+      ]
+    },
+    {
+      "id": "d137-s3",
+      "title_ko": "화상회의 4분 남았는데 안건이 두 개, 하나만 고르기",
+      "context_ko": "원격 주간 회의가 4분 남았는데 양자화 결과와 온콜 인수인계가 모두 남았습니다. {name}이 급한 것 하나를 고르고 나머지의 처리 방법을 정해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "We're at four minutes, and we still haven't touched quantization or the on-call handoff.",
+          "ko": "4분 남았는데 양자화도, 온콜 인수인계도 아직 손도 못 댔네요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We can't do both justice. Let's take the handoff now, since it can't wait.",
+          "ko": "둘 다 제대로 보긴 어려워요. 미룰 수 없는 인수인계부터 하죠.",
+          "is_target": true,
+          "en_easy": "We don't have time for both, so let's do the urgent handoff."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "Okay, but if quantization slips again, the release review has nothing to look at.",
+          "ko": "좋아요. 근데 양자화가 또 밀리면 릴리스 리뷰 때 볼 자료가 없어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Agreed. Drop your numbers in the doc, and I'll send notes within the hour.",
+          "ko": "맞아요. 수치는 문서에 올려 주세요. 한 시간 안에 회의록 보낼게요.",
+          "is_target": true,
+          "en_easy": "Put numbers in the doc and I'll send notes within an hour."
+        }
+      ]
+    },
+    {
+      "id": "d137-s4",
+      "title_ko": "작업 큐 마감 직전, 설정 리뷰를 끊고 필수 항목만 보기",
+      "context_ko": "모니터 여러 대 앞에서 동료와 학습 설정을 리뷰하는데 작업 큐가 10분 뒤 잠깁니다. {name}은 볼 것을 줄이고 남는 일의 담당자를 정해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I have to stop us here. The job queue locks in ten minutes.",
+          "ko": "여기서 일단 끊어야겠어요. 작업 큐가 10분 뒤에 잠겨요.",
+          "is_target": true,
+          "en_easy": "I must stop here because the job queue locks in 10 minutes."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "We've only reviewed half the config. Want to just submit it and fix things later?",
+          "ko": "설정을 절반밖에 못 봤는데요. 그냥 제출하고 나중에 고칠까요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "No, let's check the learning rate and checkpoint path, and skip the cosmetic stuff.",
+          "ko": "아뇨, 학습률이랑 체크포인트 경로만 확인하고 자잘한 건 넘겨요.",
+          "is_target": true,
+          "en_easy": "No, let's only check the learning rate and checkpoint path."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Alright. The logging cleanup still needs doing, though.",
+          "ko": "알겠어요. 그래도 로깅 정리는 누가 해야 해요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Noted. Who owns this by when? I can't take it this week.",
+          "ko": "적어 둘게요. 이건 누가 언제까지 맡죠? 저는 이번 주엔 어려워요.",
+          "is_target": true,
+          "en_easy": "I'm too busy this week, so who owns this by when?"
+        }
+      ]
+    },
+    {
+      "id": "d137-s5",
+      "title_ko": "탕비실에서 붙잡혔을 때, 대충 답하지 않고 시한 약속하기",
+      "context_ko": "{name}이 면접관으로 들어가기 3분 전, 탕비실에서 Marco가 GPU 스케줄링 정책에 바로 답을 달라고 합니다. 인프라팀은 오늘 중 답을 기다리고 있습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "옆 팀 엔지니어",
+          "en": "Glad I caught you. Can we settle the GPU scheduling policy real quick? It'll only take a sec.",
+          "ko": "마침 잘 만났어요. GPU 스케줄링 정책 빨리 정할 수 있을까요? 잠깐이면 돼요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I've got an interview in three minutes, so I can't do it justice right now.",
+          "ko": "3분 뒤에 면접이 있어서 지금은 제대로 못 봐요.",
+          "is_target": true,
+          "en_easy": "I have an interview in 3 minutes, so I'm too busy now."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "옆 팀 엔지니어",
+          "en": "The infra folks want an answer today, though. Can I just tell them we're fine with it?",
+          "ko": "근데 인프라팀이 오늘 답을 달래요. 그냥 우리는 괜찮다고 해도 될까요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Please don't yet. Give me until four, and you'll have a clear yes or no.",
+          "ko": "아직은 말하지 말아 주세요. 4시까지만 주면 확실하게 가부 알려 줄게요.",
+          "is_target": true,
+          "en_easy": "Please wait until 4, and I'll give you a clear answer."
+        }
+      ]
+    }
+  ]
+}

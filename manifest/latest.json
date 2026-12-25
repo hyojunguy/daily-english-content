@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T21:03:31+00:00",
+  "updated": "2026-12-25T21:03:35+00:00",
   "content_base": "https://raw.githubusercontent.com/sylvanus4/daily-english-content/main/",
-  "latest_day": 136,
-  "total_days": 119,
-  "total_turns": 2562,
-  "total_target_turns": 1398,
+  "latest_day": 137,
+  "total_days": 120,
+  "total_turns": 2584,
+  "total_target_turns": 1410,
   "days": [
     {
       "day": 1,
@@ -1910,6 +1910,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-25.json"
+    },
+    {
+      "day": 137,
+      "date": "2026-12-26",
+      "week": 20,
+      "block": "meeting-lead",
+      "theme": "회의를 닫는 법",
+      "topic": "시간이 부족할 때 우아하게 끊기",
+      "difficulty": 3,
+      "situations": 5,
+      "turns": 22,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-26.json"
     }
   ]
 }
