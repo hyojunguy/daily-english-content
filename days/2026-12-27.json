@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 138,
+  "date": "2026-12-27",
+  "week": 20,
+  "block": "meeting-lead",
+  "theme": "회의를 닫는 법",
+  "topic": "회의록을 누가 어디에 남길지 정하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d138-s1",
+      "title_ko": "화이트보드 스탠드업: 회의록 쓸 사람과 둘 곳 정하기",
+      "context_ko": "스탠드업이 끝나 다들 흩어지려는데 아무도 회의록을 쓰겠다고 하지 않습니다. 지난주에도 서로 미루다 평가 마감 기준이 기록에 남지 않았습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Before we scatter, who's writing this up, and where is it going to live?",
+          "ko": "흩어지기 전에요, 이거 정리는 누가 하고 어디에 남길까요?",
+          "is_target": true,
+          "en_easy": "Who writes the notes, and where do we keep them?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Honestly, I assumed you were. Last week we all assumed someone else was, and nothing got written.",
+          "ko": "솔직히 그쪽이 하는 줄 알았어요. 지난주에도 서로 누가 하겠거니 하다가 아무것도 안 남았잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll take it today. I'll send notes within the hour to the team channel.",
+          "ko": "오늘은 제가 할게요. 한 시간 안에 팀 채널에 회의록 올릴게요.",
+          "is_target": true,
+          "en_easy": "Today I'll send notes to the team channel within an hour."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Channel messages get buried fast. Someone's going to ask about the eval cutoff again on Thursday.",
+          "ko": "채널 메시지는 금방 묻혀요. 목요일에 누가 또 평가 마감 기준 물어볼걸요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Then I'll put them on the project page and just drop the link in the channel.",
+          "ko": "그럼 프로젝트 페이지에 정리하고 채널에는 링크만 걸게요.",
+          "is_target": true,
+          "en_easy": "I'll add them to the project page and share the link."
+        }
+      ]
+    },
+    {
+      "id": "d138-s2",
+      "title_ko": "화상회의: 결정을 어디에 남길지, 접근 권한 없는 팀은 어떻게 할지",
+      "context_ko": "원격 주간 싱크를 마치며 {name}이 결정 기록 위치를 확인합니다. 그런데 추론 팀은 우리 트래커를 볼 권한이 없습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "To recap, we decided to keep decisions in the tracker, not in chat threads.",
+          "ko": "정리하면, 결정 사항은 채팅 스레드 말고 트래커에 남기기로 한 거예요.",
+          "is_target": true,
+          "en_easy": "We decided to keep decisions in the task list, not chat."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 마르코",
+          "en": "Fine by me, but the inference team doesn't have access to our tracker. How will they see anything?",
+          "ko": "저는 좋은데, 추론 팀은 우리 트래커 권한이 없어요. 그쪽은 어떻게 보죠?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Good catch. Could you copy a short summary into their shared doc after each sync?",
+          "ko": "아, 그렇네요. 싱크 끝날 때마다 그쪽 공유 문서에 짧게 요약 좀 옮겨 주실래요?",
+          "is_target": true,
+          "en_easy": "Could you add a short summary to their document after each sync?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 마르코",
+          "en": "Sure, but only decisions and action items, not the whole discussion. I'll start with Monday's sync.",
+          "ko": "네, 근데 논의 전체 말고 결정이랑 할 일만요. 월요일 싱크부터 할게요.",
+          "is_target": false
+        }
+      ]
+    },
+    {
+      "id": "d138-s3",
+      "title_ko": "유리벽 1:1: 민감한 내용은 빼고 기록하기",
+      "context_ko": "팀 리드와의 1:1에서 인력 사정 때문에 평가 작업이 다음 분기로 밀렸습니다. 새 일정을 기다리는 데이터 팀에게 어디까지 공개할지 정해야 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "So your eval work moves to next quarter because we're short on people. Is all of that going into the notes?",
+          "ko": "그럼 인력이 부족해서 평가 작업은 다음 분기로 넘어가는 거네요. 그 얘기 전부 회의록에 쓸 거예요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Not the reasons. I'd only record the new timeline and leave the staffing discussion out.",
+          "ko": "이유까지는 안 쓰려고요. 바뀐 일정만 남기고 인력 얘기는 뺄게요.",
+          "is_target": true,
+          "en_easy": "I'll only write the new schedule, not the staff talk."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "Works for me. But the data team is waiting on that date, so don't sit on it.",
+          "ko": "좋아요. 근데 데이터 팀이 그 일정 기다리고 있으니까 묵혀 두지 말고요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll send you a draft first, then post it where they can see it today.",
+          "ko": "초안 먼저 보내드리고, 오늘 안에 데이터 팀이 볼 수 있는 곳에 올릴게요.",
+          "is_target": true,
+          "en_easy": "I'll send you a draft first and post it for them today."
+        }
+      ]
+    },
+    {
+      "id": "d138-s4",
+      "title_ko": "동료 책상 옆: 서로 다른 회의록 두 개를 하나로",
+      "context_ko": "같은 회의를 두 사람이 따로 정리했는데 출시 전 평가 날짜가 금요일과 월요일로 다릅니다. {name}이 동료 책상에 걸터앉아 하나로 합치자고 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Your notes say Friday and Priya's say Monday. Which one is the team supposed to trust?",
+          "ko": "여기 회의록엔 금요일인데 프리야 건 월요일이에요. 팀은 어느 쪽을 믿어야 해요?",
+          "is_target": true,
+          "en_easy": "Should the team trust your Friday notes or the Monday notes?"
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "No idea. We both typed something up, and neither doc says it's the official one.",
+          "ko": "모르겠네요. 둘 다 따로 적었는데 어느 게 공식인지는 안 써 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's merge them into one page on the wiki. Who owns this by when?",
+          "ko": "위키 한 페이지로 합치죠. 누가 언제까지 맡을까요?",
+          "is_target": true,
+          "en_easy": "Who can make one wiki page from both, and by when?"
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "I can do the merge by end of day, if someone confirms the real date.",
+          "ko": "누가 정확한 날짜만 확인해 주면 제가 오늘 퇴근 전까지 합칠게요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll confirm it with the lead now and add it straight into your page.",
+          "ko": "날짜는 제가 지금 리드한테 확인해서 그 페이지에 바로 넣을게요.",
+          "is_target": true,
+          "en_easy": "I'll ask the lead now and add the date to your page."
+        }
+      ]
+    },
+    {
+      "id": "d138-s5",
+      "title_ko": "서버실 앞: 말로 한 합의를 어느 티켓에 남길지",
+      "context_ko": "긴 학습 작업이 끝날 때까지 드라이버 업그레이드를 미루기로 서버실 앞에서 말로 합의했습니다. 기록이 없으면 오늘 밤 누군가 업그레이드할 수 있습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "So we're holding the driver upgrade until the long training run finishes. Do we really need to write that down?",
+          "ko": "그럼 긴 학습 작업 끝날 때까지 드라이버 업그레이드는 보류네요. 이것도 굳이 적어야 해요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Yes, or someone might upgrade it tonight. It belongs in the maintenance ticket, not my notebook.",
+          "ko": "네, 안 그러면 오늘 밤에 누가 올릴 수도 있어요. 제 개인 메모 말고 점검 티켓에 있어야죠.",
+          "is_target": true,
+          "en_easy": "Yes, add it to the maintenance ticket so nobody upgrades it tonight."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "인프라 엔지니어",
+          "en": "Good point, the on-call person checks tickets first. I'm stuck in the server room for another hour, though.",
+          "ko": "하긴, 당직자는 티켓부터 보니까요. 근데 저는 한 시간 더 서버실에 묶여 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I've got it. To recap, we decided no upgrade until the run ends, right?",
+          "ko": "제가 적을게요. 정리하면, 작업 끝날 때까지 업그레이드는 안 하는 거 맞죠?",
+          "is_target": true,
+          "en_easy": "So we don't upgrade until the run ends, right?"
+        }
+      ]
+    }
+  ]
+}

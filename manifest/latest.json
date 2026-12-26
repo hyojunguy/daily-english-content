@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T21:03:35+00:00",
+  "updated": "2026-12-26T21:03:35+00:00",
   "content_base": "https://raw.githubusercontent.com/hyojunguy/daily-english-content/main/",
-  "latest_day": 137,
-  "total_days": 120,
-  "total_turns": 2584,
-  "total_target_turns": 1410,
+  "latest_day": 138,
+  "total_days": 121,
+  "total_turns": 2606,
+  "total_target_turns": 1422,
   "days": [
     {
       "day": 1,
@@ -1926,6 +1926,22 @@
       "audio": 0,
       "complete": false,
       "file": "days/2026-12-26.json"
+    },
+    {
+      "day": 138,
+      "date": "2026-12-27",
+      "week": 20,
+      "block": "meeting-lead",
+      "theme": "회의를 닫는 법",
+      "topic": "회의록을 누가 어디에 남길지 정하기",
+      "difficulty": 3,
+      "situations": 5,
+      "turns": 22,
+      "target_turns": 12,
+      "images": 0,
+      "audio": 0,
+      "complete": false,
+      "file": "days/2026-12-27.json"
     }
   ]
 }
