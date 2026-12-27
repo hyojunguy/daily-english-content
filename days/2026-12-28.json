@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "day": 139,
+  "date": "2026-12-28",
+  "week": 20,
+  "block": "meeting-lead",
+  "theme": "회의를 닫는 법",
+  "topic": "불참자에게 결정을 전달하는 방식 정하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d139-s1",
+      "title_ko": "복도에서: 반대했던 동료가 빠진 결정, 글 말고 직접 알리기",
+      "context_ko": "추론 서버의 배치 방식을 바꾸기로 했는데, 가장 강하게 반대하던 Priya가 회의에 없었습니다. {name}은 회의실을 나서며 팀 리드와 전달 방법을 정합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Priya pushed back hardest on this, so I don't want them reading it cold.",
+          "ko": "Priya가 제일 세게 반대했잖아요. 아무 설명 없이 글로 접하게 하고 싶진 않아요.",
+          "is_target": true,
+          "en_easy": "They disagreed the most, so I want to explain it first."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "Fair. But if we wait until you two can talk, the others will hear it first.",
+          "ko": "맞아요. 근데 둘이 얘기할 때까지 기다리면 다른 사람들이 먼저 듣게 돼요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll message Priya now and call this afternoon, before anything goes to the channel.",
+          "ko": "지금 메시지 먼저 보내고 오후에 통화할게요. 채널 공지는 그 뒤에 하고요.",
+          "is_target": true,
+          "en_easy": "I'll message them now and call before I post anything."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "What will you say if they want to reopen it?",
+          "ko": "다시 논의하자고 하면 뭐라고 할 거예요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll say it's decided for now, but new latency data would change my mind.",
+          "ko": "일단 결정된 건 맞지만, 새 지연 시간 데이터가 나오면 다시 보겠다고 할게요.",
+          "is_target": true,
+          "en_easy": "I'll say we decided, but new latency data could change it."
+        }
+      ]
+    },
+    {
+      "id": "d139-s2",
+      "title_ko": "화이트보드 스탠드업: 자고 있는 온콜 담당에게 남기기",
+      "context_ko": "야간 근무를 마친 온콜 담당 Marco가 스탠드업에 못 왔는데, 오늘 밤부터 학습 작업의 재시작 정책이 바뀝니다. Marco가 놓치면 새벽에 잘못 대응할 수 있습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Marco's asleep until two. Should I just forward the whole discussion thread?",
+          "ko": "Marco는 2시까지 자요. 그냥 논의 스레드를 통째로 전달할까요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Please don't. Put what changes tonight in the first line, then the reasons below.",
+          "ko": "그러진 말아요. 오늘 밤 뭐가 바뀌는지 첫 줄에 쓰고, 이유는 그 아래에 적죠.",
+          "is_target": true,
+          "en_easy": "No, put tonight's change first and the reasons below."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Makes sense. And someone should make sure Marco actually saw it before the shift.",
+          "ko": "그게 낫겠네요. 근무 시작 전에 진짜 봤는지 누가 확인도 해야 하고요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Right, so who owns this by when? I'd say you, by five o'clock.",
+          "ko": "맞아요, 그럼 누가 언제까지 맡죠? 당신이 5시까지 하면 좋겠어요.",
+          "is_target": true,
+          "en_easy": "So can you own this and finish it by 5?"
+        }
+      ]
+    },
+    {
+      "id": "d139-s3",
+      "title_ko": "점심 테이블: 못 온 공저자에게 어디까지 설명할지",
+      "context_ko": "점심을 먹으며 한 논의에서 추가 실험 하나를 빼기로 했습니다. 그 실험을 제안했던 공저자 Sam은 자리에 없었습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "공저자",
+          "en": "Sam proposed that experiment. A two-line update is going to feel pretty dismissive.",
+          "ko": "그 실험 Sam이 제안한 거잖아요. 달랑 두 줄 알려주면 무시당한 느낌일 텐데요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Agreed. I'll include why we dropped it and what would bring it back.",
+          "ko": "맞아요. 왜 뺐는지랑, 어떤 경우에 다시 넣을지까지 같이 적을게요.",
+          "is_target": true,
+          "en_easy": "I'll write why we removed it and when to add it again."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "공저자",
+          "en": "Can you make clear it was about compute budget, not the idea itself?",
+          "ko": "아이디어가 문제가 아니라 컴퓨팅 예산 때문이었다는 것도 분명히 해줄래요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Yes, I'll lead with that, and ask Sam to flag anything we missed.",
+          "ko": "네, 그 얘기를 맨 앞에 쓰고, 우리가 놓친 게 있으면 짚어 달라고 할게요.",
+          "is_target": true,
+          "en_easy": "Yes, I'll write that first and ask them what we missed."
+        }
+      ]
+    },
+    {
+      "id": "d139-s4",
+      "title_ko": "모니터 앞: 전체 공지 말고 영향받는 사람에게 직접",
+      "context_ko": "평가 파이프라인의 점수 계산 방식을 바꾸기로 했고, 다른 팀의 두 사람이 이 점수로 주간 리포트를 만듭니다. 둘 다 회의에 없었습니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "To recap, we decided to switch the scoring script starting with Monday's run.",
+          "ko": "정리하면, 월요일 실행분부터 채점 스크립트를 바꾸기로 한 거예요.",
+          "is_target": true,
+          "en_easy": "So we decided to use the new scoring script from Monday's run."
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 연구원",
+          "en": "Right. I can drop an announcement in the big team channel.",
+          "ko": "네. 제가 전체 팀 채널에 공지 하나 올릴게요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "It'll get buried there. The two people building the weekly report need a direct message.",
+          "ko": "거기 올리면 묻혀요. 주간 리포트 만드는 두 분한테는 직접 보내야 해요.",
+          "is_target": true,
+          "en_easy": "Nobody will see it there, so message both weekly report writers."
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 연구원",
+          "en": "Should they get the old and new numbers side by side?",
+          "ko": "기존 점수랑 새 점수를 나란히 보여드릴까요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Yes, otherwise a score drop will look like the model suddenly got worse.",
+          "ko": "네, 안 그러면 점수가 떨어진 게 모델이 갑자기 나빠진 것처럼 보일 거예요.",
+          "is_target": true,
+          "en_easy": "Yes, or a lower score will look like a worse model."
+        }
+      ]
+    },
+    {
+      "id": "d139-s5",
+      "title_ko": "유리벽 회의실: 불참자에게 이의 제기 기한 주기",
+      "context_ko": "GPU 할당 방식을 바꾸기로 했지만, 영향을 받는 연구원 한 명이 휴가라 회의에 없었고 내일 복귀합니다. {name}은 매니저와 결정을 언제 확정할지 정합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "Do we treat this as final, or give Elena a chance to object when they're back?",
+          "ko": "이걸 확정으로 볼까요, 아니면 Elena가 복귀해서 이의를 낼 기회를 줄까요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's give Elena until Thursday noon to object, then we go ahead as planned.",
+          "ko": "Elena한테 목요일 정오까지 이의 낼 시간을 주고, 그 뒤엔 계획대로 가요.",
+          "is_target": true,
+          "en_easy": "They can disagree until Thursday at 12, then we continue."
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "Okay. Just make sure the deadline doesn't get lost in a long summary.",
+          "ko": "좋아요. 긴 요약 속에 기한이 묻히지만 않게 해주세요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll send notes within the hour, with the deadline in the subject line.",
+          "ko": "한 시간 안에 회의록 보낼게요. 기한은 제목에 바로 넣고요.",
+          "is_target": true,
+          "en_easy": "I'll send notes within an hour with the deadline in the subject."
+        }
+      ]
+    }
+  ]
+}
