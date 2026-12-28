@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "day": 140,
+  "date": "2026-12-29",
+  "week": 20,
+  "block": "meeting-lead",
+  "theme": "회의를 닫는 법",
+  "topic": "회의 자체를 회고하고 개선 제안하기",
+  "difficulty": 3,
+  "situations": [
+    {
+      "id": "d140-s1",
+      "title_ko": "화상 회고: 결정이 자꾸 뒤집히는 평가 싱크 고치기",
+      "context_ko": "월간 회고 화상회의에서 팀 리드가 평가 싱크의 문제를 묻습니다. 지난주에 정한 평가 지표를 이번 주에 또 논의했고, {name}은 마무리 방식을 바꾸자고 제안하려 합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "Last item for the retro. What's one thing about our eval sync that isn't working?",
+          "ko": "회고 마지막 안건이에요. 평가 싱크에서 잘 안 되는 거 하나만 꼽는다면요?",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "We keep reopening decisions, mostly because nobody reads them back before we hang up.",
+          "ko": "결정한 걸 자꾸 다시 꺼내게 돼요. 끊기 전에 아무도 다시 안 읽어 주니까요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "팀 리드",
+          "en": "Fair. We did argue about the same metric twice this month. What would you change?",
+          "ko": "맞아요. 이번 달에 같은 지표로 두 번 싸웠죠. 뭘 바꾸면 좋을까요?",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's save the last five minutes to say, \"To recap, we decided this,\" out loud.",
+          "ko": "마지막 5분은 남겨 두고 \"정리하면, 이렇게 결정했습니다\" 하고 소리 내서 확인하죠.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d140-s2",
+      "title_ko": "유리벽 1:1: 한 시간짜리 회의를 30분으로 줄이자고 제안",
+      "context_ko": "작은 유리벽 회의실에서 매니저와 1:1 중입니다. 주간 인프라 회의의 절반이 진행 상황 읽어 주기로 흘러가서, {name}이 회의를 줄이자고 말을 꺼냅니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Can I pitch a change to the weekly infra meeting? I think it's twice as long as needed.",
+          "ko": "주간 인프라 회의 하나 바꾸자고 제안해도 될까요? 필요한 것보다 두 배는 긴 것 같아요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "I'm listening. Though people like having that hour to stay in the loop.",
+          "ko": "말해 봐요. 그래도 그 한 시간 덕에 돌아가는 걸 안다는 사람들도 있어요.",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Status updates can go in a doc beforehand, so we only meet to make decisions.",
+          "ko": "현황 공유는 미리 문서에 적고, 모여서는 결정만 하면 돼요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "매니저",
+          "en": "And if nobody writes anything? Then we're sitting there with a blank page.",
+          "ko": "아무도 안 적어 오면요? 빈 페이지만 보고 앉아 있게 되잖아요.",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Let's try thirty minutes for three weeks, and switch back if things slip through.",
+          "ko": "3주만 30분으로 해 보고, 놓치는 게 생기면 다시 돌리죠.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d140-s3",
+      "title_ko": "탕비실: 회의가 끝나도 할 일이 없다는 동료의 불평",
+      "context_ko": "커피 머신 앞에서 만난 동료가 방금 끝난 학습 파이프라인 회의가 또 흐지부지됐다고 투덜거립니다. {name}은 다음 회의부터 쓸 마무리 질문을 제안합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "That was a great discussion about the data loader, and I have no idea what happens next.",
+          "ko": "데이터 로더 얘기 참 좋았는데, 그래서 이제 뭘 한다는 건지 모르겠어요.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Same here. Next time I'll stop us and ask, \"Who owns this by when?\"",
+          "ko": "저도요. 다음엔 제가 끊고 \"이거 누가, 언제까지 맡죠?\" 하고 물을게요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Won't that feel a bit pushy, especially with the senior folks in the room?",
+          "ko": "좀 밀어붙이는 느낌 아닐까요? 시니어들도 있는 자리인데.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Not if we agree on it as a team rule, so it isn't personal.",
+          "ko": "팀 규칙으로 정해 두면 괜찮아요. 누굴 콕 집는 게 아니게 되니까요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d140-s4",
+      "title_ko": "모니터 앞: 지난 액션 아이템을 보며 개선 근거 대기",
+      "context_ko": "동료와 모니터 여러 대가 붙은 자리에서 지난달 액션 아이템 목록을 훑어봅니다. 절반이 그대로 열려 있어, {name}이 회고에 가져갈 개선안을 함께 정리합니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Look at this. Half of last month's action items are still open, with no name attached.",
+          "ko": "이것 좀 봐요. 지난달 액션 아이템 절반이 아직 열려 있고 담당자도 없어요.",
+          "is_target": true
+        },
+        {
+          "n": 2,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Ouch. Is that a meeting problem, though, or are people just swamped?",
+          "ko": "아프네요. 근데 그게 회의 문제예요, 아니면 다들 바빠서예요?",
+          "is_target": false
+        },
+        {
+          "n": 3,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Probably both, but an item without an owner was never going to get done.",
+          "ko": "둘 다겠죠. 그래도 담당자 없는 일은 애초에 될 수가 없었어요.",
+          "is_target": true
+        },
+        {
+          "n": 4,
+          "speaker": "A",
+          "role_ko": "동료 엔지니어",
+          "en": "Okay, bring it to the retro. What's the actual ask?",
+          "ko": "좋아요, 회고에 가져가요. 그래서 구체적으로 뭘 요청할 거예요?",
+          "is_target": false
+        },
+        {
+          "n": 5,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "Every item gets one owner and a date, or we drop it on the spot.",
+          "ko": "모든 항목에 담당자 한 명과 날짜를 붙이고, 못 붙이면 그 자리에서 빼자고요.",
+          "is_target": true
+        }
+      ]
+    },
+    {
+      "id": "d140-s5",
+      "title_ko": "점심 테이블: 회의 정리가 형식적이라는 선임 설득하기",
+      "context_ko": "점심을 먹으며 선임 연구원에게 새 마무리 방식을 설명합니다. 선임이 절차만 늘어난다고 회의적이어서, {name}이 부담을 직접 지겠다고 나섭니다.",
+      "image": null,
+      "audio": null,
+      "turns": [
+        {
+          "n": 1,
+          "speaker": "A",
+          "role_ko": "선임 연구원",
+          "en": "I heard you want a recap ritual now. Honestly, it sounds like more process to me.",
+          "ko": "이제 회의 끝마다 정리하는 시간을 넣자면서요? 솔직히 절차만 느는 것 같은데.",
+          "is_target": false
+        },
+        {
+          "n": 2,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "It's two minutes, and it beats rerunning an experiment because we remembered it differently.",
+          "ko": "2분이면 돼요. 서로 다르게 기억해서 실험 다시 돌리는 것보단 낫잖아요.",
+          "is_target": true
+        },
+        {
+          "n": 3,
+          "speaker": "A",
+          "role_ko": "선임 연구원",
+          "en": "Maybe. But someone has to write it all up, and it won't be me.",
+          "ko": "그럴 수도 있죠. 근데 누군가는 받아 적어야 하는데, 난 안 해요.",
+          "is_target": false
+        },
+        {
+          "n": 4,
+          "speaker": "B",
+          "role_ko": "나",
+          "en": "I'll take the first month. I'll send notes within the hour after each meeting.",
+          "ko": "첫 달은 제가 할게요. 회의 끝나고 한 시간 안에 정리해서 보낼게요.",
+          "is_target": true
+        }
+      ]
+    }
+  ]
+}
