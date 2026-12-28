@@ -29,7 +29,8 @@
           "role_ko": "나",
           "en": "We keep reopening decisions, mostly because nobody reads them back before we hang up.",
           "ko": "결정한 걸 자꾸 다시 꺼내게 돼요. 끊기 전에 아무도 다시 안 읽어 주니까요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Nobody repeats decisions before the call ends, so we discuss them again."
         },
         {
           "n": 3,
@@ -45,7 +46,8 @@
           "role_ko": "나",
           "en": "Let's save the last five minutes to say, \"To recap, we decided this,\" out loud.",
           "ko": "마지막 5분은 남겨 두고 \"정리하면, 이렇게 결정했습니다\" 하고 소리 내서 확인하죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's use the last 5 minutes to repeat our decisions."
         }
       ]
     },
@@ -62,7 +64,8 @@
           "role_ko": "나",
           "en": "Can I pitch a change to the weekly infra meeting? I think it's twice as long as needed.",
           "ko": "주간 인프라 회의 하나 바꾸자고 제안해도 될까요? 필요한 것보다 두 배는 긴 것 같아요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Can I suggest a change to the weekly infrastructure meeting?"
         },
         {
           "n": 2,
@@ -78,7 +81,8 @@
           "role_ko": "나",
           "en": "Status updates can go in a doc beforehand, so we only meet to make decisions.",
           "ko": "현황 공유는 미리 문서에 적고, 모여서는 결정만 하면 돼요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's write updates in a doc first and only decide together."
         },
         {
           "n": 4,
@@ -94,7 +98,8 @@
           "role_ko": "나",
           "en": "Let's try thirty minutes for three weeks, and switch back if things slip through.",
           "ko": "3주만 30분으로 해 보고, 놓치는 게 생기면 다시 돌리죠.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's try 30 minutes for only 3 weeks."
         }
       ]
     },
@@ -119,7 +124,8 @@
           "role_ko": "나",
           "en": "Same here. Next time I'll stop us and ask, \"Who owns this by when?\"",
           "ko": "저도요. 다음엔 제가 끊고 \"이거 누가, 언제까지 맡죠?\" 하고 물을게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Me too, I'll ask for an owner and date next time."
         },
         {
           "n": 3,
@@ -135,7 +141,8 @@
           "role_ko": "나",
           "en": "Not if we agree on it as a team rule, so it isn't personal.",
           "ko": "팀 규칙으로 정해 두면 괜찮아요. 누굴 콕 집는 게 아니게 되니까요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "No, it's not personal if it's our team rule."
         }
       ]
     },
@@ -152,7 +159,8 @@
           "role_ko": "나",
           "en": "Look at this. Half of last month's action items are still open, with no name attached.",
           "ko": "이것 좀 봐요. 지난달 액션 아이템 절반이 아직 열려 있고 담당자도 없어요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Half of last month's action items are still open without owners."
         },
         {
           "n": 2,
@@ -168,7 +176,8 @@
           "role_ko": "나",
           "en": "Probably both, but an item without an owner was never going to get done.",
           "ko": "둘 다겠죠. 그래도 담당자 없는 일은 애초에 될 수가 없었어요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Probably both, but nobody could finish a task without an owner."
         },
         {
           "n": 4,
@@ -184,7 +193,8 @@
           "role_ko": "나",
           "en": "Every item gets one owner and a date, or we drop it on the spot.",
           "ko": "모든 항목에 담당자 한 명과 날짜를 붙이고, 못 붙이면 그 자리에서 빼자고요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "Let's give every item an owner and date or remove it."
         }
       ]
     },
@@ -209,7 +219,8 @@
           "role_ko": "나",
           "en": "It's two minutes, and it beats rerunning an experiment because we remembered it differently.",
           "ko": "2분이면 돼요. 서로 다르게 기억해서 실험 다시 돌리는 것보단 낫잖아요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "It takes only 2 minutes and saves us repeated experiments."
         },
         {
           "n": 3,
@@ -225,7 +236,8 @@
           "role_ko": "나",
           "en": "I'll take the first month. I'll send notes within the hour after each meeting.",
           "ko": "첫 달은 제가 할게요. 회의 끝나고 한 시간 안에 정리해서 보낼게요.",
-          "is_target": true
+          "is_target": true,
+          "en_easy": "I'll send meeting notes within an hour for the first month."
         }
       ]
     }
